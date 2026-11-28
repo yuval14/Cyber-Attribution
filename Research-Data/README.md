@@ -167,6 +167,9 @@ Maliciousness, malware family, and threat actor identity are separate labels. Us
 | Resource | Published description | Access finding and research implication |
 | --- | --- | --- |
 | [APT-ClaritySet paper](https://arxiv.org/abs/2512.15039) and [project repository](https://github.com/APT-ClaritySet/Dataset) | The paper reports 34,363 samples across 305 groups before deduplication, 25,923 samples across 303 groups after deduplication, and a function-reuse resource | On November 24, 2026, the GitHub repository returned an empty-repository response. The paper's description is not confirmation of accessible data. Treat it as a candidate requiring author contact or a verified alternative release before planning an experiment. |
+| [From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage](https://arxiv.org/abs/2610.10608) | Research paper on investigation failures and LLM-based SOC alert triage | Candidate reference for evaluating investigation reliability and triage failures. Verify dataset availability, licensing, labels, and evaluation protocol before experimental use. Not an actor-attribution benchmark. |
+| [Randomized Controlled Trials for Phishing Triage Agent](https://arxiv.org/abs/2511.13860) | Research paper on randomized controlled trials for a phishing triage agent | Candidate reference for controlled evaluation of phishing triage. Verify underlying data access, licensing, and trial design before reuse. Not an actor-attribution benchmark. |
+
 
 ## Selecting data for an attribution study
 
