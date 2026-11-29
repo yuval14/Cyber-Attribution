@@ -23,12 +23,13 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | Network telemetry | [Network intrusion detection datasets](#network-intrusion-detection-datasets) | Layer-2 behavior, protocol-aware detection, and temporal analysis |
 | IoT telemetry | [IoT intrusion detection datasets](#iot-intrusion-detection-datasets) | Multi-source IoT detection and attack-stage analysis |
 | Static malware data | [Static malware research datasets](#static-malware-research-datasets) | Detection, family classification, and static feature evaluation |
+| Mobile malware data | [Mobile malware research datasets](#mobile-malware-research-datasets) | Android static and dynamic feature evaluation |
 | Derived data and tooling | [Corrected datasets and research tooling](#corrected-datasets-and-research-tooling) | Data preparation and reproducible comparison |
 | Availability watchlist | [Research resources requiring access verification](#research-resources-requiring-access-verification) | Candidate resources not yet verified as usable downloads |
 
 **Attribution boundary:** Maliciousness, malware family, campaign membership, reported group association, code authorship, and state responsibility are different targets. Preserve the original label meaning. An emulation of a named group's behavior is not an observed operation by that group. An original dataset and its corrected or preprocessed copy are not independent evaluation sets.
 
-Catalog additions reviewed: November 26, 2026. This date refers to documentation and repository checks, not to downloading or validating every underlying sample archive. Existing incident and static-malware entries retain their source-specific release information.
+Catalog additions reviewed: November 29, 2026. This date refers to documentation and repository checks, not to downloading or validating every underlying sample archive. Existing incident and static-malware entries retain their source-specific release information.
 
 ## Incident and campaign sources
 
@@ -125,6 +126,9 @@ These datasets record or represent relationships among system activities. Their 
 | Source | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
 | --- | --- | --- | --- | --- |
 | [BCCC-DLLayer-IDS-2025](https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/) | Behaviour-Centric Cybersecurity Center (BCCC), York University | Over 4.6 million labeled Layer-2 flows; 503.4 GB of raw Ethernet PCAP across 17 recording days; 352 features in 14 categories extracted using DLLFlowLyzer. Physical enterprise-style testbed with Cisco switches; benign traffic and 10 attack classes spanning ARP, DHCP, VLAN, CDP, STP, impersonation, switch spoofing, and CAM flooding. | Available by request through the dataset page; license and actual download access should be confirmed with the publisher. | Supports protocol-aware intrusion detection, temporal behavior analysis, explainable AI, and network-level evidence extraction. Hold out recording days or independent attack runs and check for MAC-address, topology, and scenario leakage. Attack-class labels are not real-world actor attribution labels. |
+| [MTA-KDD'19](https://github.com/IvanLetteri/MTA-KDD-19) | Ivan Letteri and research collaborators | Public CSV files containing legitimate and malware traffic features | Public repository; verify dataset-specific reuse terms | Malware traffic classification; not malware binaries or actor ground truth. |
+| [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html) | Canadian Institute for Cybersecurity, University of New Brunswick | Labeled benign and attack flows, PCAP and CSV | Public research download via form; citation required | Intrusion detection and flow analysis; split by recording day or scenario and check leakage. |
+| [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) | UNSW Canberra at ADFA | 2,540,044 network records, nine attack categories; PCAP and extracted features | Publisher provides research downloads; consult terms and cite original work | Network attack classification; synthetic attack labels do not establish actor identity. |
 
 Suggested catalog citation: Behaviour-Centric Cybersecurity Center. (2025). *Data link layer intrusion detection dataset (BCCC-DLLayer-IDS-2025)* [Data set]. York University. https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/
 
@@ -135,6 +139,7 @@ Associated paper (as listed by the publisher): Ahmadnejad Roudsari, A., & Lashka
 | Source | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
 | --- | --- | --- | --- | --- |
 | [BCCC-IoT-APT-ZWave-2026](https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-iot-apt-detection-dataset-bccc-iot-apt-zwave-2026/) | Behaviour-Centric Cybersecurity Center (BCCC), York University | 11 labeled, multi-stage APT scenarios in a Z-Wave smart-home testbed (April-May 2025). Five data sources: IP network traffic, Z-Wave communications, MQTT traffic, device telemetry, and application/service logs. | Available by request through the dataset page. | Evaluate multi-source intrusion detection and attack-stage analysis. Hold out entire episodes to reduce leakage across data sources. The testbed labels describe simulated activity and provide no ground truth for real-world actor attribution. |
+| [ToN_IoT](https://research.unsw.edu.au/projects/toniot-datasets) | UNSW Canberra at ADFA | IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry | Free academic research use with required citations; commercial use requires permission | Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity. |
 
 Suggested citation: Behaviour-Centric Cybersecurity Center. (2026). *Multi-source IoT APT detection dataset (BCCC-IoT-APT-ZWave-2026)* [Data set]. York University. https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-iot-apt-detection-dataset-bccc-iot-apt-zwave-2026/
 
@@ -154,6 +159,12 @@ Suggested citation: Behaviour-Centric Cybersecurity Center. (2026). *Multi-sourc
 | [Microsoft BIG 2015](https://www.kaggle.com/competitions/malware-classification/data) | Microsoft, hosted by Kaggle | Nine malware families. Competition data include hexadecimal byte dumps with PE headers removed and assembly listings | Historical baseline for family classification using bytes or opcodes. Full PE header analysis and structure-dependent YARA evaluation require other samples. |
 
 Maliciousness, malware family, and threat actor identity are separate labels. Use independent campaign evidence when evaluating actor attribution.
+
+## Mobile malware research datasets
+
+| Source | Credit | Coverage and access | Research use and limitations |
+| --- | --- | --- | --- |
+| [CICMalDroid2020](https://www.unb.ca/cic/datasets/maldroid-2020.html) | Canadian Institute for Cybersecurity, University of New Brunswick; Mahdavifar et al. | 17,341 collected Android APKs; 11,598 samples in final feature tables; static and dynamic features and network traces. Public research access via download form; citation required | Android malware category classification and robustness evaluation. Categories are not actor labels. The original release is distinct from any augmented or multimodal derivative; exact derivative access is not verified. |
 
 ## Corrected datasets and research tooling
 
