@@ -24,6 +24,8 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | IoT telemetry | [IoT intrusion detection datasets](#iot-intrusion-detection-datasets) | Multi-source IoT detection and attack-stage analysis |
 | Static malware data | [Static malware research datasets](#static-malware-research-datasets) | Detection, family classification, and static feature evaluation |
 | Mobile malware data | [Mobile malware research datasets](#mobile-malware-research-datasets) | Android static and dynamic feature evaluation |
+| Insider threat telemetry | [Insider threat and user behavior datasets](#insider-threat-and-user-behavior-datasets) | UEBA and identity-risk evaluation |
+| Synthetic media | [Synthetic media and deepfake datasets](#synthetic-media-and-deepfake-datasets) | Forgery detection and provenance research |
 | Derived data and tooling | [Corrected datasets and research tooling](#corrected-datasets-and-research-tooling) | Data preparation and reproducible comparison |
 | Availability watchlist | [Research resources requiring access verification](#research-resources-requiring-access-verification) | Candidate resources not yet verified as usable downloads |
 
@@ -45,6 +47,7 @@ Catalog additions reviewed: November 29, 2026. This date refers to documentation
 | [Campaign escalation registry](https://scholar.dsu.edu/ccspapers/167/) | Salim Arfaoui, Patrick H. Engebretson, and Youssef Dr. Harrath | 54 documented campaigns from 2007 to 2025 | Research publication and registry description | Compare escalation coding. The curated sample supports method validation. |
 | [Japan Cybersecurity Tracker](https://www.mkultraman.com/japan-cybersecurity-tracker/dataset/) | Matthew Ketchum, MKUltraman | Organization-level cyber incident disclosures in Japan; one row per organization's notice, with sector, disclosure date, reported attack type, affected records, vendor exposure, and source links | Public summary; CSV available on request. CC BY 4.0 with attribution to Matthew Ketchum, MKUltraman | Study supplier dependencies and downstream exposure. Vendor links may be named, inferred, or unidentified; they are not threat actor attribution labels. Disclosure dates are not attack dates; related notices and record totals can overlap. Coverage depends on published disclosures. |
 | [AI Incident Database (AIID) - Database Snapshots](https://incidentdatabase.ai/research/snapshots/) | Responsible AI Collaborative | Reported incidents involving harms or near harms associated with deployed AI systems. Multiple reports can be linked to a single incident | Weekly full database snapshots in JSON, CSV, and MongoDB archive formats | Identify cases and trace their reporting history. Use incident IDs to deduplicate reports, record the snapshot date, and corroborate actor attribution independently. |
+| [RansomLook](https://www.ransomlook.io/) | RansomLook project and contributors | Continuously updated ransomware group and victim-claim records collected from public sources | Public portal and API; consult current terms and endpoint documentation | Analyze claimed targeting, group activity and temporal patterns. Claims are not independently verified incidents or state attribution; deduplicate and corroborate with independent sources. The ACIG study used an enriched historical subset, not necessarily reproducible from the current live feed. |
 
 Suggested citation for the Japan dataset release reviewed: Ketchum, M. (2026). *Japan Cybersecurity Tracker: Disclosed cyber incidents affecting organizations in Japan* [Data set, version of 2026-11-06]. MKUltraman. https://www.mkultraman.com/japan-cybersecurity-tracker/dataset/
 
@@ -129,6 +132,9 @@ These datasets record or represent relationships among system activities. Their 
 | [MTA-KDD'19](https://github.com/IvanLetteri/MTA-KDD-19) | Ivan Letteri and research collaborators | Public CSV files containing legitimate and malware traffic features | Public repository; verify dataset-specific reuse terms | Malware traffic classification; not malware binaries or actor ground truth. |
 | [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html) | Canadian Institute for Cybersecurity, University of New Brunswick | Labeled benign and attack flows, PCAP and CSV | Public research download via form; citation required | Intrusion detection and flow analysis; split by recording day or scenario and check leakage. |
 | [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) | UNSW Canberra at ADFA | 2,540,044 network records, nine attack categories; PCAP and extracted features | Publisher provides research downloads; consult terms and cite original work | Network attack classification; synthetic attack labels do not establish actor identity. |
+| [NSL-KDD](https://www.unb.ca/cic/datasets/nsl.html) | Canadian Institute for Cybersecurity; NSL-KDD research team | 125,973 standard training records and 22,544 standard test records; derived from KDD Cup 1999 | Public research download links; consult source terms | Historical intrusion classification benchmark; not representative of modern traffic and not independent of KDD Cup 1999. |
+| [ISCX IDS 2012](https://www.unb.ca/cic/datasets/ids.html) | University of New Brunswick, ISCX | Labeled testbed network traffic, including benign and attack activity | Publisher research dataset page; follow access instructions | Historical flow and intrusion detection benchmark. Hold out scenarios or recording periods. |
+| [KDD Cup 1999](https://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html) | KDD Cup organizers; UCI archive | Historical connection records derived from DARPA intrusion evaluation data | Public archive | Historical baseline only; duplicates, outdated traffic and shared ancestry with NSL-KDD constrain evaluation. |
 
 Suggested catalog citation: Behaviour-Centric Cybersecurity Center. (2025). *Data link layer intrusion detection dataset (BCCC-DLLayer-IDS-2025)* [Data set]. York University. https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/
 
@@ -165,6 +171,19 @@ Maliciousness, malware family, and threat actor identity are separate labels. Us
 | Source | Credit | Coverage and access | Research use and limitations |
 | --- | --- | --- | --- |
 | [CICMalDroid2020](https://www.unb.ca/cic/datasets/maldroid-2020.html) | Canadian Institute for Cybersecurity, University of New Brunswick; Mahdavifar et al. | 17,341 collected Android APKs; 11,598 samples in final feature tables; static and dynamic features and network traces. Public research access via download form; citation required | Android malware category classification and robustness evaluation. Categories are not actor labels. The original release is distinct from any augmented or multimodal derivative; exact derivative access is not verified. |
+
+## Insider threat and user behavior datasets
+
+| Source | Credit | Coverage and access | Research use and limitations |
+| --- | --- | --- | --- |
+| [CERT Insider Threat Test Dataset](https://doi.org/10.1184/R1/12841247.v1) | Carnegie Mellon University, Software Engineering Institute and CERT | Synthetic organizational user activity across releases, including r4.2; logon, email, file, web and device events. Public dataset record; consult release-specific terms | UEBA, insider threat detection and identity-risk assessment. Hold out users or scenarios where appropriate; synthetic personas and scenario labels do not identify real threat actors. |
+
+## Synthetic media and deepfake datasets
+
+| Source | Credit | Coverage and access | Research use and limitations |
+| --- | --- | --- | --- |
+| [FaceForensics++](https://github.com/ondyari/FaceForensics) | Andreas Rössler and coauthors | Original and manipulated facial videos; public documentation and code; dataset access requires application and acceptance of terms | Evaluate visual forgery detection; split by source video or identity. Manipulation labels are not operator, author or influence-operation attribution labels. |
+| [Celeb-DF](https://github.com/yuezunli/celeb-deepfakeforensics) | Yuezun Li and coauthors | Real and synthetic celebrity face videos; public documentation; follow dataset access instructions and terms | Evaluate deepfake detection and cross-dataset generalization. Preserve identity/video separation and do not infer campaign or actor identity from synthetic-media labels. |
 
 ## Corrected datasets and research tooling
 
@@ -209,6 +228,8 @@ The following are research-design recommendations, not publisher guarantees.
 - This catalog links to external resources and does not redistribute sample binaries. Each source retains its own terms and access requirements.
 
 ## References for added resources
+
+Related ACIG studies: [Ransomware targeting and state association](https://doi.org/10.60097/ACIG/219041); [continuous identity risk assessment](https://doi.org/10.60097/ACIG/221412); [image-based deepfake detection](https://doi.org/10.60097/ACIG/221087); [intrusion detection using sparse autoencoders](https://doi.org/10.60097/ACIG/213872); [ensemble threat detection](https://doi.org/10.60097/ACIG/210525). These papers describe research uses, not blanket permissions to redistribute datasets. The two synthetic-media datasets have access conditions and are not unrestricted open downloads. Historical IDS sources are included for benchmarking, not as independent modern corpora.
 
 Use the exact release citation supplied by a dataset's maintainers when conducting a study. The following references identify the catalog sources; repository titles use sentence case.
 
