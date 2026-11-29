@@ -212,3 +212,13 @@ Sinay, Y. (2026). *Cyber Attribution*. GitHub. https://github.com/yuval14/Cyber-
 ## License
 
 Original repository content is authored by Yuval Sinay and licensed under CC BY 4.0 unless a specific file states otherwise.
+
+## Related research repositories
+
+- [Artificial Intelligence Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield)
+- [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering)
+- [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling)
+- [Managing the Cyber Frontline](https://github.com/yuval14/Managing-the-Cyber-Frontline)
+- [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books)
+
+[Research portfolio - Yuval Sinay](https://github.com/yuval14)
