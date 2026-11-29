@@ -1,5 +1,11 @@
 # Research Data Library
 
+![Research catalog by category](../Images/research-data-overview.svg)
+
+[Interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Cyber-Attribution/explorer.html) · [JSON snapshot](catalog.json)
+
+The explorer reads the canonical Markdown catalog directly, with a JSON snapshot as fallback. Counts in the static graphic reflect the documented snapshot.
+
 A catalog of cyber research resources organized by data type, including incident records, actor-labeled samples, CTI reports, provenance data, SOC telemetry, emulation datasets, and attribution benchmarks.
 
 ## Credit and terms of use

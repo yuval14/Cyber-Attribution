@@ -1,0 +1,695 @@
+[
+  {
+    "name": "EuRepoC Global Dataset",
+    "url": "https://eurepoc.eu/database/",
+    "category": "Incident and campaign sources",
+    "year": "2022 (v1.0; extraction); 2025 (v1.3.2)",
+    "origin": "Real-world (coded public reports)",
+    "credit": "European Repository of Cyber Incidents (EuRepoC)",
+    "details": "Global cyber incidents since 2000, with more systematic collection since 2023 / Downloadable releases and live table. [Version 1.3 and codebook](https://zenodo.org/records/14965395) / Compare incident, target, and attribution coding. Use incident IDs to avoid counting related rows as separate events."
+  },
+  {
+    "name": "Cyber Events Database 2.0",
+    "url": "https://gotech.umd.edu/cyber-events-database",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (coded public reports)",
+    "credit": "University of Maryland, GoTech and CISSM",
+    "details": "Global cyber events since 2014 / CSV, JSON, and codebook / Compare sectors and observable effects. Event date and publication date represent different observations."
+  },
+  {
+    "name": "Dyadic Cyber Incident Dataset v2.0",
+    "url": "https://doi.org/10.7910/DVN/CQOMYV",
+    "category": "Incident and campaign sources",
+    "year": "2022 (v2.0)",
+    "origin": "Real-world (coded public reports)",
+    "credit": "Brandon Valeriano and dataset collaborators",
+    "details": "Historical incidents in interstate rivalries / Versioned download via Harvard Dataverse / Study rivalry and escalation. Check release coverage before using it for recent events."
+  },
+  {
+    "name": "Cyber Operations Tracker",
+    "url": "https://www.cfr.org/cyber-operations/",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (reported operations)",
+    "credit": "Council on Foreign Relations",
+    "details": "Publicly known state-sponsored incidents since 2005 / Web tracker / Examine suspected sponsorship and targeting. Record the source and confidence of the attribution."
+  },
+  {
+    "name": "Significant Cyber Incidents",
+    "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (reported incidents)",
+    "credit": "Center for Strategic and International Studies",
+    "details": "Selected significant incidents since 2006 / Web timeline / Identify cases and timelines. The selection criteria limit incidence and recovery comparisons."
+  },
+  {
+    "name": "VERIS Community Database",
+    "url": "https://verisframework.org/vcdb.html",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (public disclosures)",
+    "credit": "VERIS Community Database contributors",
+    "details": "Publicly reported security incidents, including data breaches / Open repository linked by VERIS / Compare coded incident characteristics. Public disclosure affects coverage."
+  },
+  {
+    "name": "Cyber Attacks in Times of Conflict",
+    "url": "https://cyberconflicts.protect.ngo/",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (reported conflict incidents)",
+    "credit": "CyberPeace Institute",
+    "details": "Incidents in the context of Russia's war against Ukraine / Public portal / Trace conflict-related activity and reported civilian harm. Distinguish claims from corroborated findings."
+  },
+  {
+    "name": "Campaign escalation registry",
+    "url": "https://scholar.dsu.edu/ccspapers/167/",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (curated campaigns)",
+    "credit": "Salim Arfaoui, Patrick H. Engebretson, and Youssef Dr. Harrath",
+    "details": "54 documented campaigns from 2007 to 2025 / Research publication and registry description / Compare escalation coding. The curated sample supports method validation."
+  },
+  {
+    "name": "Japan Cybersecurity Tracker",
+    "url": "https://www.mkultraman.com/japan-cybersecurity-tracker/dataset/",
+    "category": "Incident and campaign sources",
+    "year": "2026 (documented release)",
+    "origin": "Real-world (disclosures)",
+    "credit": "Matthew Ketchum, MKUltraman",
+    "details": "Organization-level cyber incident disclosures in Japan; one row per organization's notice, with sector, disclosure date, reported attack type, affected records, vendor exposure, and source links / Public summary; CSV available on request. CC BY 4.0 with attribution to Matthew Ketchum, MKUltraman / Study supplier dependencies and downstream exposure. Vendor links may be named, inferred, or unidentified; they are not threat actor attribution labels. Disclosure dates are not attack dates; related notices and record totals can overlap. Coverage depends on published disclosures."
+  },
+  {
+    "name": "AI Incident Database (AIID) - Database Snapshots",
+    "url": "https://incidentdatabase.ai/research/snapshots/",
+    "category": "Incident and campaign sources",
+    "year": "2021 (associated paper)",
+    "origin": "Real-world (reported AI incidents)",
+    "credit": "Responsible AI Collaborative",
+    "details": "Reported incidents involving harms or near harms associated with deployed AI systems. Multiple reports can be linked to a single incident / Weekly full database snapshots in JSON, CSV, and MongoDB archive formats / Identify cases and trace their reporting history. Use incident IDs to deduplicate reports, record the snapshot date, and corroborate actor attribution independently."
+  },
+  {
+    "name": "RansomLook",
+    "url": "https://www.ransomlook.io/",
+    "category": "Incident and campaign sources",
+    "year": "Unverified",
+    "origin": "Real-world (unverified victim claims and public reporting)",
+    "credit": "RansomLook project and contributors",
+    "details": "Continuously updated ransomware group and victim-claim records collected from public sources / Public portal and API; consult current terms and endpoint documentation / Analyze claimed targeting, group activity and temporal patterns. Claims are not independently verified incidents or state attribution; deduplicate and corroborate with independent sources. The ACIG study used an enriched historical subset, not necessarily reproducible from the current live feed."
+  },
+  {
+    "name": "Critical Infrastructure Tracker",
+    "url": "https://cit.eurepoc.eu/",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Derived (real-world EuRepoC records)",
+    "credit": "EuRepoC",
+    "details": "Critical infrastructure incidents in EuRepoC / Public dashboard / Sector filtering. Records share provenance with the parent dataset."
+  },
+  {
+    "name": "SMICI",
+    "url": "https://smici.umd.edu/smici_database",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Real-world (coded incidents)",
+    "credit": "University of Maryland, START",
+    "details": "Cyber-physical and cyber-operational incidents affecting critical infrastructure / Public subset. Full data by request / Find cases with physical or operational impact."
+  },
+  {
+    "name": "Critical Infrastructure Ransomware Attacks",
+    "url": "https://sites.temple.edu/care/cira/",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Real-world (reported ransomware incidents)",
+    "credit": "Temple University, CARE Lab",
+    "details": "Ransomware incidents affecting critical infrastructure / Public project and dataset page / Build ransomware case samples and corroborate operational effects with original reporting."
+  },
+  {
+    "name": "ROCCA",
+    "url": "https://orionpolicy.org/records-of-critical-cyber-attacks-project/",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Real-world (reported incidents)",
+    "credit": "Orion Policy Institute",
+    "details": "Critical incidents affecting governments, infrastructure, and industry / Public dashboard / Compare significant cases across sectors. Review source and attribution on each record."
+  },
+  {
+    "name": "The Observatory",
+    "url": "https://www.16sectors.org/",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Real-world (reported incidents)",
+    "credit": "The Observatory project",
+    "details": "Cross-sector critical infrastructure incidents / Public web catalog / Track verification status when selecting records."
+  },
+  {
+    "name": "Cyber Incident Tracer #HEALTH",
+    "url": "https://cybilportal.org/publications/cyber-incident-tracer-health/",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Real-world (reported incidents)",
+    "credit": "CyberPeace Institute",
+    "details": "Disruptive cyberattacks affecting healthcare / Public resource listing / Identify reported impacts on care and corroborate recovery milestones."
+  },
+  {
+    "name": "Breach Portal",
+    "url": "https://ocrportal.hhs.gov/ocr/breach/breach_frontpage.jsf",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified",
+    "origin": "Real-world (regulatory disclosures)",
+    "credit": "U.S. HHS Office for Civil Rights",
+    "details": "U.S. reports of breaches of protected health information / Public regulatory portal / Confirm disclosures and affected organizations. Patient counts measure breach scope."
+  },
+  {
+    "name": "Electric Disturbance Events and Event-Correlated Outage Dataset",
+    "url": "https://www.eia.gov/electricity/data/disturbance/disturb_events_archive.html",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified (two distinct sources)",
+    "origin": "Real-world (outage records); derived for correlated dataset",
+    "credit": "U.S. Department of Energy and Energy Information Administration",
+    "details": "U.S. electric disturbances and outages from multiple causes / Public archive and downloadable dataset / Corroborate outage scope and timing. Establish the cyber link independently."
+  },
+  {
+    "name": "EDGAR",
+    "url": "https://www.sec.gov/edgar/search/",
+    "category": "Critical infrastructure and service disruption",
+    "year": "Unverified (portal; 8-K Item 1.05 effective 2023)",
+    "origin": "Real-world (regulatory filings)",
+    "credit": "U.S. Securities and Exchange Commission",
+    "details": "Public company filings, including Form 8-K Item 1.05 disclosures / Public search / Corroborate reported business and operational impact. Track incident, discovery, and filing dates separately."
+  },
+  {
+    "name": "CTIBench - CTI-TAA",
+    "url": "https://github.com/maveryn/cti-bench",
+    "category": "Attribution and CTI benchmarks",
+    "year": "2024 (associated paper)",
+    "origin": "Derived (CTI reports and benchmark annotations)",
+    "credit": "CTIBench authors and contributors",
+    "details": "Downloadable threat actor attribution examples / Evaluate attribution from CTI descriptions against benchmark labels."
+  },
+  {
+    "name": "AttackER",
+    "url": "https://arxiv.org/abs/2408.05149",
+    "category": "Attribution and CTI benchmarks",
+    "year": "2024 (preprint)",
+    "origin": "Derived (annotated CTI text)",
+    "credit": "AttackER paper authors and dataset contributors",
+    "details": "Annotated CTI text for named entity recognition. See publication for dataset details / Evaluate entity extraction as an input to attribution analysis."
+  },
+  {
+    "name": "APTMalware",
+    "url": "https://github.com/cyber-research/APTMalware",
+    "category": "Actor- and campaign-labeled malware datasets",
+    "year": "Unverified",
+    "origin": "Real-world (collected malware; report-derived labels)",
+    "credit": "Cyber Research contributors",
+    "details": "3,594 malware samples associated with 12 APT groups. Downloadable sample archives and a CSV mapping sample hashes to public threat intelligence reports / Supports sample-level attribution research. Filter to Windows PE and review the cited reports to distinguish observed group use from authorship or sponsorship."
+  },
+  {
+    "name": "ADAPT",
+    "url": "https://github.com/SecPriv/adapt",
+    "category": "Actor- and campaign-labeled malware datasets",
+    "year": "2024 (associated paper)",
+    "origin": "Real-world (collected samples; curated labels)",
+    "credit": "Aakanksha Saha and the ADAPT project, SecPriv",
+    "details": "The project reports 6,134 samples associated with 92 threat groups and a separate test set of 230 samples with campaign and group labels. Executables and documents are represented. Full samples and feature files require a research access request to the maintainers / Supports campaign-level and group-level association across file types. Confirm access, release identity, labeling provenance, and the usable PE subset before selecting it as an experimental dependency."
+  },
+  {
+    "name": "Cyber Science Lab APT Malware Dataset",
+    "url": "https://cybersciencelab.com/datasets/apt-malware/",
+    "category": "Actor- and campaign-labeled malware datasets",
+    "year": "2020 (associated paper)",
+    "origin": "Real-world (malware samples and derived features)",
+    "credit": "Cyber Science Lab. Research by H. Haddadpajouh, A. Azmoodeh, A. Dehghantanha, and R. M. Parizi",
+    "details": "1,200 malware samples associated with five APT groups. The project describes header, opcode, bytecode, and system-call views and links to its dataset repository / The static views support comparison with the [MVFCC study](https://doi.org/10.1109/ACCESS.2020.3012907). Confirm which views and files are available before reproducing the benchmark."
+  },
+  {
+    "name": "APTnotes",
+    "url": "https://github.com/aptnotes/data",
+    "category": "CTI reports and attribution knowledge bases",
+    "year": "Unverified",
+    "origin": "Real-world (public reports)",
+    "credit": "APTnotes contributors",
+    "details": "Public reports and blogs indexed by title, publisher, date, report hash, and link in CSV and JSON; report files are hosted externally / Supports evidence retrieval, CTI extraction, and source tracing. The index's SHA-1 identifies the report file, not a malware sample. Deduplicate reports and trace shared underlying sources."
+  },
+  {
+    "name": "MITRE ATT&CK Groups",
+    "url": "https://attack.mitre.org/groups/",
+    "category": "CTI reports and attribution knowledge bases",
+    "year": "Unverified (continuously updated)",
+    "origin": "Real-world-derived knowledge base",
+    "credit": "MITRE ATT&CK",
+    "details": "Public mappings from activity groups to reported techniques, software, campaigns, and source references / Supports behavior-based hypothesis comparison. Associated group names can overlap only partially; do not merge all names automatically. Technique coverage reflects public reporting rather than complete actor behavior."
+  },
+  {
+    "name": "MISP Galaxy",
+    "url": "https://github.com/MISP/misp-galaxy",
+    "category": "CTI reports and attribution knowledge bases",
+    "year": "Unverified (continuously updated)",
+    "origin": "Real-world-derived knowledge base",
+    "credit": "MISP Project and contributors",
+    "details": "Machine-readable clusters covering threat actors, tools, malware, and related concepts / Supports vocabulary alignment and enrichment. Distinguish actors, operations, campaigns, and activity clusters; retain source-specific names and provenance when resolving aliases."
+  },
+  {
+    "name": "Malpedia",
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/",
+    "category": "CTI reports and attribution knowledge bases",
+    "year": "Unverified (continuously updated)",
+    "origin": "Real-world (malware catalog and references)",
+    "credit": "Fraunhofer FKIE",
+    "details": "Public malware family catalog with aliases and references, plus [mappings to actor groups](https://malpedia.caad.fkie.fraunhofer.de/actors). Sample access requires an invite-only account / Normalize family labels and corroborate reported group use. Check sample-level evidence before assigning an actor label."
+  },
+  {
+    "name": "dAPTaset",
+    "url": "https://github.com/GiuseppeLaurenza/dAPTaset",
+    "category": "CTI reports and attribution knowledge bases",
+    "year": "2019 (associated paper)",
+    "origin": "Derived (public CTI); tooling",
+    "credit": "Giuseppe Laurenza and Riccardo Lazzeretti",
+    "details": "Research code associated with a semi-automatic method for collecting and mapping APT-related data from public sources / Supports dataset construction and relationship mapping. The repository description does not establish that a complete, current, ready-to-download sample corpus is available; verify data artifacts and dependencies separately."
+  },
+  {
+    "name": "Brandefense Threat Actor Dataset",
+    "url": "https://github.com/BRANDEFENSE/threat-actor-dataset",
+    "category": "CTI reports and attribution knowledge bases",
+    "year": "Unverified (repository release date)",
+    "origin": "Derived (real-world CTI reports and curated relationships)",
+    "credit": "Brandefense and contributors",
+    "details": "Threat actor profiles, aliases, malware, tools and reported techniques; repository advertises JSON, CSV and STIX 2.1 formats and CC BY 4.0. Confirm current release and license before use. / Alias reconciliation and evidence enrichment. Group-level relationships do not establish sample-level attribution; trace each assertion to its original source."
+  },
+  {
+    "name": "DARPA Transparent Computing (TC)",
+    "url": "https://github.com/darpa-i2o/Transparent-Computing",
+    "category": "System provenance and attack investigation datasets",
+    "year": "2020 (Engagement 5 documentation)",
+    "origin": "Controlled / Emulated (instrumented testbeds)",
+    "credit": "DARPA and TC program performers",
+    "details": "Engagement data, CDM schemas, tools, and red-team ground-truth documentation. The main README describes Engagement 5; bulk data are hosted externally / Supports process, file, and network relationship analysis and attack reconstruction. Record engagement, performer, schema, and subset. CADETS, THEIA, TRACE, and other performer streams belong to this program and should not be counted as unrelated corpora. Research-prototype data can be incomplete."
+  },
+  {
+    "name": "DARPA OpTC",
+    "url": "https://github.com/FiveDirections/OpTC-data",
+    "category": "System provenance and attack investigation datasets",
+    "year": "2019 (collection; release year unverified)",
+    "origin": "Controlled / Emulated (enterprise testbed)",
+    "credit": "DARPA, Boston Fusion, Five Directions, BAE, and Provatek",
+    "details": "Windows 10 endpoint telemetry in eCAR, Bro network data, and red-team documentation. The release covers about 500 collected hosts from a 1,000-host test environment; the README reports about 1 TB of compressed JSON-compatible data. Bulk data are hosted externally / Supports enterprise-scale and cross-host investigation. Preserve host, time, and entity identifiers; review the project's errata. Red-team documentation is not equivalent to a complete event-by-event actor label."
+  },
+  {
+    "name": "ATLAS",
+    "url": "https://github.com/purseclab/ATLAS",
+    "category": "System provenance and attack investigation datasets",
+    "year": "2021 (associated paper)",
+    "origin": "Controlled / Emulated (attack scenarios and audit logs)",
+    "credit": "Abdulellah Alsaheel and coauthors, PurSec Lab",
+    "details": "Audit logs, processed experiment inputs, graph and sequence generation code, and attack-investigation experiments / Supports attack-entity identification and reconstruction. The documented evaluation includes manual cleaning and result editing; define and report those decisions when reproducing or automating it. This project is distinct from MITRE ATLAS."
+  },
+  {
+    "name": "StreamSpot",
+    "url": "https://github.com/sbustreamspot/sbustreamspot-data",
+    "category": "System provenance and attack investigation datasets",
+    "year": "2016 (associated paper)",
+    "origin": "Controlled / Emulated (scenario graphs)",
+    "credit": "StreamSpot researchers; raw data credited to the University of Illinois Chicago team",
+    "details": "The ALL dataset contains edges from 600 graphs covering five benign scenario types and one drive-by-download attack scenario type / Supports graph anomaly detection. The published preprocessing removes timestamps, encodes entity and edge types, and collapses some repeated edges. It is less suitable for detailed temporal or text-based forensic reconstruction."
+  },
+  {
+    "name": "SIEVE",
+    "url": "https://www.cybersuite.it/en/sieve-cybersecurity-log-dataset-collection-forsiem-event-classification/",
+    "category": "SOC and multi-source security logs",
+    "year": "2025 (associated paper)",
+    "origin": "Synthetic (generated from log patterns)",
+    "credit": "Pierpaolo Artioli, Vincenzo Dentamaro, Stefano Galantucci, Alessio Magrì, Gianluca Pellegrini, and Gianfranco Semeraro; CYBERSUITE/BV TECH access contact",
+    "details": "Six synthetic log datasets generated with SPICE from public log samples, with different perturbation levels and 30 balanced event classes. CSV columns: `category` and `log`. Access by email request to sieve.requests@bvtech.com, with affiliation, intended use, and a citation commitment / Supports SIEM event classification and log-text robustness evaluation. Class labels follow Elastic Common Schema categorization guidelines. Synthetic event categories are not actor-attribution labels or a provenance graph. Check source-pattern overlap across splits. See the [recommended BibTeX citation](#sieve-dataset-citation)."
+  },
+  {
+    "name": "OTRF Security Datasets",
+    "url": "https://github.com/OTRF/Security-Datasets",
+    "category": "SOC and multi-source security logs",
+    "year": "Unverified (multiple releases)",
+    "origin": "Controlled / Emulated (dataset-specific provenance varies)",
+    "credit": "Roberto Rodriguez, Jose Luis Rodriguez, and OTRF contributors",
+    "details": "Collections of benign and malicious security events from multiple platforms, with project documentation and dataset links / Supports detection analytics and analyst or agent investigation. Choose a specific package and inspect its scenario, background activity, collection method, and labels; the repository is not one uniform provenance dataset."
+  },
+  {
+    "name": "LANL Comprehensive, Multi-Source Cybersecurity Events",
+    "url": "https://csr.lanl.gov/data/cyber1/",
+    "category": "SOC and multi-source security logs",
+    "year": "2015 (dataset citation)",
+    "origin": "Hybrid (operational telemetry and red-team activity)",
+    "credit": "Alexander D. Kent, Los Alamos National Laboratory",
+    "details": "58 consecutive days of de-identified authentication, process, DNS, network-flow, and red-team event data. Approximately 1.65 billion events and 12 GB compressed, according to the publisher / Supports lateral-movement and cross-source analysis. The red-team file labels selected authentication compromise events, not all malicious events or actor identities. De-identification limits semantic interpretation."
+  },
+  {
+    "name": "Splunk BOTS v3",
+    "url": "https://github.com/splunk/botsv3",
+    "category": "SOC and multi-source security logs",
+    "year": "2018 (documented release)",
+    "origin": "Controlled / Emulated (simulated enterprise activity)",
+    "credit": "Splunk BOTS authors and contributors",
+    "details": "SOC investigation data spanning endpoint, network, cloud, and service sources; distributed as a pre-indexed Splunk package / Supports multi-source investigation and query-based agent evaluation. Installation depends on Splunk and documented add-ons; check version compatibility. It is not a neutral raw-log archive or a sample-to-actor attribution benchmark."
+  },
+  {
+    "name": "APT Simulation Datasets",
+    "url": "https://github.com/skrghosh/apt-dataset",
+    "category": "Actor-inspired emulation datasets",
+    "year": "Unverified",
+    "origin": "Controlled / Emulated (actor-inspired scenarios)",
+    "credit": "Sutanu Kumar Ghosh and project collaborators",
+    "details": "Controlled Windows 10 simulations using CALDERA and adversary-emulation guidance, including FIN6, APT29, menuPass, OilRig, and Wizard Spider scenarios; additional malware scenarios and ground-truth documentation are provided / Supports reconstruction and matching observed activity to an emulated behavior profile. A scenario name is an emulation target, not evidence that the real group generated the logs. Hold out complete scenarios or independent runs and avoid learning environment artifacts."
+  },
+  {
+    "name": "BCCC-DLLayer-IDS-2025",
+    "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/",
+    "category": "Network intrusion detection datasets",
+    "year": "2025 (publisher dataset designation)",
+    "origin": "Controlled / Emulated (physical testbed)",
+    "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
+    "details": "Over 4.6 million labeled Layer-2 flows; 503.4 GB of raw Ethernet PCAP across 17 recording days; 352 features in 14 categories extracted using DLLFlowLyzer. Physical enterprise-style testbed with Cisco switches; benign traffic and 10 attack classes spanning ARP, DHCP, VLAN, CDP, STP, impersonation, switch spoofing, and CAM flooding. / Available by request through the dataset page; license and actual download access should be confirmed with the publisher. / Supports protocol-aware intrusion detection, temporal behavior analysis, explainable AI, and network-level evidence extraction. Hold out recording days or independent attack runs and check for MAC-address, topology, and scenario leakage. Attack-class labels are not real-world actor attribution labels."
+  },
+  {
+    "name": "MTA-KDD'19",
+    "url": "https://github.com/IvanLetteri/MTA-KDD-19",
+    "category": "Network intrusion detection datasets",
+    "year": "2020 (paper; data through 2019)",
+    "origin": "Derived / Controlled (captured malware traffic and benign source traces)",
+    "credit": "Ivan Letteri and research collaborators",
+    "details": "Public CSV files containing legitimate and malware traffic features / Public repository; verify dataset-specific reuse terms / Malware traffic classification; not malware binaries or actor ground truth."
+  },
+  {
+    "name": "CIC-IDS2017",
+    "url": "https://www.unb.ca/cic/datasets/ids-2017.html",
+    "category": "Network intrusion detection datasets",
+    "year": "2017 (dataset designation)",
+    "origin": "Controlled / Emulated (generated traffic and executed attacks)",
+    "credit": "Canadian Institute for Cybersecurity, University of New Brunswick",
+    "details": "Labeled benign and attack flows, PCAP and CSV / Public research download via form; citation required / Intrusion detection and flow analysis; split by recording day or scenario and check leakage."
+  },
+  {
+    "name": "UNSW-NB15",
+    "url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+    "category": "Network intrusion detection datasets",
+    "year": "2015 (dataset designation)",
+    "origin": "Controlled / Emulated (testbed normal and synthetic attack traffic)",
+    "credit": "UNSW Canberra at ADFA",
+    "details": "2,540,044 network records, nine attack categories; PCAP and extracted features / Publisher provides research downloads; consult terms and cite original work / Network attack classification; synthetic attack labels do not establish actor identity."
+  },
+  {
+    "name": "NSL-KDD",
+    "url": "https://www.unb.ca/cic/datasets/nsl.html",
+    "category": "Network intrusion detection datasets",
+    "year": "2009 (associated paper)",
+    "origin": "Derived (controlled KDD Cup 1999 data)",
+    "credit": "Canadian Institute for Cybersecurity; NSL-KDD research team",
+    "details": "125,973 standard training records and 22,544 standard test records; derived from KDD Cup 1999 / Public research download links; consult source terms / Historical intrusion classification benchmark; not representative of modern traffic and not independent of KDD Cup 1999."
+  },
+  {
+    "name": "ISCX IDS 2012",
+    "url": "https://www.unb.ca/cic/datasets/ids.html",
+    "category": "Network intrusion detection datasets",
+    "year": "2012 (dataset designation)",
+    "origin": "Controlled / Emulated (testbed traffic)",
+    "credit": "University of New Brunswick, ISCX",
+    "details": "Labeled testbed network traffic, including benign and attack activity / Publisher research dataset page; follow access instructions / Historical flow and intrusion detection benchmark. Hold out scenarios or recording periods."
+  },
+  {
+    "name": "KDD Cup 1999",
+    "url": "https://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html",
+    "category": "Network intrusion detection datasets",
+    "year": "1999 (competition release)",
+    "origin": "Derived (controlled DARPA traffic)",
+    "credit": "KDD Cup organizers; UCI archive",
+    "details": "Historical connection records derived from DARPA intrusion evaluation data / Public archive / Historical baseline only; duplicates, outdated traffic and shared ancestry with NSL-KDD constrain evaluation."
+  },
+  {
+    "name": "BCCC-IoT-APT-ZWave-2026",
+    "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-iot-apt-detection-dataset-bccc-iot-apt-zwave-2026/",
+    "category": "IoT intrusion detection datasets",
+    "year": "2026 (publisher dataset designation)",
+    "origin": "Controlled / Emulated (smart-home testbed)",
+    "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
+    "details": "11 labeled, multi-stage APT scenarios in a Z-Wave smart-home testbed (April-May 2025). Five data sources: IP network traffic, Z-Wave communications, MQTT traffic, device telemetry, and application/service logs. / Available by request through the dataset page. / Evaluate multi-source intrusion detection and attack-stage analysis. Hold out entire episodes to reduce leakage across data sources. The testbed labels describe simulated activity and provide no ground truth for real-world actor attribution."
+  },
+  {
+    "name": "ToN_IoT",
+    "url": "https://research.unsw.edu.au/projects/toniot-datasets",
+    "category": "IoT intrusion detection datasets",
+    "year": "2020 (associated dataset papers; release year unverified)",
+    "origin": "Controlled / Emulated (IoT/IIoT testbed)",
+    "credit": "UNSW Canberra at ADFA",
+    "details": "IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry / Free academic research use with required citations; commercial use requires permission / Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity."
+  },
+  {
+    "name": "EMBER 2018",
+    "url": "https://github.com/elastic/ember",
+    "category": "Static malware research datasets",
+    "year": "2018 (version designation; exact release date unverified)",
+    "origin": "Derived (real-world PE files)",
+    "credit": "Hyrum S. Anderson and Phil Roth. Hosted by Elastic",
+    "details": "Version 2 static features extracted from 1 million Windows PE files scanned in or before 2018. Downloadable feature archive / Historical baseline for static malware detection. The feature archive supports feature-based experiments. Evaluating YARA rules directly requires separately obtained samples."
+  },
+  {
+    "name": "EMBER2024",
+    "url": "https://github.com/FutureComputing4AI/EMBER2024",
+    "category": "Static malware research datasets",
+    "year": "2025 (associated paper and dataset release)",
+    "origin": "Derived (real-world files and labels)",
+    "credit": "Robert J. Joyce, Gideon Miller, Phil Roth, Richard Zak, Elliott Zaresky-Williams, Hyrum Anderson, Edward Raff, and James Holt",
+    "details": "Downloadable features and labels for approximately 3.2 million benign and malicious files across Win32, Win64, .NET, APK, ELF, and PDF / Supports detection, family classification, and behavior prediction. Restrict to Windows PE for PE-only comparisons and align feature definitions across releases."
+  },
+  {
+    "name": "MOTIF",
+    "url": "https://github.com/boozallen/MOTIF",
+    "category": "Static malware research datasets",
+    "year": "2022 (associated paper)",
+    "origin": "Real-world (disarmed samples and derived features)",
+    "credit": "Robert J. Joyce and coauthors. Hosted by Booz Allen Hamilton",
+    "details": "3,095 disarmed Windows PE malware samples from 454 families. Downloadable samples, JSONL metadata, EMBER v2 features, and family aliases / Supports family classification and alias analysis using labels curated from threat intelligence. Account for modified PE header fields when extracting features from the disarmed samples."
+  },
+  {
+    "name": "WinMalware2025",
+    "url": "https://github.com/acsr-du/WinMalware2025",
+    "category": "Static malware research datasets",
+    "year": "2025 (dataset designation; publication year unverified)",
+    "origin": "Real-world (collected malware; curated labels)",
+    "credit": "ACSR contributors, University of Delhi",
+    "details": "The [dataset paper](https://ieeexplore.ieee.org/abstract/document/11290447) reports 401,508 Windows malware samples across 160 families and 16 categories. The repository lists dataset and metadata directories and the CyberClassify curation tool / Supports large-scale family classification research. Verify binary availability and review the automated curation and labeling workflow before selecting a reproducible subset."
+  },
+  {
+    "name": "RawMal-TF",
+    "url": "https://github.com/CS-and-AI/RawMal-TF",
+    "category": "Static malware research datasets",
+    "year": "2025 (preprint)",
+    "origin": "Real-world (collected binaries and derived features)",
+    "credit": "David Bálik, Martin Jureček, and Mark Stamp",
+    "details": "Windows PE binaries grouped by type and family, plus precomputed features. The [dataset paper](https://arxiv.org/abs/2506.23909) reports 17 families and 14 types. The project links to an external download / Supports static feature extraction and YARA evaluation. Family labels were parsed from filenames. Check hash overlap with VirusShare and MalwareBazaar, both used as source collections."
+  },
+  {
+    "name": "MalwareBazaar",
+    "url": "https://bazaar.abuse.ch/",
+    "category": "Static malware research datasets",
+    "year": "2020 (project launch)",
+    "origin": "Real-world (submitted malware samples)",
+    "credit": "abuse.ch and Spamhaus",
+    "details": "Continuously updated malware samples and metadata. The [Community API](https://bazaar.abuse.ch/api/) requires an authentication key and supports queries by hash, signature, tag, and file type / Build a dated Windows PE sample set for temporal evaluation. Corroborate family labels and check hash overlap with other collections."
+  },
+  {
+    "name": "SOREL-20M",
+    "url": "https://github.com/sophos/SOREL-20M",
+    "category": "Static malware research datasets",
+    "year": "2020 (associated paper)",
+    "origin": "Real-world (disarmed samples and derived features)",
+    "credit": "Sophos AI and ReversingLabs",
+    "details": "Approximately 20 million benign and malicious Windows PE records with EMBER v2 features, labels, and metadata. Downloadable data include disarmed malware binaries / Large-scale static detection and false-positive evaluation. Account for modified PE header fields when extracting features from disarmed binaries."
+  },
+  {
+    "name": "BODMAS",
+    "url": "https://whyisyoung.github.io/BODMAS/",
+    "category": "Static malware research datasets",
+    "year": "2021 (associated paper)",
+    "origin": "Real-world (collected PE files and derived features)",
+    "credit": "Limin Yang and the BODMAS project collaborators",
+    "details": "57,293 malicious and 77,142 benign PE samples, with 581 malware families and first-seen metadata. Features and metadata are downloadable. Access to malware binaries is by request / Family classification and temporal evaluation. Use first-seen dates to build chronological splits."
+  },
+  {
+    "name": "MalDICT",
+    "url": "https://github.com/rjjoyce/MalDICT",
+    "category": "Static malware research datasets",
+    "year": "Unverified",
+    "origin": "Derived (real-world malware and capability tags)",
+    "credit": "Robert J. Joyce and the MalDICT paper coauthors",
+    "details": "Malware datasets with behavior, platform, vulnerability exploitation, and packer tags. The project provides static features and disarmed PE downloads / Test whether static features reflect shared capabilities or packers. Check for hash overlap with VirusShare, which supplies the source samples."
+  },
+  {
+    "name": "Microsoft BIG 2015",
+    "url": "https://www.kaggle.com/competitions/malware-classification/data",
+    "category": "Static malware research datasets",
+    "year": "2015 (competition release)",
+    "origin": "Derived (real-world malware byte dumps and assembly)",
+    "credit": "Microsoft, hosted by Kaggle",
+    "details": "Nine malware families. Competition data include hexadecimal byte dumps with PE headers removed and assembly listings / Historical baseline for family classification using bytes or opcodes. Full PE header analysis and structure-dependent YARA evaluation require other samples."
+  },
+  {
+    "name": "CICMalDroid2020",
+    "url": "https://www.unb.ca/cic/datasets/maldroid-2020.html",
+    "category": "Mobile malware research datasets",
+    "year": "2020 (associated dataset paper)",
+    "origin": "Real-world-derived (APK samples and sandbox-extracted features)",
+    "credit": "Canadian Institute for Cybersecurity, University of New Brunswick; Mahdavifar et al.",
+    "details": "17,341 collected Android APKs; 11,598 samples in final feature tables; static and dynamic features and network traces. Public research access via download form; citation required / Android malware category classification and robustness evaluation. Categories are not actor labels. The original release is distinct from any augmented or multimodal derivative; exact derivative access is not verified."
+  },
+  {
+    "name": "CERT Insider Threat Test Dataset",
+    "url": "https://doi.org/10.1184/R1/12841247.v1",
+    "category": "Insider threat and user behavior datasets",
+    "year": "Unverified (r4.2; archive version may differ)",
+    "origin": "Synthetic (simulated users and insider scenarios)",
+    "credit": "Carnegie Mellon University, Software Engineering Institute and CERT",
+    "details": "Synthetic organizational user activity across releases, including r4.2; logon, email, file, web and device events. Public dataset record; consult release-specific terms / UEBA, insider threat detection and identity-risk assessment. Hold out users or scenarios where appropriate; synthetic personas and scenario labels do not identify real threat actors."
+  },
+  {
+    "name": "FaceForensics++",
+    "url": "https://github.com/ondyari/FaceForensics",
+    "category": "Synthetic media and deepfake datasets",
+    "year": "2019 (associated paper)",
+    "origin": "Hybrid (real source videos and manipulated videos)",
+    "credit": "Andreas Rössler and coauthors",
+    "details": "Original and manipulated facial videos; public documentation and code; dataset access requires application and acceptance of terms / Evaluate visual forgery detection; split by source video or identity. Manipulation labels are not operator, author or influence-operation attribution labels."
+  },
+  {
+    "name": "Celeb-DF",
+    "url": "https://github.com/yuezunli/celeb-deepfakeforensics",
+    "category": "Synthetic media and deepfake datasets",
+    "year": "2020 (associated paper)",
+    "origin": "Hybrid (real source videos and generated deepfakes)",
+    "credit": "Yuezun Li and coauthors",
+    "details": "Real and synthetic celebrity face videos; public documentation; follow dataset access instructions and terms / Evaluate deepfake detection and cross-dataset generalization. Preserve identity/video separation and do not infer campaign or actor identity from synthetic-media labels."
+  },
+  {
+    "name": "BinKit",
+    "url": "https://github.com/SoftSec-KAIST/BinKit",
+    "category": "Binary code similarity and authorship datasets",
+    "year": "2021 (initial publication; version 2 release date unverified)",
+    "origin": "Controlled (compiled open-source programs)",
+    "credit": "SoftSec, KAIST and BinKit contributors",
+    "details": "Cross-architecture, compiler and optimization benchmark; repository links to artifacts. Verify release-specific access and file formats. / Quantify compiler and optimization confounding. Source or function identity is not threat actor identity; do not assume Windows PE coverage."
+  },
+  {
+    "name": "Assemblage",
+    "url": "https://github.com/Assemblage-Dataset/Assemblage",
+    "category": "Binary code similarity and authorship datasets",
+    "year": "2024 (associated paper)",
+    "origin": "Controlled (compiled open-source projects)",
+    "credit": "Assemblage project contributors",
+    "details": "Compiled programs with build and source/function metadata. Repository provides project documentation and access instructions; confirm exact subset and release. / Evaluate source lineage, compiler effects and similarity across builds. Split by project and source lineage; verify Windows PE subset."
+  },
+  {
+    "name": "Cisco Talos Binary Function Similarity",
+    "url": "https://github.com/Cisco-Talos/binary_function_similarity",
+    "category": "Binary code similarity and authorship datasets",
+    "year": "2022 (associated USENIX Security paper)",
+    "origin": "Controlled (compiled software and function representations)",
+    "credit": "Cisco Talos and research contributors",
+    "details": "Benchmark artifacts and code for evaluating binary function similarity. Consult release documentation and terms. / Compare function matching across builds. Shared library functions are not independent evidence of common authorship or actor association."
+  },
+  {
+    "name": "CEBin",
+    "url": "https://github.com/Hustcw/CEBin",
+    "category": "Binary code similarity and authorship datasets",
+    "year": "2024 (associated paper); 2025 (reported data release, exact date unverified)",
+    "origin": "Controlled / Derived (compiled software and extracted functions)",
+    "credit": "CEBin research team",
+    "details": "Binary code similarity research framework with linked data and evaluation artifacts. Confirm current availability and source corpus. / Evaluate code reuse and similarity; control for shared libraries and overlapping training corpora. Verify PE coverage before selecting a PE-only subset."
+  },
+  {
+    "name": "BenchMFC",
+    "url": "https://github.com/crowdma/benchmfc",
+    "category": "Malware family evolution and concept drift datasets",
+    "year": "2024 (associated paper)",
+    "origin": "Derived (real-world malware and controlled evaluation splits)",
+    "credit": "BenchMFC research team",
+    "details": "Reported approximately 223,000 samples across 526 families; metadata, static features and benchmark splits are described by the project. Verify downloadable artifacts and terms. / Evaluate temporal drift and family classification. Preserve time order; family labels are not actor labels. [Associated paper](https://doi.org/10.1016/j.cose.2024.103706)."
+  },
+  {
+    "name": "LLM-MFC",
+    "url": "https://github.com/CyberSaR-KAUST/LLM-MFC-A-Large-Language-Model-Based-Malware-Family-Classification-Dataset",
+    "category": "Malware family evolution and concept drift datasets",
+    "year": "Unverified",
+    "origin": "Derived (existing binary corpora and analysis representations)",
+    "credit": "CyberSaR, KAUST and research contributors",
+    "details": "Malware family classification dataset with binary-analysis representations; consult repository documentation for source datasets, labels, access and terms. / Evaluate LLM-assisted static analysis and family classification. Check overlap with upstream corpora and avoid treating generated or extracted representations as independent samples."
+  },
+  {
+    "name": "API Traces for Malware Detection",
+    "url": "https://zenodo.org/records/11079764",
+    "category": "Dynamic malware analysis datasets",
+    "year": "2024 (Zenodo record)",
+    "origin": "Real-world / Controlled (collected malware executed under instrumentation)",
+    "credit": "University of Passau and G DATA research collaborators",
+    "details": "Reported approximately 330,000 execution traces with API calls and associated metadata; consult Zenodo record for files, sizes, license and version. / Evaluate dynamic behavior and compare static versus dynamic evidence. Sandbox observations depend on execution environment; family labels do not identify actors. Outside a static-only PE experiment unless used as a separate comparison."
+  },
+  {
+    "name": "A New Hope for DARPA OpTC",
+    "url": "https://correctedoptc.inria.fr/",
+    "category": "Corrected datasets and research tooling",
+    "year": "2025 (project citation)",
+    "origin": "Derived (controlled OpTC data)",
+    "credit": "F. Majorczyk, B. Pilastre, and F. Dijoud; PIRAT team",
+    "details": "Corrected OpTC data and host/network labeling, with links to data and correction scripts / Addresses identifier inconsistencies and labeling limitations reported by the authors. Record the correction release and labeling procedure. This is derived from OpTC and must not be used as an independent external test corpus against the original."
+  },
+  {
+    "name": "PIDSMaker",
+    "url": "https://github.com/ubc-provenance/PIDSMaker",
+    "category": "Corrected datasets and research tooling",
+    "year": "Unverified",
+    "origin": "Derived (controlled provenance corpora); tooling",
+    "credit": "Tristan Bilot, Baoxiang Jiang, Thomas Pasquier, and collaborators",
+    "details": "Research framework and preprocessed datasets, including DARPA TC, OpTC, ATLASv2, and CARBANAKv2 / Supports consistent experimental pipelines and baseline comparisons. Record code commit, source dataset, preprocessing, retained fields, and splits. Preprocessed subsets are not new independent observations."
+  },
+  {
+    "name": "APT-ClaritySet paper and project repository",
+    "url": "https://arxiv.org/abs/2512.15039",
+    "category": "Research resources requiring access verification",
+    "year": "2025 (preprint; dataset release unverified)",
+    "origin": "Reported real-world-derived; access unverified",
+    "credit": "The paper reports 34,363 samples across 305 groups before deduplication, 25,923 samples across 303 groups after deduplication, and a function-reuse resource",
+    "details": "On November 24, 2026, the GitHub repository returned an empty-repository response. The paper's description is not confirmation of accessible data. Treat it as a candidate requiring author contact or a verified alternative release before planning an experiment."
+  },
+  {
+    "name": "From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage",
+    "url": "https://arxiv.org/abs/2610.10608",
+    "category": "Research resources requiring access verification",
+    "year": "2026 (preprint; dataset release unverified)",
+    "origin": "Unknown (underlying dataset not verified)",
+    "credit": "Research paper on investigation failures and LLM-based SOC alert triage",
+    "details": "Candidate reference for evaluating investigation reliability and triage failures. Verify dataset availability, licensing, labels, and evaluation protocol before experimental use. Not an actor-attribution benchmark."
+  },
+  {
+    "name": "Randomized Controlled Trials for Phishing Triage Agent",
+    "url": "https://arxiv.org/abs/2511.13860",
+    "category": "Research resources requiring access verification",
+    "year": "2025 (preprint; dataset release unverified)",
+    "origin": "Unknown (underlying dataset not verified)",
+    "credit": "Research paper on randomized controlled trials for a phishing triage agent",
+    "details": "Candidate reference for controlled evaluation of phishing triage. Verify underlying data access, licensing, and trial design before reuse. Not an actor-attribution benchmark."
+  },
+  {
+    "name": "APTClass - related authorship survey",
+    "url": "https://doi.org/10.1145/3653973",
+    "category": "Research resources requiring access verification",
+    "year": "2024 (associated survey; dataset release unverified)",
+    "origin": "Reported real-world-derived (malware metadata and CTI labels)",
+    "credit": "Candidate actor-labeled malware metadata resource; versions and coverage may differ.",
+    "details": "Exact primary dataset location, version, hash-to-actor mapping and reuse terms require verification. Do not treat the linked survey as a dataset download."
+  },
+  {
+    "name": "APTracker",
+    "url": "https://doi.org/10.1109/ACCESS.2024.3473021",
+    "category": "Research resources requiring access verification",
+    "year": "2024 (associated paper; data release unverified)",
+    "origin": "Reported real-world (collected malware and curated attribution labels)",
+    "credit": "Paper reports 64,440 samples associated with 22 APT groups and at least 40 malware families.",
+    "details": "Primary download, licensing, PE subset and family-to-actor mapping not independently verified. Candidate for shared-family and temporal attribution evaluation."
+  }
+]

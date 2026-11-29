@@ -1,5 +1,18 @@
 # Cyber Attribution
 
+![Cyber Attribution research portal](Images/research-portal.svg)
+
+[Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/)
+
+## Research at a glance
+
+| Research resources | Data categories | Interactive explorer |
+| ---: | ---: | --- |
+| 77 | 19 | [Open explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Cyber-Attribution/explorer.html) |
+
+Browse the [full research catalog](Research-Data/README.md), or use the explorer to search, filter and export its current entries. Repository content and source-specific access conditions remain authoritative.
+
+
 A public knowledge repository for structured cyber attribution frameworks, references, and analytical notes.
 
 ## Purpose
