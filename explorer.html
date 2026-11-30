@@ -1,6 +1,166 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Data Explorer | Cyber Attribution</title><style>:root{color-scheme:light dark;--bg:#f4f7fa;--panel:white;--ink:#16354e;--muted:#536a7b;--line:#cbd8e2;--accent:#23688e} @media(prefers-color-scheme:dark){:root{--bg:#101c27;--panel:#172936;--ink:#e7f1f8;--muted:#b5c8d4;--line:#395162;--accent:#91c6ed}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:28px 20px}header,article,.stats,.controls{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 16px}h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:10px 0}h2{font-size:20px;margin:0 0 8px}p{margin:8px 0}a{color:var(--accent)}.muted,small{color:var(--muted)}.stats,.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.metric{font-size:30px;font-weight:700;display:block}.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}article{margin:0;overflow-wrap:anywhere}label{display:block;font-size:13px;font-weight:600}input,select,button{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}button{cursor:pointer}button:hover{border-color:var(--accent)}.tag{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:3px 7px;font-size:12px;margin:3px 3px 3px 0}.barrow{display:grid;grid-template-columns:minmax(140px,1fr) 2fr 35px;gap:10px;align-items:center;font-size:13px;margin:5px 0}progress{width:100%;accent-color:var(--accent)}details{margin-bottom:18px}summary{cursor:pointer;font-weight:600}footer{padding:20px 0;color:var(--muted)}</style></head><body><main><header><small>CYBER ATTRIBUTION / RESEARCH DATA</small><h1>Research Data Explorer</h1><p>Search research resources by evidence type, publication year and data origin.</p><p><a href="https://github.com/yuval14/Cyber-Attribution">Repository</a> · <a href="https://github.com/yuval14/Cyber-Attribution/blob/main/Research-Data/README.md">Canonical catalog</a></p></header><div class="stats"><div><small>Resources</small><span class="metric" id="total">—</span></div><div><small>Categories</small><span class="metric" id="categories">—</span></div><div><small>Matching resources</small><span class="metric" id="matches">—</span></div></div><details><summary>Distribution by research category</summary><div id="distribution"></div></details><div class="controls"><div><label for="q">Search</label><input id="q" type="search" placeholder="Dataset, publisher, keyword"></div><div><label for="cat">Category</label><select id="cat"><option value="">All categories</option></select></div><div><label for="origin">Data origin</label><select id="origin"><option value="">All origins</option><option>Real-world</option><option>Synthetic</option><option>Controlled</option><option>Hybrid</option><option>Derived</option><option>Unknown</option></select></div><div><label for="year">Publication year</label><select id="year"><option value="">All years</option></select></div><div><label for="sort">Sort</label><select id="sort"><option value="category">Category</option><option value="name">Name</option><option value="year">Year (newest first)</option></select></div><div><label>Export matching records</label><button id="csv">CSV</button><button id="json">JSON</button></div></div><p id="status" role="status">Loading catalog…</p><div class="results" id="results"></div><footer>Catalog metadata is not a guarantee of data access or ground-truth attribution. Consult each publisher’s terms. Derived resources and research papers are not necessarily independent datasets. Original repository content: Yuval Sinay, CC BY 4.0 unless otherwise stated.</footer><noscript>JavaScript is required for filtering. Use the canonical catalog linked above.</noscript></main><script>
-const $=id=>document.getElementById(id);let all=[],shown=[];function parse(md){let category='',out=[];for(const l of md.split(/\r?\n/)){if(l.startsWith('## '))category=l.slice(3);if(category==='Selecting data for an attribution study')break;if(!/^\| (?:\[|APTClass)/.test(l)||category==='Browse by data type')continue;let p=l.slice(2,-2).split(' | ');if(p.length<5)continue;let link=p[0].match(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/);out.push({name:p[0].replace(/\[([^\]]+)\]\([^)]+\)/g,'$1'),url:link?link[2]:'',category,year:p[1],origin:p[2],credit:p[3],details:p.slice(4).join(' / ')})}return out}
-function node(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}function options(id,vals){for(const v of vals){const o=node('option',v);o.value=v;$(id).append(o)}}function yr(r){return (r.year.match(/\b(?:19|20)\d{2}\b/)||[''])[0]}
-function render(){let q=$('q').value.toLowerCase();shown=all.filter(r=>(!q||JSON.stringify(r).toLowerCase().includes(q))&&(!$('cat').value||r.category===$('cat').value)&&(!$('origin').value||r.origin.toLowerCase().includes($('origin').value.toLowerCase()))&&(!$('year').value||r.year.includes($('year').value)));let sort=$('sort').value;shown.sort((a,b)=>sort==='year'?Number(yr(b))-Number(yr(a)):sort==='name'?a.name.localeCompare(b.name):a.category.localeCompare(b.category)||a.name.localeCompare(b.name));$('matches').textContent=shown.length;$('results').replaceChildren();for(const r of shown){let card=node('article'),h=node('h2'),link=node('a',r.name);if(/^https?:\/\//.test(r.url)){link.href=r.url;link.rel='noopener';h.append(link)}else h.textContent=r.name;card.append(h,node('small',r.category),node('div'));let tags=card.lastChild;tags.append(node('span',r.year,'tag'),node('span',r.origin,'tag'));card.append(node('p',r.credit,'muted'),node('p',r.details));$('results').append(card)}if(!shown.length)$('results').append(node('p','No matching resources.'))}
-function exportData(kind){let keys=['name','url','category','year','origin','credit','details'];let csv=v=>'"'+String(v??'').replace(/^[=+\-@\t\r]/,"'$&").replace(/"/g,'""')+'"';let body=kind==='json'?JSON.stringify(shown,null,2):[keys.join(','),...shown.map(r=>keys.map(k=>csv(r[k])).join(','))].join('\r\n');let url=URL.createObjectURL(new Blob([body],{type:kind==='json'?'application/json':'text/csv;charset=utf-8'}));let a=node('a');a.href=url;a.download='cyber-attribution-catalog.'+kind;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-async function init(){try{let response=await fetch('https://raw.githubusercontent.com/yuval14/Cyber-Attribution/main/Research-Data/README.md');if(!response.ok)throw Error();all=parse(await response.text());if(!all.length)throw Error();$('status').textContent='Source: current repository Markdown catalog.'}catch(e){try{let response=await fetch('Research-Data/catalog.json');if(!response.ok)throw Error();all=await response.json();$('status').textContent='Source: bundled catalog snapshot.'}catch(e){$('status').textContent='Unable to load catalog. Use the canonical catalog link above.';return}}let cats=[...new Set(all.map(r=>r.category))].sort();$('total').textContent=all.length;$('categories').textContent=cats.length;options('cat',cats);options('year',[...new Set(all.flatMap(r=>r.year.match(/\b(?:19|20)\d{2}\b/g)||[]))].sort().reverse());let counts=cats.map(c=>[c,all.filter(r=>r.category===c).length]);for(const [c,n] of counts){let row=node('div','','barrow'),p=node('progress');p.max=Math.max(...counts.map(x=>x[1]));p.value=n;p.setAttribute('aria-label',c);row.append(node('span',c),p,node('span',String(n)));$('distribution').append(row)}render()}for(const id of ['q','cat','origin','year','sort'])$(id).addEventListener(id==='q'?'input':'change',render);$('csv').onclick=()=>exportData('csv');$('json').onclick=()=>exportData('json');init();</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7fa">
+<title>Cyber Attribution | Research Data Observatory</title>
+<style>
+:root{color-scheme:light;--ink:#172b3a;--muted:#687782;--line:#dfe5e9;--surface:#fff;--canvas:#f4f6f8;--navy:#142b3d;--blue:#175e86;--blue-soft:#e8f2f7;--gold:#b89443;--green:#327362;--shadow:0 3px 12px #172b3a0a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{background:var(--surface);border-bottom:1px solid var(--line)}.topbar-inner{max-width:1500px;min-height:62px;margin:auto;padding:0 28px;display:flex;align-items:center;gap:28px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:750;white-space:nowrap}.brand-mark{width:30px;height:30px;border:1px solid #c8d4db;border-radius:50%;display:grid;place-items:center;color:var(--blue);font-size:16px}.nav{display:flex;gap:22px;align-items:center;margin-left:auto;color:#4b5b65;font-size:12px}.nav a{color:inherit}.nav .active{color:var(--blue);font-weight:700}.nav-cta{padding:7px 11px;border:1px solid var(--line);border-radius:5px}
+main{max-width:1500px;margin:auto;padding:24px 28px 46px}.hero{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px 28px;margin-bottom:16px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-62px;top:-72px;width:230px;height:230px;border:1px solid #e7edf0;border-radius:50%;box-shadow:0 0 0 28px #f8fafb,0 0 0 57px #fbfcfc}.eyebrow{font-size:10px;letter-spacing:.15em;font-weight:800;color:var(--blue);text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:clamp(28px,3vw,40px);font-weight:500;line-height:1.12;margin:6px 0}.hero p{color:var(--muted);max-width:720px;margin:0}.hero-links{display:flex;gap:16px;margin-top:14px;font-size:12px;font-weight:650}.hero-links a{display:inline-flex;align-items:center;gap:5px}
+.overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}.metric{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between}.metric-label{font-size:11px;color:var(--muted)}.metric-value{font-size:22px;font-weight:750;color:var(--navy);line-height:1}
+.workspace{display:grid;grid-template-columns:228px minmax(0,1fr);gap:16px;align-items:start}.sidebar{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:14px;position:sticky;top:14px}.sidehead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.sidehead strong{font-size:12px;letter-spacing:.08em}.clear{border:0;background:none;color:var(--blue);font:inherit;font-size:11px;font-weight:650;cursor:pointer;padding:2px}.filter-group{border-top:1px solid #edf0f2;padding:12px 0}.filter-group:last-child{padding-bottom:2px}.filter-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:10px;font-weight:800;letter-spacing:.11em;color:#60707b;text-transform:uppercase}.filter-count{display:inline-grid;place-items:center;min-width:17px;height:17px;border-radius:50%;background:#eef2f4;color:#62717a;font-size:10px;letter-spacing:0}.checks{display:grid;gap:7px}.check{display:flex;align-items:flex-start;gap:8px;font-size:11px;color:#3b4b55;cursor:pointer}.check input{margin:2px 0 0;accent-color:var(--blue)}.check span{flex:1}.check small{color:#88949a}.sidebar-search input{width:100%;border:1px solid var(--line);border-radius:5px;padding:9px 10px;font:inherit;font-size:12px;outline:none}.sidebar-search input:focus,select:focus{border-color:#78a9c1;box-shadow:0 0 0 2px #dcecf4}.year-select,.sort-select{width:100%;border:1px solid var(--line);border-radius:5px;background:white;padding:8px;font:inherit;font-size:11px;color:var(--ink)}
+.content{min-width:0}.toolbar{display:flex;align-items:center;gap:12px;justify-content:space-between;margin:1px 0 10px}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border-radius:999px;background:var(--navy);color:#fff;padding:5px 10px;font-size:10px;font-weight:650;line-height:1.2}.chip button{border:0;background:transparent;color:#d7e6ed;padding:0 0 0 7px;cursor:pointer;font-size:13px}.chip.clear-chip{background:var(--blue-soft);color:var(--blue)}.toolbar-actions{display:flex;align-items:center;gap:7px;flex-shrink:0}.toolbar-actions label{font-size:10px;color:var(--muted)}.toolbar-actions select{border:1px solid var(--line);border-radius:5px;background:white;padding:7px;font:inherit;font-size:11px}.export{border:1px solid var(--line);border-radius:5px;background:white;padding:7px 9px;color:#455660;font:inherit;font-size:10px;cursor:pointer}.export:hover{border-color:var(--blue);color:var(--blue)}
+.results-head{display:flex;justify-content:space-between;align-items:center;margin:9px 2px 10px;color:var(--muted);font-size:11px}.results-head strong{color:var(--ink)}.results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:8px;min-height:220px;padding:15px 15px 12px;box-shadow:var(--shadow);display:flex;flex-direction:column}.card:before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:var(--card-accent,var(--blue))}.card-top{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;margin-bottom:10px}.card h2{font-family:Georgia,serif;font-size:18px;line-height:1.16;font-weight:600;margin:0;overflow-wrap:anywhere}.card h2 a{color:var(--ink)}.card h2 a:hover{color:var(--blue)}.ribbon{position:absolute;right:-28px;top:10px;transform:rotate(39deg);background:#d5c184;color:#51401d;font-size:8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 27px}.category{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:800;margin-bottom:6px}.pills{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 9px}.pill{display:inline-flex;align-items:center;border:1px solid #e0e6e9;border-radius:4px;background:#f8fafb;color:#54636d;padding:3px 6px;font-size:9px;line-height:1.2}.pill.origin{background:#edf5f2;border-color:#d9e9e2;color:#39705f}.card p{font-size:11px;line-height:1.45;color:#576772;margin:0 0 8px}.publisher{font-weight:650;color:#42545f!important}.card-bottom{display:flex;align-items:center;gap:12px;border-top:1px solid #edf0f2;padding-top:9px;margin-top:auto;font-size:10px;font-weight:700}.card-bottom a{white-space:nowrap}.card-bottom .access{margin-left:auto;color:#64737c;font-weight:500;font-size:9px;text-align:right}.empty{grid-column:1/-1;border:1px dashed #c7d2d8;border-radius:8px;background:#fff;padding:36px;text-align:center;color:var(--muted)}.status{font-size:10px;color:var(--muted);margin:0 2px 8px}.status.error{color:#a14438}
+footer{margin-top:22px;border-top:1px solid var(--line);padding:15px 2px;color:var(--muted);font-size:10px;line-height:1.55}noscript{display:block;padding:12px;background:#fff}
+@media(max-width:1100px){.results{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{gap:13px}.topbar-inner{gap:16px}}
+@media(max-width:760px){.topbar-inner{padding:10px 16px;min-height:54px}.nav a:not(.nav-cta){display:none}.nav{gap:8px}main{padding:15px 14px 30px}.hero{padding:19px 18px}.hero:after{opacity:.5;right:-130px}.overview{gap:7px}.metric{padding:10px}.metric-label{font-size:9px}.metric-value{font-size:19px}.workspace{grid-template-columns:1fr}.sidebar{position:static;padding:12px}.filter-layout{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.filter-group{padding:9px 0}.sidebar-search{grid-column:1/-1}.toolbar{align-items:flex-start;flex-direction:column}.toolbar-actions{width:100%;flex-wrap:wrap}.results{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.overview{grid-template-columns:repeat(3,minmax(0,1fr))}.results{grid-template-columns:1fr}.card{min-height:190px}.hero-links{flex-wrap:wrap}.brand{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+<a class="brand" href="https://github.com/yuval14/Cyber-Attribution"><span class="brand-mark" aria-hidden="true">◈</span><span>CYBER ATTRIBUTION</span></a>
+<nav class="nav" aria-label="Main navigation"><a href="https://github.com/yuval14/Cyber-Attribution">Repository</a><a class="active" href="https://yuval14.github.io/Cyber-Attribution/explorer.html">Research Data</a><a href="https://github.com/yuval14/Cyber-Attribution/tree/main/Frameworks">Frameworks</a><a href="https://github.com/yuval14/Cyber-Attribution/tree/main/Threat-Hunting">Threat Hunting</a><a class="nav-cta" href="https://github.com/yuval14/Cyber-Attribution/blob/main/Research-Data/README.md">Catalog ↗</a></nav>
+</div></div>
+<main>
+<section class="hero">
+<div class="eyebrow">Research Data Observatory</div><h1>Explore the research landscape</h1>
+<p>Discover datasets, incident records, telemetry, benchmarks, and research resources for cyber attribution. Filter the catalog by research domain, release, year, and data origin.</p>
+<div class="hero-links"><a href="https://github.com/yuval14/Cyber-Attribution">⌂ Repository home</a><a href="https://github.com/yuval14/Cyber-Attribution/blob/main/Research-Data/README.md">↗ Full catalog</a></div>
+</section>
+<section class="overview" aria-label="Catalog overview">
+<div class="metric"><span class="metric-label">Research resources</span><span class="metric-value" id="total">-</span></div>
+<div class="metric"><span class="metric-label">Research domains</span><span class="metric-value" id="categories">-</span></div>
+<div class="metric"><span class="metric-label">Current results</span><span class="metric-value" id="matches">-</span></div>
+</section>
+<div class="workspace">
+<aside class="sidebar" aria-label="Catalog filters">
+<div class="sidehead"><strong>FILTERS</strong><button class="clear" id="clear">Clear all</button></div>
+<div class="filter-layout">
+<div class="filter-group sidebar-search"><label class="filter-title" for="q">Search resources</label><input id="q" type="search" placeholder="Dataset, publisher, keyword…" autocomplete="off"></div>
+<div class="filter-group"><div class="filter-title">Research domain <span class="filter-count" id="category-count">-</span></div><div class="checks" id="category-filters"></div></div>
+<div class="filter-group"><div class="filter-title">Data origin <span class="filter-count" id="origin-count">-</span></div><div class="checks" id="origin-filters"></div></div>
+<div class="filter-group"><label class="filter-title" for="year">Publication year</label><select class="year-select" id="year"><option value="">Any year</option></select></div>
+<div class="filter-group"><label class="filter-title" for="sort">Sort results</label><select class="sort-select" id="sort"><option value="category">Research domain</option><option value="name">Name A-Z</option><option value="year">Newest first</option></select></div>
+</div>
+</aside>
+<section class="content" aria-label="Research resources">
+<div class="toolbar"><div class="chips" id="active-filters" aria-live="polite"></div><div class="toolbar-actions"><label>Export</label><button class="export" id="csv">CSV</button><button class="export" id="json">JSON</button></div></div>
+<div class="results-head"><span id="summary">Loading catalog…</span><span>Cards show catalog metadata</span></div>
+<p class="status" id="status" role="status">Loading the research catalog…</p>
+<div class="results" id="results"></div>
+</section>
+</div>
+<footer>Catalog metadata is not a guarantee of data access, completeness, or ground-truth attribution. Consult each publisher’s terms and preserve the original meaning and confidence of source labels. Derived resources and research papers are not necessarily independent datasets. Original repository content: Yuval Sinay, CC BY 4.0 unless otherwise stated.</footer>
+<noscript>JavaScript is required for filtering. Use the full catalog linked above.</noscript>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let all=[],shown=[],selectedCategories=new Set(),selectedOrigins=new Set();
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function cells(line){return line.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(x=>x.trim())}
+function parse(md){
+ let category="",out=[];
+ for(const line of md.split(/\r?\n/)){
+  if(line.startsWith("## ")){category=line.slice(3).trim();continue}
+  if(category==="Selecting data for an attribution study")break;
+  if(!line.startsWith("|"))continue;
+  const cols=cells(line);
+  if(!cols.length||/^:?-{2,}/.test(cols[0])||/^(Source|Type|Dataset|Resource)$/i.test(cols[0]))continue;
+  if(cols.length<7||!/^\[[^\]]+\]\(https?:\/\//.test(cols[0]))continue;
+  const match=cols[0].match(/^\[([^\]]+)\]\((https?:\/\/[^)]+)\)/);
+  if(!match)continue;
+  out.push({name:match[1],url:match[2],category,year:cols[1]||"Unverified",origin:cols[2]||"Unknown",credit:cols[3]||"",coverage:cols[4]||"",access:cols[5]||"",details:cols.slice(6).join(" / ")});
+ }
+ return out
+}
+function yearOf(r){return (r.year.match(/\b(?:19|20)\d{2}\b/)||[""])[0]}
+function addOption(select,value,label){const o=document.createElement("option");o.value=value;o.textContent=label||value;select.append(o)}
+function filterCounts(key,values){
+ const remaining=all.filter(r=>(!$("q").value||JSON.stringify(r).toLowerCase().includes($("q").value.toLowerCase()))&&(!$("year").value||r.year.includes($("year").value))&&([...selectedCategories].length===0||key==="category"||selectedCategories.has(r.category))&&([...selectedOrigins].length===0||key==="origin"||[...selectedOrigins].some(x=>r.origin.toLowerCase().includes(x.toLowerCase()))));
+ return Object.fromEntries(values.map(v=>[v,remaining.filter(r=>key==="category"?r.category===v:r.origin.toLowerCase().includes(v.toLowerCase())).length]))
+}
+function makeChecks(containerId,values,selected,key){
+ const root=$(containerId);root.replaceChildren();const counts=filterCounts(key,values);
+ for(const value of values){
+  const label=document.createElement("label");label.className="check";
+  const input=document.createElement("input");input.type="checkbox";input.value=value;input.checked=selected.has(value);input.addEventListener("change",()=>{input.checked?selected.add(value):selected.delete(value);refresh()});
+  const name=document.createElement("span");name.textContent=value;
+  const count=document.createElement("small");count.textContent=counts[value]??0;
+  label.append(input,name,count);root.append(label);
+ }
+}
+function render(){
+ const q=$("q").value.trim().toLowerCase(),year=$("year").value;
+ shown=all.filter(r=>(!q||JSON.stringify(r).toLowerCase().includes(q))&&(!year||r.year.includes(year))&&(!selectedCategories.size||selectedCategories.has(r.category))&&(!selectedOrigins.size||[...selectedOrigins].some(x=>r.origin.toLowerCase().includes(x.toLowerCase()))));
+ const mode=$("sort").value;
+ shown.sort((a,b)=>mode==="year"?Number(yearOf(b)||0)-Number(yearOf(a)||0):mode==="name"?a.name.localeCompare(b.name):a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
+ $("matches").textContent=shown.length.toLocaleString();$("summary").innerHTML="<strong>"+shown.length.toLocaleString()+"</strong> resources found";
+ const root=$("results");root.replaceChildren();
+ if(!shown.length){const empty=document.createElement("div");empty.className="empty";empty.textContent=all.length?"No resources match these filters. Clear a filter or try another search.":"The catalog is not available right now.";root.append(empty);return}
+ for(const r of shown){
+  const card=document.createElement("article");card.className="card";
+  const ribbon=document.createElement("span");ribbon.className="ribbon";ribbon.textContent=/dataset|benchmark|data/i.test(r.name+" "+r.category)?"DATA RESOURCE":"RESEARCH";
+  const category=document.createElement("div");category.className="category";category.textContent=r.category;
+  const heading=document.createElement("h2");const link=document.createElement("a");link.href=r.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=r.name;heading.append(link);
+  const top=document.createElement("div");top.className="card-top";top.append(heading);card.append(ribbon,category,top);
+  const pills=document.createElement("div");pills.className="pills";
+  const year=document.createElement("span");year.className="pill";year.textContent=r.year;
+  const origin=document.createElement("span");origin.className="pill origin";origin.textContent=r.origin;
+  pills.append(year,origin);card.append(pills);
+  if(r.credit){const publisher=document.createElement("p");publisher.className="publisher";publisher.textContent=r.credit;card.append(publisher)}
+  const summary=document.createElement("p");summary.textContent=[r.coverage,r.details].filter(Boolean).join(" ");card.append(summary);
+  const bottom=document.createElement("div");bottom.className="card-bottom";
+  const source=document.createElement("a");source.href=r.url;source.target="_blank";source.rel="noopener noreferrer";source.textContent="Open source ↗";
+  const catalog=document.createElement("a");catalog.href="https://github.com/yuval14/Cyber-Attribution/blob/main/Research-Data/README.md";catalog.target="_blank";catalog.rel="noopener noreferrer";catalog.textContent="Catalog ↗";
+  const access=document.createElement("span");access.className="access";access.textContent=r.access?strip(r.access):"Source terms apply";
+  bottom.append(source,catalog,access);card.append(bottom);root.append(card)
+ }
+}
+function strip(text){const tmp=document.createElement("div");tmp.innerHTML=text;return (tmp.textContent||tmp.innerText||"").replace(/\s+/g," ").trim()}
+function renderChips(){
+ const root=$("active-filters");root.replaceChildren();let active=[];
+ selectedCategories.forEach(x=>active.push([x,selectedCategories]));selectedOrigins.forEach(x=>active.push([x,selectedOrigins]));
+ if($("year").value)active.push([$("year").value,null]);
+ if($("q").value.trim())active.push(['Search: '+$("q").value.trim(),null]);
+ for(const [label,set] of active){const chip=document.createElement("span");chip.className="chip";chip.append(document.createTextNode(label));const button=document.createElement("button");button.type="button";button.setAttribute("aria-label","Remove "+label+" filter");button.textContent="×";button.onclick=()=>{if(set)set.delete(label);else if(label===""+$("year").value)$("year").value="";else if(label.startsWith("Search: "))$("q").value="";refresh()};chip.append(button);root.append(chip)}
+ if(!active.length){const chip=document.createElement("span");chip.className="chip clear-chip";chip.textContent="All resources";root.append(chip)}
+}
+function refresh(){
+ const categories=[...new Set(all.map(r=>r.category))].sort(),origins=[...new Set(all.map(r=>r.origin).filter(Boolean))].sort();
+ makeChecks("category-filters",categories,selectedCategories,"category");makeChecks("origin-filters",origins,selectedOrigins,"origin");
+ $("category-count").textContent=selectedCategories.size||categories.length;$("origin-count").textContent=selectedOrigins.size||origins.length;
+ renderChips();render()
+}
+function clearFilters(){selectedCategories.clear();selectedOrigins.clear();$("q").value="";$("year").value="";$("sort").value="category";refresh()}
+function exportData(kind){
+ const keys=["name","url","category","year","origin","credit","coverage","access","details"];
+ const csv=v=>'"'+String(v??"").replace(/^[=+\-@\t\r]/,"'$&").replace(/"/g,'""')+'"';
+ const body=kind==="json"?JSON.stringify(shown,null,2):[keys.join(","),...shown.map(r=>keys.map(k=>csv(r[k])).join(","))].join("\r\n");
+ const url=URL.createObjectURL(new Blob([body],{type:kind==="json"?"application/json":"text/csv;charset=utf-8"}));
+ const a=document.createElement("a");a.href=url;a.download="cyber-attribution-catalog."+kind;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+async function init(){
+ try{
+  let response=await fetch("https://raw.githubusercontent.com/yuval14/Cyber-Attribution/main/Research-Data/README.md");
+  if(!response.ok)throw Error("Catalog request failed");
+  all=parse(await response.text());if(!all.length)throw Error("No catalog rows found");
+  $("status").textContent="Showing the current catalog from the repository.";
+ }catch(error){
+  try{const response=await fetch("Research-Data/catalog.json");if(!response.ok)throw Error("Snapshot unavailable");all=await response.json();$("status").textContent="Showing the bundled catalog snapshot."}
+  catch(fallback){$("status").textContent="Unable to load the catalog. Open the full catalog to browse current resources."; $("status").classList.add("error");$("summary").textContent="Catalog unavailable";render();return}
+ }
+ const categories=[...new Set(all.map(r=>r.category))].sort();
+ const years=[...new Set(all.flatMap(r=>r.year.match(/\b(?:19|20)\d{2}\b/g)||[]))].sort((a,b)=>Number(b)-Number(a));
+ $("total").textContent=all.length.toLocaleString();$("categories").textContent=categories.length.toLocaleString();
+ years.forEach(y=>addOption($("year"),y,y));refresh()
+}
+$("q").addEventListener("input",refresh);$("year").addEventListener("change",refresh);$("sort").addEventListener("change",render);$("clear").addEventListener("click",clearFilters);
+$("csv").addEventListener("click",()=>exportData("csv"));$("json").addEventListener("click",()=>exportData("json"));
+init();
+</script>
+</body>
+</html>
