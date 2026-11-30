@@ -39,3 +39,5 @@ Lilli (2026), particularly the discussion of ambiguity and the Israeli and Alban
 - Lilli, E. (2026). Strategic alignment: Explaining Iran’s integration of offensive cyber operations into its military strategy under supreme leader Ali Khamenei. *Journal of Cyber Policy*. Advance online publication. https://doi.org/10.1080/23738871.2026.2756627
 
 [Back to core attribution frameworks](Cyber-Attribution-Frameworks.md)
+
+For the separate legal assessment of State responsibility, see [International Law and State Responsibility in Cyber Attribution](International-Law-and-State-Responsibility.md).
