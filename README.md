@@ -182,6 +182,9 @@ For five separate attribution questions, confidence judgments, and a visual fram
 
 [Five Analytical Dimensions of Cyber Attribution](Frameworks/Five-Analytical-Dimensions-of-Cyber-Attribution.md)
 
+
+For the separate legal assessment of State responsibility, see [International Law and State Responsibility in Cyber Attribution](Frameworks/International-Law-and-State-Responsibility.md).
+
 ## Analytical layers
 
 | Layer | Main question | Example output |
