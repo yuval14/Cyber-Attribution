@@ -67,6 +67,16 @@ Suggested citation for the Japan dataset release reviewed: Ketchum, M. (2026). *
 
 Suggested citation for AIID: McGregor, S. (2021). Preventing repeated real world AI failures by cataloging incidents: The AI Incident Database. *Proceedings of the AAAI Conference on Artificial Intelligence, 35*(17), 15458-15463. https://doi.org/10.1609/aaai.v35i17.17817
 
+## Conflict and political event datasets
+
+These sources provide conventional-conflict or broader political-event context for cyber attribution and early-warning research. They are not cyber incident or actor-attribution datasets.
+
+| Source | Publication year | Data origin | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
+| --- | --- | --- | --- | --- | --- | --- |
+| [UCDP Georeferenced Event Dataset (GED)](https://ucdp.uu.se/downloads/) | 2026 (Global version 26.1) | Real-world (coded armed-conflict events) | Uppsala Conflict Data Program (UCDP), Uppsala University | Georeferenced event-level data on organized violence and armed conflict | Download center with datasets, codebooks, and version history | Use as a conventional-conflict baseline or comparator alongside cyber incident data. GED is not a cyber incident or attribution dataset; its fatality-based event scope omits latent cyber activity and many non-fatal events. |
+| [POLECAT Weekly Data](https://doi.org/10.7910/DVN/AJGVIT) | 2023 (initial deposit; versioned releases) | Derived (machine-coded news reports) | Program on Geostrategic Risk and POLECAT contributors | Geolocated and time-stamped political events coded from news in multiple languages | Weekly data releases via Harvard Dataverse; see [companion documentation](https://doi.org/10.7910/DVN/LMFPIP) | Provides non-fatal political-event context for conflict early warning. It is not a cyber-specific incident or attribution dataset; news coverage, coding, and source access constrain interpretation. |
+| [ICEWS Coded Event Data (historical)](https://doi.org/10.7910/DVN/28075) | 2015 (Version 37.0; collection discontinued in 2023) | Derived (automatically coded news reports) | Integrated Crisis Early Warning System (ICEWS) contributors; Harvard Dataverse | Historical coded interactions between sociopolitical actors | Versioned archive and documentation on Harvard Dataverse | Useful for reproducing or comparing legacy event-based forecasting studies. Collection ended on April 11, 2023; POLECAT is a related successor. Not a cyber-specific dataset or a substitute for current POLECAT releases. |
+
 ## Critical infrastructure and service disruption
 
 | Source | Publication year | Data origin | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
