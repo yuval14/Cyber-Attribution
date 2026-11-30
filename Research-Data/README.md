@@ -228,6 +228,7 @@ Maliciousness, malware family, and threat actor identity are separate labels. Us
 | --- | --- | --- | --- | --- | --- |
 | [A New Hope for DARPA OpTC](https://correctedoptc.inria.fr/) | 2025 (project citation) | Derived (controlled OpTC data) | F. Majorczyk, B. Pilastre, and F. Dijoud; PIRAT team | Corrected OpTC data and host/network labeling, with links to data and correction scripts | Addresses identifier inconsistencies and labeling limitations reported by the authors. Record the correction release and labeling procedure. This is derived from OpTC and must not be used as an independent external test corpus against the original. |
 | [PIDSMaker](https://github.com/ubc-provenance/PIDSMaker) | Unverified | Derived (controlled provenance corpora); tooling | Tristan Bilot, Baoxiang Jiang, Thomas Pasquier, and collaborators | Research framework and preprocessed datasets, including DARPA TC, OpTC, ATLASv2, and CARBANAKv2 | Supports consistent experimental pipelines and baseline comparisons. Record code commit, source dataset, preprocessing, retained fields, and splits. Preprocessed subsets are not new independent observations. |
+| [Cybersecurity Dataset Observatory](https://traffic-arclab.github.io/observatory/) | 2026 (associated preprint) | Curated secondary index and research infrastructure | Francesco Cerasuolo, Gabriele Mangiacapre, and Antonio Pescapè; Traffic Research Group, University of Napoli Federico II | Open catalog of network-traffic datasets for AI in cybersecurity, including dataset descriptions, access links, and introducing papers; the associated [paper](https://arxiv.org/abs/2611.20812) describes the observatory | Use it to discover candidate network-traffic sources and follow each record to its original publisher. The observatory is an index, not a dataset or an actor-attribution benchmark; verify source metadata, labels, access, and terms at the original source. |
 
 ## Research resources requiring access verification
 
@@ -293,6 +294,8 @@ MISP Project. (n.d.). *MISP galaxy* [Knowledge base]. GitHub. Retrieved November
 MITRE. (n.d.). *Groups*. MITRE ATT&CK. Retrieved November 24, 2026, from https://attack.mitre.org/groups/
 
 Open Threat Research Forge. (n.d.). *Security datasets* [Data set collection]. GitHub. https://github.com/OTRF/Security-Datasets
+
+Cerasuolo, F., Mangiacapre, G., & Pescapè, A. (2026). *The cybersecurity dataset observatory: Which data for AI in cybersecurity?* [Preprint]. arXiv. https://arxiv.org/abs/2611.20812
 
 PIRAT team. (2025). *A new hope for DARPA OpTC: Correction and labeling of the dataset DARPA OpTC* [Project website]. https://correctedoptc.inria.fr/
 
