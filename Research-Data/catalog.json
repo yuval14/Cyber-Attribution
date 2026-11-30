@@ -700,5 +700,32 @@
     "origin": "Curated secondary index and research infrastructure",
     "credit": "Francesco Cerasuolo, Gabriele Mangiacapre, and Antonio Pescapè; Traffic Research Group, University of Napoli Federico II",
     "details": "Open catalog of network-traffic datasets for AI in cybersecurity, including dataset descriptions, access links, and introducing papers. Associated paper: https://arxiv.org/abs/2611.20812 / Use it to discover candidate network-traffic sources and follow each record to its original publisher. The observatory is an index, not a dataset or an actor-attribution benchmark; verify source metadata, labels, access, and terms at the original source."
+  },
+  {
+    "name": "UCDP Georeferenced Event Dataset (GED)",
+    "url": "https://ucdp.uu.se/downloads/",
+    "category": "Conflict and political event datasets",
+    "year": "2026 (Global version 26.1)",
+    "origin": "Real-world (coded armed-conflict events)",
+    "credit": "Uppsala Conflict Data Program (UCDP), Uppsala University",
+    "details": "Georeferenced event-level data on organized violence and armed conflict / Download center with datasets, codebooks, and version history / Use as a conventional-conflict baseline or comparator alongside cyber incident data. GED is not a cyber incident or attribution dataset; its fatality-based event scope omits latent cyber activity and many non-fatal events."
+  },
+  {
+    "name": "POLECAT Weekly Data",
+    "url": "https://doi.org/10.7910/DVN/AJGVIT",
+    "category": "Conflict and political event datasets",
+    "year": "2023 (initial deposit; versioned releases)",
+    "origin": "Derived (machine-coded news reports)",
+    "credit": "Program on Geostrategic Risk and POLECAT contributors",
+    "details": "Geolocated and time-stamped political events coded from news in multiple languages / Weekly data releases via Harvard Dataverse; see the companion documentation at https://doi.org/10.7910/DVN/LMFPIP / Can provide non-fatal political-event context for conflict early warning. It is not a cyber-specific incident or attribution dataset; news coverage, coding, and source access constrain interpretation."
+  },
+  {
+    "name": "ICEWS Coded Event Data (historical)",
+    "url": "https://doi.org/10.7910/DVN/28075",
+    "category": "Conflict and political event datasets",
+    "year": "2015 (Version 37.0; collection discontinued in 2023)",
+    "origin": "Derived (automatically coded news reports)",
+    "credit": "Integrated Crisis Early Warning System (ICEWS) contributors; Harvard Dataverse",
+    "details": "Historical coded interactions between sociopolitical actors / Versioned archive and documentation on Harvard Dataverse; collection discontinued on April 11, 2023, with POLECAT identified as a related successor / Useful for reproducing or comparing legacy event-based forecasting studies. Not a cyber-specific dataset, and not a substitute for current POLECAT releases."
   }
 ]
