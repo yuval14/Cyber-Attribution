@@ -691,5 +691,14 @@
     "origin": "Reported real-world (collected malware and curated attribution labels)",
     "credit": "Paper reports 64,440 samples associated with 22 APT groups and at least 40 malware families.",
     "details": "Primary download, licensing, PE subset and family-to-actor mapping not independently verified. Candidate for shared-family and temporal attribution evaluation."
+  },
+  {
+    "name": "Cybersecurity Dataset Observatory",
+    "url": "https://traffic-arclab.github.io/observatory/",
+    "category": "Corrected datasets and research tooling",
+    "year": "2026 (associated preprint)",
+    "origin": "Curated secondary index and research infrastructure",
+    "credit": "Francesco Cerasuolo, Gabriele Mangiacapre, and Antonio Pescapè; Traffic Research Group, University of Napoli Federico II",
+    "details": "Open catalog of network-traffic datasets for AI in cybersecurity, including dataset descriptions, access links, and introducing papers. Associated paper: https://arxiv.org/abs/2611.20812 / Use it to discover candidate network-traffic sources and follow each record to its original publisher. The observatory is an index, not a dataset or an actor-attribution benchmark; verify source metadata, labels, access, and terms at the original source."
   }
 ]
