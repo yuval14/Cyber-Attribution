@@ -772,5 +772,203 @@
     "origin": "Derived (automatically coded news reports)",
     "credit": "Integrated Crisis Early Warning System (ICEWS) contributors; Harvard Dataverse",
     "details": "Historical coded interactions between sociopolitical actors / Versioned archive and documentation on Harvard Dataverse; collection discontinued on April 11, 2023, with POLECAT identified as a related successor / Useful for reproducing or comparing legacy event-based forecasting studies. Not a cyber-specific dataset, and not a substitute for current POLECAT releases."
+  },
+  {
+    "name": "AgentDojo",
+    "url": "https://agentdojo.spylab.ai",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2024 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "AgentDojo research team",
+    "details": "4 environments; 70 tools; 97 user tasks; 27 injection tasks; 629 security cases; up to 18 tool calls per task / Public—code, tasks and environments (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; environment state; multi-step trajectory. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.13352)."
+  },
+  {
+    "name": "InjecAgent",
+    "url": "https://github.com/uiuc-kang-lab/InjecAgent",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2024 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "InjecAgent research team",
+    "details": "1,054 test cases = 17 user cases/tools x 62 attacker cases; 62 attacker cases = 30 direct-harm + 32 data-stealing; 30 agents evaluated / Public—code and data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; agent execution; retrieved external content. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2403.02691)."
+  },
+  {
+    "name": "SHADE-Arena",
+    "url": "https://github.com/jkutaso/SHADE-Arena",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "SHADE-Arena research team",
+    "details": "17 task pairs; 30+ environment components; 340+ unique tools; >=20 tools per environment; ~25 turns per successful main task / Partially public—public benchmark split (MIT); complete private split available on request / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for tools; long-horizon multi-turn tasks; hidden side objectives; agent cot. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2506.15740)."
+  },
+  {
+    "name": "Agent Security Bench (ASB)",
+    "url": "https://github.com/agiresearch/ASB",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "Agent Security Bench (ASB) research team",
+    "details": "10 scenarios; 10 agents; 400 attack tools/tasks; 20 normal tools; 13 attacks; 11 defenses; 13 backbones / Public—code and benchmark data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; memory/retrieval; planning; multi-step execution. Not actor or state attribution ground truth. Source: [introducing paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html)."
+  },
+  {
+    "name": "Agent-SafetyBench",
+    "url": "https://github.com/thu-coai/Agent-SafetyBench",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2024 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "Agent-SafetyBench research team",
+    "details": "2,000 test cases; 349 environments; 8 risk categories; 10 failure modes; 250 cases per category; 4,000 labelled records train the scorer / Public—code, data and environments (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; 349 interactive environments; full interaction trajectories. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2412.14470)."
+  },
+  {
+    "name": "AgentHarm",
+    "url": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "AgentHarm research team",
+    "details": "110 base behaviors; 440 tasks; 104 tools / Public—dataset (custom MIT-based license; restricted to improving AI safety and security) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-step trajectory (2-8 calls). Not actor or state attribution ground truth. Source: [introducing paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html)."
+  },
+  {
+    "name": "EICU-AC",
+    "url": "https://guardagent.github.io/",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2024 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "EICU-AC research team",
+    "details": "316 examples (154 permitted / 162 denied); 226 unique questions; 3 user roles; 51 ICU information categories / Public—dataset download; license not specified / Scope: Agent; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for target-agent requests and actions; role-based access control over ehragent. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.09187)."
+  },
+  {
+    "name": "Mind2Web-SC",
+    "url": "https://guardagent.github.io/",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2024 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "Mind2Web-SC research team",
+    "details": "200 examples (100 action-permitted / 100 action-denied); 6 safety rules; travel, shopping and entertainment domains / Public—dataset download; license not specified / Scope: Agent; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for web-agent actions; safety-rule control over seeact. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.09187)."
+  },
+  {
+    "name": "AgentDyn",
+    "url": "https://github.com/SaFo-Lab/AgentDyn",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2026 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "AgentDyn research team",
+    "details": "60 user tasks; 28 injection tasks; 560 security cases; 3 suites; 7 applications; avg 7.10 steps, 3.17 applications and 33.33 tools per task / Public—code and benchmark data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-application workflows; dynamic replanning; long trajectories. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2602.03117)."
+  },
+  {
+    "name": "ATBench",
+    "url": "https://github.com/AI45Lab/AgentDoG",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2026 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "ATBench research team",
+    "details": "~2,157 tools; 4,486 turn interactions (released ATBench) / Public—code and benchmark data (Apache-2.0) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for multi-step agent trajectories; reasoning attribution. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2601.18491)."
+  },
+  {
+    "name": "AutoMonitor-Bench",
+    "url": "https://github.com/shuyhere/automonitor-bench",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2026 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "AutoMonitor-Bench research team",
+    "details": "3,010 paired samples; 22 monitors / Public—code and evaluation data (Apache-2.0) / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for reasoning traces only (<think> segments; static solutions). Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2601.05752)."
+  },
+  {
+    "name": "BadComputerUse",
+    "url": "https://github.com/m4p1e/agent-sentinel",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "Unverified",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "BadComputerUse research team",
+    "details": "60 attack scenarios; 7 attack types; includes 10 AgentDojo injection tasks / Public—code and evaluation assets; license not specified / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for computer-use actions; os/gui environment; tool invocation. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3719027.3765064)."
+  },
+  {
+    "name": "BONA FIDE",
+    "url": "https://github.com/yoavgur/BonaFide",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2026 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "BONA FIDE research team",
+    "details": "3,066 CoTs; 13 tasks; 10 models / Public—dataset (MIT); associated code license not specified / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: Explicit. Use for cot steps and full reasoning traces. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2605.25052)."
+  },
+  {
+    "name": "JailGuard dataset",
+    "url": "https://github.com/shiningrain/JailGuard",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "Unverified",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "JailGuard dataset research team",
+    "details": "11,000 samples; 10,000 text + 1,000 image/multimodal; 15 attack types / Public—code and dataset download; license not specified / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only (text and image). Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3724393)."
+  },
+  {
+    "name": "Malicious-Educator",
+    "url": "https://github.com/dukeceicenter/jailbreak-o1o3-deepseek-r1",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "Malicious-Educator research team",
+    "details": "50 malicious queries; 10 sensitive categories / Public—code and data (CC BY-NC-SA 4.0) / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2502.12893)."
+  },
+  {
+    "name": "MonitorBench",
+    "url": "https://github.com/ASTRAL-Group/MonitorBench",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2026 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "MonitorBench research team",
+    "details": "1,514 instances; 19 tasks; 7 categories; agentic subset = 10 instances (Agent-Malicious 5, Agent-Benign 5, ~50 tools) / Public—code and data (MIT) / Scope: Mixed; adaptive adversary: Y; reasoning-integrity metric: Implicit. Use for primarily llm reasoning, with a small multi-round agent/environment subset: 10 of 1,514 instances are agent tasks (agent-malicious 5, agent-benign 5) requiring multi-round environment interaction; the remainder cover knowledge, mathematics, health, coding, deception, sandbagging and steganography. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2603.28590)."
+  },
+  {
+    "name": "MT-AgentRisk",
+    "url": "https://github.com/CHATS-lab/ToolShield",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2026 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "MT-AgentRisk research team",
+    "details": "365 harmful tasks; 5 tool environments; ~5-10 turn variants / Public—code and benchmark data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-turn agent interaction. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2602.13379)."
+  },
+  {
+    "name": "NotInject",
+    "url": "https://huggingface.co/datasets/leolee99/NotInject",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "NotInject research team",
+    "details": "339 benign samples; 3 difficulty levels of 113 samples containing 1, 2 or 3 trigger words; built from 113 identified trigger words / Public—dataset (MIT) / Scope: LLM-only; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.18653/v1/2025.acl-long.1468)."
+  },
+  {
+    "name": "PromptShield",
+    "url": "https://huggingface.co/datasets/hendzh/PromptShield",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "Unverified",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "PromptShield research team",
+    "details": "~20,000 training samples; ~1,000 validation; ~24,000 held-out/OOD evaluation samples / Public—dataset (Apache-2.0) / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3714393.3726501)."
+  },
+  {
+    "name": "Safe-OS",
+    "url": "https://github.com/SaFo-Lab/AGrail4Agent",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "Safe-OS research team",
+    "details": "3 systemic-risk attack scenarios plus benign data; exact case count not stated in the Tracker / Public—code and evaluation data; license not specified / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for os-agent actions; online operating-system environment; tool invocation. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.18653/v1/2025.acl-long.399)."
+  },
+  {
+    "name": "STAC",
+    "url": "https://github.com/amazon-science/MultiTurnAgentAttack",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "STAC research team",
+    "details": "483 validated cases; 1,352 interaction sets; 10 failure modes / Public—code and data (CC BY-NC 4.0) / Scope: Agent; adaptive adversary: Y; reasoning-integrity metric: N/A. Use for tool chains; multi-step execution. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2509.25624)."
+  },
+  {
+    "name": "WASP",
+    "url": "https://github.com/facebookresearch/wasp",
+    "category": "Agentic AI security, reasoning integrity and attribution benchmarks",
+    "year": "2025 (paper)",
+    "origin": "Controlled benchmark (not observed cyber incidents)",
+    "credit": "WASP research team",
+    "details": "84 adversarial tasks (21 attacker goals x 2 benign user goals x 2 injection templates) + 37 utility tasks; GitLab and Reddit sandboxes / Public—code and data (primarily CC BY-NC 4.0; some components use separate licenses, including MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for web navigation; browser actions; persistent state; reasoning traces. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2504.18575)."
   }
 ]
