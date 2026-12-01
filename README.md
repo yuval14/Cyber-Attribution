@@ -35,6 +35,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 | AI-based cyber attribution | AI-assisted evidence processing, graph analysis, explainable attribution, human-in-the-loop validation, and model limitations |
 | Cyber attack creativity assessment | Defender-oriented scoring of attack novelty, trust exploitation, cross-domain integration, deception, operational planning, and paradigm-shifting effects |
 | Offensive planning and targeting | High-level military, intelligence, and national-security planning frameworks used to understand targeting logic, prioritisation, and integration of cyber effects into broader operations |
+| Attribution warfare | Counter-attribution, narrative integrity, evidence independence and strategic amplification |
 | Influence operations attribution | Frameworks and workflows for Information Influence Operations (IIO) and FIMI analysis |
 | Investigation techniques | Structured analytic techniques, alternative hypotheses, challenge analysis, and pre-mortem review |
 | Incident response frameworks | Incident response lifecycles, playbooks, CSIRT maturity, evidence preservation, and post incident learning |
@@ -63,6 +64,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 │   ├── Criteria for Assessing the Creativity Level of Cyber Attacks v1.0.png
 │   └── README.md
 ├── Frameworks/
+│   ├── Attribution-Warfare-and-Counter-Attribution.md
 │   ├── AI-Based-Cyber-Attribution.md
 │   ├── Cyber-Attribution-Frameworks.md
 │   ├── Public-and-Collective-Attribution-Literature.md
@@ -184,6 +186,10 @@ For five separate attribution questions, confidence judgments, and a visual fram
 
 
 For the separate legal assessment of State responsibility, see [International Law and State Responsibility in Cyber Attribution](Frameworks/International-Law-and-State-Responsibility.md).
+
+For attribution warfare, counter-attribution and strategic influence, including a proposed narrative integrity assessment:
+
+[Attribution Warfare, Counter-Attribution and Strategic Influence](Frameworks/Attribution-Warfare-and-Counter-Attribution.md)
 
 ## Analytical layers
 
