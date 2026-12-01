@@ -375,6 +375,20 @@ When writing cyber attribution assessments, include a short reasoning discipline
 | Evidence gaps | Control evidence, independent corroboration, infrastructure reuse history |
 | Confidence impact | Confidence reduced from high to moderate pending additional corroboration |
 
+## Complementary practitioner guidance (NHI Mgmt Group, 2026)
+
+The [Structured Analytic Techniques for CTI Guide](https://nhimg.org/structured-analytic-techniques-guide) complements the existing methods with practical guidance on information quality, competing hypotheses, independent challenge, sensitivity testing, and reassessment triggers.
+
+| Technique | Suggested attribution application |
+|---|---|
+| Quality of Information Check | Trace provenance, identify dependent reporting, and assess collection gaps |
+| Team A/Team B | Develop competing explanations separately and compare their evidentiary foundations |
+| Red Team Analysis | Challenge assumptions about adversary motives and possible deception |
+| Indicators of Change | Record observations that would trigger reassessment, with review ownership |
+| Sensitivity Analysis | Remove or downgrade critical evidence and reassess each attribution dimension |
+
+Treat this guide as a secondary practitioner resource, not peer-reviewed research or an authoritative intelligence standard. The publisher discloses AI-assisted preparation. Verify substantive claims against Heuer, the US Government Tradecraft Primer, and ICD 203. Retain the repository's existing FIRST/NATO likelihood scale rather than mixing probability scales. Separate evidence independence from the independence of reviewers.
+
 ## References
 
 Caltagirone, S., Pendergast, A., & Betz, C. (2013). *The diamond model of intrusion analysis*. ThreatConnect.
@@ -388,6 +402,8 @@ Janis, I. L. (1972). *Victims of groupthink: A psychological study of foreign-po
 Kent, S. (1964). Words of estimative probability. *Studies in Intelligence, 8*(4), 49-65.
 
 Klein, G. (2007). Performing a project premortem. *Harvard Business Review, 85*(9), 18-19.
+
+NHI Mgmt Group. (2026, October 27). *Structured analytic techniques for CTI guide: Reducing bias in threat assessments*. https://nhimg.org/structured-analytic-techniques-guide
 
 North Atlantic Treaty Organization. (2016). *AJP-2.1 allied joint doctrine for intelligence procedures*. NATO Standardization Office.
 
