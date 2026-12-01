@@ -387,6 +387,15 @@
     "details": "Approximately 13 million evidence records across one million incidents with analyst triage labels; dataset access described in paper / Evaluate evidence-to-alert-to-incident triage traceability. Triage labels are not actor identity or state responsibility labels; verify available join keys."
   },
   {
+    "name": "EDR Telemetry Project",
+    "url": "https://www.edr-telemetry.com/",
+    "category": "Telemetry coverage and evidence availability",
+    "year": "Live resource (no fixed release)",
+    "origin": "Third-party capability assessment (community-maintained)",
+    "credit": "EDR Telemetry Project maintainers and contributors",
+    "details": "Feature-level comparison of endpoint telemetry capabilities across EDR products and endpoint agents; website and [source repository](https://github.com/tsale/EDR-Telemetry). External link only; source license [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). / Assess potential evidence availability and collection bias. Product capability is not proof of enabled collection, retention, successful ingestion, detection, prevention, or actor attribution. Verify version, configuration, platform and actual sensor health locally; pending responses are unknown, not confirmed absence."
+  },
+  {
     "name": "APT Simulation Datasets",
     "url": "https://github.com/skrghosh/apt-dataset",
     "category": "Actor-inspired emulation datasets",
