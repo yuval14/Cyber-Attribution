@@ -351,6 +351,42 @@
     "details": "SOC investigation data spanning endpoint, network, cloud, and service sources; distributed as a pre-indexed Splunk package / Supports multi-source investigation and query-based agent evaluation. Installation depends on Splunk and documented add-ons; check version compatibility. It is not a neutral raw-log archive or a sample-to-actor attribution benchmark."
   },
   {
+    "name": "LLNL Wintap ACME",
+    "url": "https://gdo-wintap.llnl.gov/",
+    "category": "SOC and multi-source security logs",
+    "year": "Unverified",
+    "origin": "Controlled / Emulated (simulated Windows enterprise)",
+    "credit": "Lawrence Livermore National Laboratory (LLNL)",
+    "details": "Windows process, file and network telemetry in Parquet; data dictionary and downloads at source / Evaluate event-to-asset and evidence-source linkage. Testbed observations are not independent actor-attribution labels."
+  },
+  {
+    "name": "SOCBED",
+    "url": "https://github.com/fkie-cad/socbed-eval-acsac-2021",
+    "category": "SOC and multi-source security logs",
+    "year": "2021 (ACSAC evaluation)",
+    "origin": "Controlled / Emulated (testbed)",
+    "credit": "Fraunhofer FKIE and SOCBED contributors",
+    "details": "Logs and alerts from 40 runs across two logging configurations; evaluation repository links to data / Evaluate how collection coverage changes visible evidence and analyst conclusions. Repeated runs are not independent real-world incidents."
+  },
+  {
+    "name": "LANL Unified Host and Network Data Set",
+    "url": "https://csr.lanl.gov/data/2017/",
+    "category": "SOC and multi-source security logs",
+    "year": "2017 (dataset designation)",
+    "origin": "Real-world (de-identified enterprise telemetry)",
+    "credit": "Los Alamos National Laboratory (LANL)",
+    "details": "Approximately 90 days of Windows host events (JSON) and NetFlow (CSV), with consistent anonymized identities; download form at source / Link endpoints to network activity across sources. Anonymization and aggregation limit interpretation; no actor-attribution ground truth is established."
+  },
+  {
+    "name": "Microsoft GUIDE",
+    "url": "https://arxiv.org/abs/2407.09017v4",
+    "category": "SOC and multi-source security logs",
+    "year": "2024 (associated paper)",
+    "origin": "Real-world (analyst-labeled security incidents)",
+    "credit": "Microsoft; Scott Freitas, Jovan Kalajdjieski, Amir Gharib, and Robert McCann",
+    "details": "Approximately 13 million evidence records across one million incidents with analyst triage labels; dataset access described in paper / Evaluate evidence-to-alert-to-incident triage traceability. Triage labels are not actor identity or state responsibility labels; verify available join keys."
+  },
+  {
     "name": "APT Simulation Datasets",
     "url": "https://github.com/skrghosh/apt-dataset",
     "category": "Actor-inspired emulation datasets",
