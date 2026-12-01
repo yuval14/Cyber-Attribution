@@ -131,3 +131,18 @@ FACT is not included in the verified comparison because its original framework d
 ## Static PE research cross-reference
 
 The [Static PE Evidence and Attribution Comparison](Static-PE-Evidence-and-Attribution-Comparison.md) separates malicious-content detection, family classification, campaign linkage, actor attribution and State responsibility. Multiple correlated rules are not independent corroboration. Model scores, label quality, source reliability and analytic confidence require separate records. The framework index was corrected on 18 October 2026 to remove the unsupported EBAM label and to distinguish final-edition years from earlier online publication.
+
+
+## Telemetry coverage and evidence observability
+
+The [EDR Telemetry Project](https://www.edr-telemetry.com/) is a third-party reference for endpoint telemetry capabilities, not a measurement of detection effectiveness or attribution accuracy. The following proposed analytical states distinguish evidence absence from collection limitations:
+
+| State | Interpretation |
+| --- | --- |
+| Observed | Relevant evidence was recorded and retrieved. |
+| Not Observed | No relevant evidence was retrieved despite verified applicable collection, retention, ingestion and query coverage. |
+| Not Observable | The relevant activity cannot be observed through the assessed collection path. |
+| Partially Observable | Only part of the required activity or fields is observable. |
+| Unknown | Actual collection capability or collection health is not established. |
+
+Record product and version, OS, sensor configuration, required event fields, time window, retention, ingestion, query scope and independent validation. Separate capability from actual collection and evidence independence. Missing evidence is not evidence of absence without a justified expectation of observation. The states are a proposed research rubric, not a validated scoring model or a taxonomy supplied by the external project. Do not translate its feature scores directly into attribution confidence. See the [research catalog](../Research-Data/README.md#telemetry-coverage-and-evidence-availability).
