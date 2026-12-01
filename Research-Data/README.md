@@ -30,6 +30,7 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | Reports and knowledge bases | [CTI reports and attribution knowledge bases](#cti-reports-and-attribution-knowledge-bases) | Evidence retrieval, name reconciliation, and hypothesis comparison |
 | Host provenance | [System provenance and attack investigation datasets](#system-provenance-and-attack-investigation-datasets) | Causal reconstruction, graph analysis, and attack investigation |
 | Security telemetry | [SOC and multi-source security logs](#soc-and-multi-source-security-logs) | SIEM event classification, cross-source investigation, and detection analytics |
+| Telemetry coverage | [Telemetry coverage and evidence availability](#telemetry-coverage-and-evidence-availability) | Assess potential observability and collection bias |
 | Adversary emulation | [Actor-inspired emulation datasets](#actor-inspired-emulation-datasets) | Controlled evaluation against a specified emulated behavior |
 | Network telemetry | [Network intrusion detection datasets](#network-intrusion-detection-datasets) | Layer-2 behavior, protocol-aware detection, and temporal analysis |
 | IoT telemetry | [IoT intrusion detection datasets](#iot-intrusion-detection-datasets) | Multi-source IoT detection and attack-stage analysis |
@@ -146,6 +147,14 @@ These datasets record or represent relationships among system activities. Their 
 | [SOCBED](https://github.com/fkie-cad/socbed-eval-acsac-2021) | 2021 (ACSAC evaluation) | Controlled / Emulated (testbed) | Fraunhofer FKIE and SOCBED contributors | Logs and alerts from 40 runs across two logging configurations; evaluation repository links to data | Evaluate how collection coverage changes visible evidence and analyst conclusions. Repeated runs are not independent real-world incidents. |
 | [LANL Unified Host and Network Data Set](https://csr.lanl.gov/data/2017/) | 2017 (dataset designation) | Real-world (de-identified enterprise telemetry) | Los Alamos National Laboratory (LANL) | Approximately 90 days of Windows host events (JSON) and NetFlow (CSV), with consistent anonymized identities; download form at source | Link endpoints to network activity across sources. Anonymization and aggregation limit interpretation; no actor-attribution ground truth is established. |
 | [Microsoft GUIDE](https://arxiv.org/abs/2407.09017v4) | 2024 (associated paper) | Real-world (analyst-labeled security incidents) | Microsoft; Scott Freitas, Jovan Kalajdjieski, Amir Gharib, and Robert McCann | Approximately 13 million evidence records across one million incidents with analyst triage labels; dataset access described in paper | Evaluate evidence-to-alert-to-incident triage traceability. Triage labels are not actor identity or state responsibility labels; verify available join keys. |
+
+## Telemetry coverage and evidence availability
+
+| Source | Publication year | Data origin | Credit | Coverage and access | Research use and limitations |
+| --- | --- | --- | --- | --- | --- |
+| [EDR Telemetry Project](https://www.edr-telemetry.com/) | Live resource (no fixed release) | Third-party capability assessment (community-maintained) | EDR Telemetry Project maintainers and contributors | Feature-level comparison of endpoint telemetry capabilities across EDR products and endpoint agents; website and [source repository](https://github.com/tsale/EDR-Telemetry). External link only; source license [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). | Assess potential evidence availability and collection bias. Product capability is not proof of enabled collection, retention, successful ingestion, detection, prevention, or actor attribution. Verify version, configuration, platform and actual sensor health locally; pending responses are unknown, not confirmed absence. |
+
+This is a capability reference, not an event dataset. See [evidence observability assessment](../Frameworks/Source-and-Evidence-Evaluation.md#telemetry-coverage-and-evidence-observability) for the proposed analytical method.
 
 ## Actor-inspired emulation datasets
 
