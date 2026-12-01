@@ -69,11 +69,11 @@ function parse(md){
   if(category==="Selecting data for an attribution study")break;
   if(!line.startsWith("|"))continue;
   const cols=cells(line);
-  if(!cols.length||/^:?-{2,}/.test(cols[0])||/^(Source|Type|Dataset|Resource)$/i.test(cols[0]))continue;
-  if(cols.length<7||!/^\[[^\]]+\]\(https?:\/\//.test(cols[0]))continue;
-  const match=cols[0].match(/^\[([^\]]+)\]\((https?:\/\/[^)]+)\)/);
+  if(cols.length<5||/^:?-{2,}/.test(cols[0])||/^(Source|Type|Dataset|Resource)$/i.test(cols[0]))continue;
+  const match=cols[0].match(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/);
   if(!match)continue;
-  out.push({name:match[1],url:match[2],category,year:cols[1]||"Unverified",origin:cols[2]||"Unknown",credit:cols[3]||"",coverage:cols[4]||"",access:cols[5]||"",details:cols.slice(6).join(" / ")});
+  const name=cols[0].replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/g,"$1");
+  out.push({name,url:match[2],category,year:cols[1]||"Unverified",origin:cols[2]||"Unknown",credit:cols[3]||"",coverage:cols.length>=6?cols[4]:"",access:cols.length>=7?cols[5]:"",details:cols.length>=7?cols.slice(6).join(" / "):cols[cols.length-1]||""});
  }
  return out
 }
