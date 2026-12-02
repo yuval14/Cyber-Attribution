@@ -36,7 +36,7 @@ This document maps attribution research, professional guidance and adjacent anal
 | 28 | The FACT Attribution Framework | 2025 | Shavers, B. (2025). *The FACT Attribution Framework v1.0*. https://doi.org/10.5281/ZENODO.17745959 |
 | 29 | HexAttribution Model | 2026 | Szulcsányi, V., & Magyar, S. (2026). A comparative analysis of threat models in the context of cyber threat attribution. *International Journal of Information Security, 25*, Article 105. https://doi.org/10.1007/s10207-026-01272-8 |
 | 30 | Operational Analytic Confidence Rubric | 2026 | Szewczyk, Z. (2026). Making analytic confidence visible: An operational rubric for cyber analysis. *The Cyber Defense Review, 11*(3). https://doi.org/10.55682/cdr/rm2g-74cw |
-| 31 | Technical–political APT attribution framework (proposed) | 2026 | Lin, X., Zhou, Y., Lu, H., Liu, Y., Song, J., Du, J., & Tian, Z. (2026). Critical review and paradigm reconstruction for APT attack attribution. *Journal of Cybersecurity, 4*(5), 2–17. https://doi.org/10.20172/j.issn.2097-3136.260622. Chinese-language review proposing a framework that connects technical evidence and political context and reports attribution uncertainty. |
+| 31 | Technical–political APT attribution framework (proposed) | 2026 | Lin X X，Zhou Y H，Lu H，et al. Critical review and paradigm reconstruction for APT attack attribution[J]. Journal of Cybersecurity，2026，4（5）： 2 - 17. DOI: [10.20172/j.issn.2097-3136.260622](https://doi.org/10.20172/j.issn.2097-3136.260622). Chinese-language review proposing a framework that connects technical evidence and political context and reports attribution uncertainty. |
 
 **Table 1. Attribution research guidance and adjacent models**
 
