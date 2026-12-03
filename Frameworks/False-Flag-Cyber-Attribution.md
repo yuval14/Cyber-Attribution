@@ -297,3 +297,7 @@ Das, M., & Pappa, T. (2026, September 18). Claiming the kill: Attribution and fa
 ## Responsible Use Note
 
 This page is intended for defensive, analytical, educational, and policy-support purposes. It should not be used to fabricate attribution, manipulate public claims, expose sensitive sources, or publish victim-identifying information.
+
+## Related detection assurance reference
+
+Detection gaps can limit the evidence available to assess suspected deception. A detection failure alone does not establish deceptive intent or actor identity. See [ADE and evidence availability](Source-and-Evidence-Evaluation.md#detection-logic-limitations-and-evidence-availability).
