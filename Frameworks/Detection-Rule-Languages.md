@@ -263,3 +263,7 @@ SigmaHQ. (2026). *Sigma: Generic signature format for SIEM systems*. GitHub. htt
 VirusTotal. (n.d.). *YARA: The pattern matching swiss knife for malware researchers*. https://virustotal.github.io/yara/
 
 YARA Project. (n.d.). *YARA documentation*. Read the Docs. https://yara.readthedocs.io/en/latest/
+
+## External detection logic quality reference
+
+The [Adversarial Detection Engineering (ADE) Framework](https://github.com/Adversarial-Detection-Engineering/Adversarial-Detection-Engineering-Framework) provides a published taxonomy of detection logic bugs and false-negative risks. See the [detection validation reference](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Detection-Assurance/Detection-as-Code-and-Validation.md) and [evidence evaluation implications](Source-and-Evidence-Evaluation.md#detection-logic-limitations-and-evidence-availability).
