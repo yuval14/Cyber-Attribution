@@ -154,3 +154,6 @@ Beg, R., Nigam, N., Sharma, Y. K., Patel, A., Solanki, S., Sharma, S., & Kumar, 
 
 Mangaiyarkarasi, V., et al. (2025). Real-time source attribution of cyberattacks via AI-driven threat intelligence. In *2025 International Conference on Innovations and Emerging Technologies in AI & Communication Systems (IETACS)*. IEEE. https://doi.org/10.1109/IETACS68750.2025.11385633
 
+## Related detection assurance reference
+
+AI-assisted attribution must account for limitations of its input evidence; absent alerts do not necessarily establish absent activity. See [ADE and evidence availability](Source-and-Evidence-Evaluation.md#detection-logic-limitations-and-evidence-availability).
