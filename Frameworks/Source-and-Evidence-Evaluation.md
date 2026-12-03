@@ -153,3 +153,7 @@ The [EDR Telemetry Project](https://www.edr-telemetry.com/) is a third-party ref
 | Unknown | Actual collection capability or collection health is not established. |
 
 Record product and version, OS, sensor configuration, required event fields, time window, retention, ingestion, query scope and independent validation. Separate capability from actual collection and evidence independence. Missing evidence is not evidence of absence without a justified expectation of observation. The states are a proposed research rubric, not a validated scoring model or a taxonomy supplied by the external project. Do not translate its feature scores directly into attribution confidence. See the [research catalog](../Research-Data/README.md#telemetry-coverage-and-evidence-availability).
+
+## Detection logic limitations and evidence availability
+
+The external [Adversarial Detection Engineering (ADE) Framework](https://github.com/Adversarial-Detection-Engineering/Adversarial-Detection-Engineering-Framework) classifies detection logic bugs associated with false negatives. In attribution analysis, an absent alert should not be treated as proof of absent activity without establishing applicable telemetry and validated detection coverage. This is an attribution-related interpretation, not a claim that ADE is an attribution framework. See the [canonical detection engineering reference](https://github.com/yuval14/Cybersecurity-Detection-Engineering/blob/main/Detection-Assurance/Detection-as-Code-and-Validation.md).
