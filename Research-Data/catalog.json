@@ -315,6 +315,15 @@
     "details": "The ALL dataset contains edges from 600 graphs covering five benign scenario types and one drive-by-download attack scenario type / Supports graph anomaly detection. The published preprocessing removes timestamps, encodes entity and edge types, and collapses some repeated edges. It is less suitable for detailed temporal or text-based forensic reconstruction."
   },
   {
+    "name": "EvidenceForge",
+    "url": "https://github.com/Cisco-Talos/EvidenceForge",
+    "category": "SOC and multi-source security logs",
+    "year": "2026 (software copyright)",
+    "origin": "Tooling (synthetic data generator)",
+    "credit": "Cisco Talos / Cisco Systems, Inc.",
+    "details": "Scenario-driven generation of correlated endpoint, network, identity and application logs, with deterministic seeds and machine-readable ground truth. Open-source software (MIT). / Supports cross-source evidence reconstruction and controlled evaluation of visibility gaps. Generated scenario truth is not real-world actor or state attribution ground truth. Record scenario, seed, software version and sensor configuration."
+  },
+  {
     "name": "SIEVE",
     "url": "https://www.cybersuite.it/en/sieve-cybersecurity-log-dataset-collection-forsiem-event-classification/",
     "category": "SOC and multi-source security logs",
