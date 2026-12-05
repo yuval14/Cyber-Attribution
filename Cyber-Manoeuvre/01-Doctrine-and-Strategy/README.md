@@ -17,3 +17,13 @@
 5. How are integration, law and proportionality addressed?
 
 [Compare doctrinal positions](Doctrine-Comparison.md).
+
+## CyCon 2012 foundational research (CCDCOE, not official NATO doctrine)
+
+- [Applegate - The Principle of Maneuver in Cyber Operations](https://www.ccdcoe.org/uploads/2012/01/3_3_Applegate_ThePrincipleOfManeuverInCyberOperations.pdf): foundational cyber manoeuvre analysis.
+- [Liles et al. - Applying Traditional Military Principles to Cyber Warfare](https://www.ccdcoe.org/uploads/2012/01/3_2_LilesDietzRogersLarson_ApplyingTraditionalMilitaryPrinciplesToCyberWarfare.pdf): traditional principles and their limits.
+- [Fahrenkrug - Countering the Offensive Advantage in Cyberspace](https://ccdcoe.org/uploads/2012/01/3_4_Fahrenkrug_AnIntegratedDefensiveStrategy.pdf): agility and integrated defensive manoeuvre concepts.
+- [Caton - Beyond Domains, Beyond Commons](https://ccdcoe.org/uploads/2012/01/3_1_Caton_BeyondDomainsBeyond-Commons.pdf): critical cyberspace theory.
+- [Fanelli and Conti - Cyber Operations Targeting and Collateral Damage](https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf): operational and legal constraints.
+
+[Complete 2012 CyCon proceedings](https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf). These conference papers reflect the authors' arguments, not approved NATO policy.

@@ -238,6 +238,67 @@
       "publication_date": "2023-01-03",
       "license": "CC BY-NC-ND 4.0",
       "publisher_record": "https://scholarspace.manoa.hawaii.edu/items/572bbc28-c339-44ae-bc55-2e5d404164ef"
+    },
+    {
+      "id": "LILES-2012",
+      "citation": "Liles, S., Dietz, J. E., Rogers, M. K., & Larson, D. (2012). Applying traditional military principles to cyber warfare. In C. Czosseck, R. Ottis, & K. Ziolkowski (Eds.), 2012 4th International Conference on Cyber Conflict (pp. 169-182). NATO CCD COE Publications.",
+      "year": "2012",
+      "source_type": "Foundational research",
+      "topics": [
+        "Military principles",
+        "Cyber manoeuvre",
+        "Operational art",
+        "Cyberspace theory"
+      ],
+      "url": "https://www.ccdcoe.org/uploads/2012/01/3_2_LilesDietzRogersLarson_ApplyingTraditionalMilitaryPrinciplesToCyberWarfare.pdf",
+      "annotation": "Maps traditional principles of war, including manoeuvre, to cyber warfare; critically explores the limitations of analogies with land warfare. Academic conference paper, not official NATO doctrine.",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "FAHRENKRUG-2012",
+      "citation": "Fahrenkrug, D. T. (2012). Countering the offensive advantage in cyberspace: An integrated defensive strategy. In C. Czosseck, R. Ottis, & K. Ziolkowski (Eds.), 2012 4th International Conference on Cyber Conflict (pp. 197-208). NATO CCD COE Publications.",
+      "year": "2012",
+      "source_type": "Foundational research",
+      "topics": [
+        "Defensive cyber manoeuvre",
+        "Cyber resilience",
+        "Network reconfiguration",
+        "Defensive strategy"
+      ],
+      "url": "https://ccdcoe.org/uploads/2012/01/3_4_Fahrenkrug_AnIntegratedDefensiveStrategy.pdf",
+      "annotation": "Early conceptual defensive strategy combining distribution, diversity, detection and recovery; argues network agility and reconfiguration can improve relative defensive advantage. Academic proposal, not a NATO directive.",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "CATON-2012",
+      "citation": "Caton, J. L. (2012). Beyond domains, beyond commons: Context and theory of conflict in cyberspace. In C. Czosseck, R. Ottis, & K. Ziolkowski (Eds.), 2012 4th International Conference on Cyber Conflict (pp. 157-168). NATO CCD COE Publications.",
+      "year": "2012",
+      "source_type": "Foundational research",
+      "topics": [
+        "Cyberspace theory",
+        "Operational art",
+        "Cyber manoeuvre",
+        "Strategic theory"
+      ],
+      "url": "https://ccdcoe.org/uploads/2012/01/3_1_Caton_BeyondDomainsBeyond-Commons.pdf",
+      "annotation": "Examines limitations of describing cyberspace exclusively as a military domain or commons; supports conceptual critique of importing physical-domain manoeuvre assumptions.",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "FANELLI-CONTI-2012",
+      "citation": "Fanelli, R., & Conti, G. (2012). A methodology for cyber operations targeting and control of collateral damage in the context of lawful armed conflict. In C. Czosseck, R. Ottis, & K. Ziolkowski (Eds.), 2012 4th International Conference on Cyber Conflict (pp. 319-332). NATO CCD COE Publications.",
+      "year": "2012",
+      "source_type": "Legal and operational research",
+      "topics": [
+        "Law of armed conflict",
+        "Cyber effects",
+        "Targeting",
+        "Civilian harm",
+        "Cyber manoeuvre"
+      ],
+      "url": "https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf",
+      "annotation": "Proposes analysis of cyber targeting, effects and collateral-damage control under law of armed conflict; relevant to constraints on operations, but not a direct manoeuvre taxonomy.",
+      "review_status": "metadata_verified"
     }
   ]
 }
