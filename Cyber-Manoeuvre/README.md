@@ -13,7 +13,7 @@ Research on manoeuvre in cyberspace, including offensive and defensive manoeuvre
 - [Doctrine and strategy](01-Doctrine-and-Strategy/README.md)
 - [Academic literature](02-Academic-Literature/Cyber-Manoeuvre-Library.md) - [JSON catalog](02-Academic-Literature/bibliography.json) - [BibTeX](02-Academic-Literature/references.bib)
 - [Operational concepts](03-Operational-Concepts/README.md)
-- [Cyber campaigns](04-Cyber-Campaigns/README.md)
+- [Cyber campaigns and six RUSI archetypes](04-Cyber-Campaigns/README.md) - [interactive archetype explorer](index.html#archetypes)
 - [Cross-domain operations](05-Cross-Domain-Operations/README.md)
 - [Case studies](06-Case-Studies/README.md)
 - [Research framework](07-Research-Frameworks/Cyber-Manoeuvre-Analytical-Framework.md)
