@@ -31,3 +31,15 @@ Unresolved: isolate causal impact of manoeuvre on independent mission results; a
 ## Cross-cultural theory and evidence gap
 
 Russian reflexive-control and Chinese systems-confrontation writing motivate two candidate mechanisms for induced vulnerabilities: decision-mediated and system-mediated. The outstanding empirical challenge is distinguishing a previously latent weakness from a new manoeuvre-caused disadvantage under alternative system and adversary policies. Translate terms carefully and avoid treating prescriptive military commentary as evidence of effective real-world operations.
+
+## Manoeuvre-induced evidence and incremental attribution value
+
+**Candidate research question:** Under which observable conditions does a defender-authorized manoeuvre elicit information that improves attribution confidence beyond passive telemetry and pre-existing intelligence?
+
+**Candidate hypotheses (not validated):**
+- H4: Documented adversary responses to defender manoeuvre can improve operational-pattern attribution when independently corroborated, relative to a pre-manoeuvre baseline.
+- H5: Apparent attribution-confidence gains from manoeuvre-induced responses diminish after controlling for automation, observer-induced behaviour, selective collection and deliberate deception.
+
+**Measurement design:** Freeze the pre-action baseline; specify action, authorization and observable response window; compare passive-only versus passive-plus-induced evidence against the same ground truth; assess incremental likelihood/evidence quality, independence and false-positive rates; adjudicate rival explanations. Separate cluster/campaign classification from operator, sponsorship and legal state attribution. Report adverse effects on mission continuity and privacy. Never treat engagement as inherently lawful or successful.
+
+**Prior-art limit:** McKneely et al. (2022, 2023) already address attacker response to defensive manoeuvre; [MITRE Engage (2022)](https://engage.mitre.org/wp-content/uploads/2022/04/EngageHandbook-v1.0.pdf) structures elicitation and intelligence gathering; [Heckman et al. (2013)](https://doi.org/10.1016/j.cose.2013.03.015) supplies a bounded wargame comparator. Novelty must concern *incremental attribution quality*, not first discovery of behaviour shaping.
