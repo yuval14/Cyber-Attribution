@@ -2,7 +2,7 @@
 
 ![Cyber Attribution research portal](Images/research-portal.svg)
 
-[Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/)
+[Cyber Manoeuvre](Cyber-Manoeuvre/README.md) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/)
 
 ## Research at a glance
 
@@ -14,6 +14,10 @@ Browse the [full research catalog](Research-Data/README.md), or use the explorer
 
 
 A public knowledge repository for structured cyber attribution frameworks, references, and analytical notes.
+
+## Cyber manoeuvre and operational art
+
+A new curated research area covers [Cyber Manoeuvre](Cyber-Manoeuvre/README.md), including [doctrine](Cyber-Manoeuvre/01-Doctrine-and-Strategy/README.md), [academic bibliography](Cyber-Manoeuvre/02-Academic-Literature/Cyber-Manoeuvre-Library.md), and the proposed [analytical framework](Cyber-Manoeuvre/07-Research-Frameworks/Cyber-Manoeuvre-Analytical-Framework.md). This area distinguishes operations and campaign effectiveness from attribution claims.
 
 ## Purpose
 
@@ -30,6 +34,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 | Threat hunting and machine learning | Machine learning assisted threat hunting, algorithm selection, anomaly detection, clustering, feature engineering, analyst validation, and retro-hunting workflows |
 | Defensive frameworks | MITRE D3FEND, MITRE Engage, ATT&CK-to-defense mapping, defensive countermeasures, denial, deception, adversary engagement, and control validation |
 | Vulnerability intelligence | KEV, CVSS, EPSS, CWE, CAPEC, CPE, OSV, GSD, vulnerability prioritisation, weakness classes, attack patterns, exploit likelihood, product matching, open source vulnerability mapping, and exposure-driven remediation |
+| Cyber manoeuvre and operational art | Cyber manoeuvre, operational advantage, defensive reconfiguration, campaigning, cross-domain effects, and doctrinal comparison |
 | Cyber attribution frameworks | Analytical frameworks, workflows, confidence language, and reasoning discipline |
 | Adversary concealment | CLOAK, OpSec behavior, anonymity methods, anti-forensics, identity separation, and concealment-based behavioral fingerprinting |
 | AI-based cyber attribution | AI-assisted evidence processing, graph analysis, explainable attribution, human-in-the-loop validation, and model limitations |
@@ -56,6 +61,8 @@ The core principle is to separate evidence from assessment. Analysts should docu
 ├── CONTRIBUTING.md
 ├── ROADMAP.md
 ├── SECURITY.md
+├── Cyber-Manoeuvre/
+│   └── README.md (doctrine, literature, case studies and research framework)
 ├── Books/
 │   └── Cyber-Attribution-Books.md
 ├── CLOAK-Concealment-Framework/

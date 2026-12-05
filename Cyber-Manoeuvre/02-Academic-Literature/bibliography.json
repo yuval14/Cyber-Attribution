@@ -1,0 +1,217 @@
+{
+  "title": "Cyber Manoeuvre Research Library",
+  "version": "1.0.0",
+  "updated": "2026-12-05",
+  "notes": "References are annotated seed records; some publication details and draft edition statuses require publisher validation.",
+  "records": [
+    {
+      "id": "RUSI-2026",
+      "citation": "MacColl, J., De Angelis, E., Hüsch, P., & Stevens, T. (Eds.). (2026). New thinking on UK cyber effects: An edited collection. Royal United Services Institute.",
+      "year": "2026",
+      "source_type": "RUSI",
+      "topics": [
+        "Cyber effects",
+        "manoeuvre",
+        "operational art"
+      ],
+      "url": "https://static.rusi.org/new-thinking-on-uk-cyber-effects-essay-collection-july-2026-4_0.pdf",
+      "annotation": "Chapter: Soesanto & Gajos, Military Cyber Operations and the Art of Manoeuvre in War; verify chapter-specific page range before citation.",
+      "review_status": "needs_metadata_review"
+    },
+    {
+      "id": "NATO-AJP-3.20",
+      "citation": "NATO Standardization Office. (n.d.). Allied joint doctrine for cyberspace operations (AJP-3.20).",
+      "year": "n.d.",
+      "source_type": "NATO",
+      "topics": [
+        "Joint doctrine",
+        "cyber manoeuvre"
+      ],
+      "url": "https://coi.nato.int/EWCOI/EW%20COI%20Shared%20Documents/EMO%20DOCTRINE%20PREP/AJP%20HARMONIZATION/doctrine_nato_cyber_ops_ajp_3_20-with_comment.pdf",
+      "annotation": "Accessible draft/comment-marked copy; confirm edition and promulgation status against official NATO catalogue.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "CCDCOE-2025",
+      "citation": "NATO Cooperative Cyber Defence Centre of Excellence. (2025). Cyber commander's handbook 2.0.",
+      "year": "2025",
+      "source_type": "NATO CCDCOE",
+      "topics": [
+        "Force employment",
+        "cyberspace manoeuvre elements"
+      ],
+      "url": "https://www.ccdcoe.org/uploads/2025/05/Cyber_Commanders_Handbook_2_NATO_CCDCOE.pdf",
+      "annotation": "Manoeuvre elements and access concepts; handbook is not itself NATO policy.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "DENMARK-2019",
+      "citation": "Danish Defence. (2019). Joint doctrine for military cyberspace operations.",
+      "year": "2019",
+      "source_type": "National doctrine",
+      "topics": [
+        "Defensive and offensive manoeuvre"
+      ],
+      "url": "https://ccdcoe.org/uploads/2018/10/Denmark_Joint-Doctrine-for-Military-Cyberspace-Operations-2019_English.pdf",
+      "annotation": "Section 5.2.2 includes manoeuvre.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "APPLEGATE-2012",
+      "citation": "Applegate, S. D. (2012). The principle of maneuver in cyber operations. In 2012 4th International Conference on Cyber Conflict. NATO CCD COE Publications.",
+      "year": "2012",
+      "source_type": "Foundational research",
+      "topics": [
+        "Manoeuvre theory",
+        "cyber operations"
+      ],
+      "url": "https://www.ccdcoe.org/uploads/2012/01/3_3_Applegate_ThePrincipleOfManeuverInCyberOperations.pdf",
+      "annotation": "Direct conceptual treatment.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "ARMY-FM3-12-2021",
+      "citation": "U.S. Department of the Army. (2021). Cyberspace operations and electromagnetic warfare (FM 3-12).",
+      "year": "2021",
+      "source_type": "National doctrine",
+      "topics": [
+        "Movement and manoeuvre",
+        "electromagnetic integration"
+      ],
+      "url": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/12BAB5E3-1C00-4DB8-B324-2AA7C6F6F420-1492095745021/fm3_12.pdf",
+      "annotation": "Check that the linked edition matches the intended citation.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "USCYBERCOM-2018",
+      "citation": "U.S. Cyber Command. (2018). Achieve and maintain cyberspace superiority: Command vision for US Cyber Command.",
+      "year": "2018",
+      "source_type": "National strategy",
+      "topics": [
+        "Persistent engagement",
+        "initiative"
+      ],
+      "url": "https://www.cybercom.mil/Portals/56/Documents/USCYBERCOM%20Vision%20April%202018.pdf",
+      "annotation": "Strategy and command vision, not a doctrinal definition.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "UK-2023",
+      "citation": "UK Government. (2023). Responsible cyber power in practice.",
+      "year": "2023",
+      "source_type": "National policy",
+      "topics": [
+        "Responsible cyber effects"
+      ],
+      "url": "https://www.gov.uk/government/publications/responsible-cyber-power-in-practice",
+      "annotation": "Policy context; not a manoeuvre-specific doctrine.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "FISCHERKELLER-2026",
+      "citation": "Fischerkeller, M. P., Goldman, E. O., & Harknett, R. J. (2026). Cyber persistence and campaigning: The logic and art of securing cyberspace. Oxford University Press.",
+      "year": "2026",
+      "source_type": "Strategy",
+      "topics": [
+        "Persistence",
+        "campaign dynamics"
+      ],
+      "url": "https://doi.org/10.1093/9780197868454.001.0001",
+      "annotation": "Campaign-level theory.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "HARKNETT-SMEETS-2022",
+      "citation": "Harknett, R. J., & Smeets, M. (2022). Cyber campaigns and strategic outcomes. Journal of Strategic Studies, 45(4), 534-567.",
+      "year": "2022",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "Campaigns",
+        "strategic accumulation"
+      ],
+      "url": "https://doi.org/10.1080/01402390.2020.1732354",
+      "annotation": "Online-first publication earlier than issue year.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "MASCHMEYER-2021",
+      "citation": "Maschmeyer, L. (2021). The subversive trilemma: Why cyber operations fall short of expectations. International Security, 46(2), 51-90.",
+      "year": "2021",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "Speed",
+        "intensity",
+        "control constraints"
+      ],
+      "url": "https://doi.org/10.1162/isec_a_00418",
+      "annotation": "Critical assessment of operational assumptions.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "PEDERSEN-JACOBSEN-2024",
+      "citation": "Pedersen, F. A. H., & Jacobsen, J. T. (2024). Narrow windows of opportunity: The limited utility of cyber operations in war. Journal of Cybersecurity, 10(1), tyae014.",
+      "year": "2024",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "Timing",
+        "targets",
+        "integration"
+      ],
+      "url": "https://doi.org/10.1093/cybsec/tyae014",
+      "annotation": "Empirical assessment and TECI framework.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "HEALEY-2024",
+      "citation": "Healey, J. (2024). Cyber effects in warfare: Categorizing the where, what, and why. Texas National Security Review.",
+      "year": "2024",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "Cyber effects taxonomy"
+      ],
+      "url": "https://tnsr.org/2024/08/cyber-effects-in-warfare-categorizing-the-where-what-and-why/",
+      "annotation": "Confirm issue pagination on publisher page.",
+      "review_status": "needs_metadata_review"
+    },
+    {
+      "id": "DOUZET-GERY-2021",
+      "citation": "Douzet, F., & Géry, A. (2021). Cyberspace is used, first and foremost, to wage wars: Proliferation, security and stability in cyberspace. Journal of Cyber Policy.",
+      "year": "2021",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "War",
+        "space",
+        "cyber power"
+      ],
+      "url": "https://doi.org/10.1080/23738871.2021.1937253",
+      "annotation": "Challenge physical-space analogies.",
+      "review_status": "seed_curated"
+    },
+    {
+      "id": "ZILINCIK-2019",
+      "citation": "Zilincik, S., Myklin, R., & Kovanda, T. (2019). Cyber power and control: A perspective from strategic theory. Journal of Cyber Policy.",
+      "year": "2019",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "Control",
+        "strategic theory"
+      ],
+      "url": "https://doi.org/10.1080/23738871.2019.1635177",
+      "annotation": "Bibliographic details require publisher cross-check.",
+      "review_status": "needs_metadata_review"
+    },
+    {
+      "id": "MACAK-2021",
+      "citation": "Mačák, K. (2021). Unblurring the lines: Military cyber operations and international law. Journal of Cyber Policy.",
+      "year": "2021",
+      "source_type": "Peer-reviewed",
+      "topics": [
+        "International law",
+        "operational boundaries"
+      ],
+      "url": "https://doi.org/10.1080/23738871.2021.2014919",
+      "annotation": "Bibliographic details require publisher cross-check.",
+      "review_status": "needs_metadata_review"
+    }
+  ]
+}
