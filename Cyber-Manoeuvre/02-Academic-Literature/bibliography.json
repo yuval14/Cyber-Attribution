@@ -838,8 +838,7 @@
         "Russian military thought",
         "Attribution ambiguity"
       ],
-      "url": "https://doi.org/10.1080/13518040490450529",
-      "annotation": "User-supplied Russian abridgment reportedly traces a longer 2002 work. Original title, edition and pagination are not independently authenticated. The URL points to a distinct Thomas (2004) journal article for cross-reference only, NOT to the 2002 item; do not use that DOI as its citation.",
+      "annotation": "User-supplied Russian abridgment reportedly traces a longer 2002 work. Original title, edition and pagination are not independently authenticated. The related_source_url points to a distinct Thomas (2004) journal article for cross-reference only; do not cite it as the 2002 item.",
       "review_status": "needs_primary_source_verification",
       "related_source_url": "https://doi.org/10.1080/13518040490450529"
     },
