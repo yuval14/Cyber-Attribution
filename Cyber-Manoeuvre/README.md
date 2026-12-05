@@ -7,6 +7,8 @@ Research on manoeuvre in cyberspace, including offensive and defensive manoeuvre
 
 **Analytic boundary:** Access is not automatically control; access or an effect is not automatically manoeuvre; attribution is not a synonym for campaign membership or state responsibility. Distinguish doctrine, academic arguments, observed evidence, and analyst inference.
 
+[Launch Interactive Research Observatory](index.html) - searchable sources, filtered exports, doctrine comparison, framework and workstreams. GitHub Pages: https://yuval14.github.io/Cyber-Attribution/Cyber-Manoeuvre/
+
 ## Browse
 - [Doctrine and strategy](01-Doctrine-and-Strategy/README.md)
 - [Academic literature](02-Academic-Literature/Cyber-Manoeuvre-Library.md) - [JSON catalog](02-Academic-Literature/bibliography.json) - [BibTeX](02-Academic-Literature/references.bib)

@@ -2,7 +2,7 @@
 
 ![Cyber Attribution research portal](Images/research-portal.svg)
 
-[Cyber Manoeuvre](Cyber-Manoeuvre/README.md) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/)
+[Cyber Manoeuvre Interactive Observatory](Cyber-Manoeuvre/index.html) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/)
 
 ## Research at a glance
 
@@ -17,7 +17,7 @@ A public knowledge repository for structured cyber attribution frameworks, refer
 
 ## Cyber manoeuvre and operational art
 
-A new curated research area covers [Cyber Manoeuvre](Cyber-Manoeuvre/README.md), including [doctrine](Cyber-Manoeuvre/01-Doctrine-and-Strategy/README.md), [academic bibliography](Cyber-Manoeuvre/02-Academic-Literature/Cyber-Manoeuvre-Library.md), and the proposed [analytical framework](Cyber-Manoeuvre/07-Research-Frameworks/Cyber-Manoeuvre-Analytical-Framework.md). This area distinguishes operations and campaign effectiveness from attribution claims.
+A new interactive [Cyber Manoeuvre Research Observatory](Cyber-Manoeuvre/index.html) complements the [research documentation](Cyber-Manoeuvre/README.md) and covers [Cyber Manoeuvre](Cyber-Manoeuvre/README.md), including [doctrine](Cyber-Manoeuvre/01-Doctrine-and-Strategy/README.md), [academic bibliography](Cyber-Manoeuvre/02-Academic-Literature/Cyber-Manoeuvre-Library.md), and the proposed [analytical framework](Cyber-Manoeuvre/07-Research-Frameworks/Cyber-Manoeuvre-Analytical-Framework.md). This area distinguishes operations and campaign effectiveness from attribution claims.
 
 ## Purpose
 
