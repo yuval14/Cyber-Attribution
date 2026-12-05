@@ -218,7 +218,7 @@
     },
     {
       "id": "MCKNEELY-2023",
-      "citation": "McKneely, J. A. B., Straub, K., Sell, T. K., & Thomas, D. (2023). Defensive cyber maneuvers to disrupt cyber attackers. In T. X. Bui (Ed.), Proceedings of the 56th Annual Hawaii International Conference on System Sciences (pp. 6736-6745). IEEE Computer Society. https://doi.org/10.24251/HICSS.2023.814",
+      "citation": "McKneely, J. A. B., Sell, T. K., Straub, K., & Thomas, D. (2023). Defensive cyber maneuvers to disrupt cyber attackers. In T. X. Bui (Ed.), Proceedings of the 56th Hawaii International Conference on System Sciences (pp. 6736-6745). https://doi.org/10.24251/HICSS.2023.814",
       "year": "2023",
       "source_type": "Peer-reviewed conference",
       "topics": [
@@ -229,9 +229,15 @@
         "Network reconfiguration",
         "Operational tempo"
       ],
-      "url": "https://doi.org/10.24251/HICSS.2023.814",
-      "annotation": "Presents an enhanced defensive cyber manoeuvre framework and remote pilot testing of herd/traffic slowing, deception, and stimulate-response/reset actions. Examines attacker behavioral and cognitive responses; evidence is exploratory and should not be generalized to all adversaries.",
-      "review_status": "metadata_verified"
+      "url": "https://hdl.handle.net/10125/103448",
+      "annotation": "Enhanced defensive cyber manoeuvre framework and small remote pilot exploring deception, traffic slowing and reset actions; measures behavioral and cognitive responses. Published in HICSS 56, pp. 6736-6745. Institutional handle is the preferred stable resource; proceedings ISBN 978-0-9981331-6-4. Pilot results are exploratory, not general effectiveness evidence.",
+      "review_status": "metadata_verified",
+      "doi": "10.24251/HICSS.2023.814",
+      "handle": "https://hdl.handle.net/10125/103448",
+      "isbn": "978-0-9981331-6-4",
+      "publication_date": "2023-01-03",
+      "license": "CC BY-NC-ND 4.0",
+      "publisher_record": "https://scholarspace.manoa.hawaii.edu/items/572bbc28-c339-44ae-bc55-2e5d404164ef"
     }
   ]
 }
