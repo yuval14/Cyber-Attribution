@@ -50,3 +50,18 @@ Novelty warning: mission-effect quantification, attacker-defender games and mano
 **System-mediated induction:** adaptation or rebalancing changes dependencies, redundancy, or coordination such that susceptibility differs from the no-manoeuvre baseline.
 
 These are proposed analytic pathways, not mutually exclusive event categories. Crucially, **revealing a pre-existing dependency is not proof of inducing a new vulnerability**. Establish baseline state, response evidence, independent mission outcome, and counterfactual comparator. The Chinese military press sources are not equivalent to official NATO doctrine; the Russian articles are theoretical or analytical, and RAND is a Western secondary source.
+
+## Proposed extension: Adversary Response and Attribution Evidence (v0.2 proposal)
+
+This is a **separate evidentiary layer**, not a seventh CMAF manoeuvre dimension. Keep the six original dimensions (Access, Position, Tempo, Control, Integration and Effect) unchanged. A response induced by a defensive manoeuvre may support a narrower behavioural or campaign inference; it is not inherently actor identity, state sponsorship or legal responsibility.
+
+| Question | Observable and coding requirement | Threat to inference |
+| --- | --- | --- |
+| Response | Timestamped change after a documented, authorized defensive action; compare with baseline | Coincidence, automation or sampling bias |
+| Exposure | New tool, TTP, infrastructure dependency or operational interaction; log chain of custody | Pre-existing or planted artefact |
+| Attribution gain | Compare passive-only attribution with passive-plus-response evidence on the same case and label; specify which attribution layer improves | Circular reasoning, dependent evidence, confirmation bias |
+| Independent corroboration | Evidence from independently collected channels; record plausible rival hypotheses and confidence sensitivity | False flags, induced artifacts and collection contamination |
+
+**Proposed evaluation protocol:** (1) record authorized objective, scope, constraints and baseline; (2) timestamp manoeuvre and exposure window; (3) preserve event telemetry and separate induced from independent evidence; (4) score causal alternatives; (5) compare attribution judgement at fixed evidence cutoffs, without and with the induced observation; (6) assess false positives, mission impact, privacy, legal limits and reproducibility. Avoid covert experimentation outside authorized systems.
+
+**Source positioning:** [MITRE Engage (2022)](https://engage.mitre.org/wp-content/uploads/2022/04/EngageHandbook-v1.0.pdf) is practitioner process guidance; [Heckman et al. (2013)](https://doi.org/10.1016/j.cose.2013.03.015) is a bounded wargame; [McKneely et al. (2022)](https://doi.org/10.1007/978-3-031-05563-8_23) and [McKneely et al. (2023)](https://hdl.handle.net/10125/103448) already cover attacker behavioural response. [Pikner (2021)](https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Pikner-Military-Deception/) provides multi-domain deception context. Russian reflexive-control discussions, including the **unverified** Thomas (2002) abridgment, motivate hypotheses but are not measured validation. This proposed extension does not assert construct validity or a proven attribution improvement.
