@@ -2,7 +2,7 @@
   "title": "Cyber Manoeuvre Research Library",
   "version": "1.0.0",
   "updated": "2026-12-05",
-  "notes": "Curated bibliography, not a completed PRISMA screening sample. Record status distinguishes publisher-checked sources from those requiring final metadata verification.",
+  "notes": "Curated bibliography, not a completed PRISMA screening sample. Record status distinguishes publisher-checked sources from those requiring final metadata verification. Additional six sources curated on 2026-12-05; Thomas 2002 remains unverified and its cross-reference DOI is not a citation for the 2002 item.",
   "records": [
     {
       "id": "RUSI-2026",
@@ -780,6 +780,98 @@
       "annotation": "RAND analysis of Chinese-language military literature, including military operational systems and structural dependencies. Secondary analysis, not a direct PLA policy text.",
       "review_status": "publisher_metadata_checked",
       "relevance": "Direct conceptual"
+    },
+    {
+      "id": "HECKMAN-2013",
+      "citation": "Heckman, K. E., Walsh, M. J., Stech, F. J., O’Boyle, T. A., DiCato, S. R., & Herber, A. F. (2013). Active cyber defense with denial and deception: A cyber-wargame experiment. Computers & Security, 37, 72-77. https://doi.org/10.1016/j.cose.2013.03.015",
+      "year": "2013",
+      "source_type": "Peer-reviewed experiment",
+      "topics": [
+        "Active cyber defense",
+        "Denial and deception",
+        "Cyber wargaming",
+        "Adversary response"
+      ],
+      "url": "https://doi.org/10.1016/j.cose.2013.03.015",
+      "annotation": "MITRE red-team/blue-team wargame testing a dynamic defense platform and denial/deception in a mission setting. Single experimental setting; do not generalize to guaranteed defensive manoeuvre or attribution effectiveness.",
+      "review_status": "publisher_metadata_checked",
+      "doi": "10.1016/j.cose.2013.03.015"
+    },
+    {
+      "id": "MITRE-ENGAGE-2022",
+      "citation": "MITRE. (2022). A practical guide to adversary engagement (Version 1.0). https://engage.mitre.org/wp-content/uploads/2022/04/EngageHandbook-v1.0.pdf",
+      "year": "2022",
+      "source_type": "Practitioner framework",
+      "topics": [
+        "Adversary engagement",
+        "Deception",
+        "Behavior shaping",
+        "Intelligence collection"
+      ],
+      "url": "https://engage.mitre.org/wp-content/uploads/2022/04/EngageHandbook-v1.0.pdf",
+      "annotation": "MITRE Engage 10-step process: prepare, operate and understand, including intended adversary response, perception, collection and feedback. Practitioner handbook, not experimental proof that engagement improves actor attribution.",
+      "review_status": "publisher_metadata_checked"
+    },
+    {
+      "id": "PIKNER-2021",
+      "citation": "Pikner, S. (2021). Leveraging multi-domain military deception to expose the enemy in 2035. Military Review (March-April). https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Pikner-Military-Deception/",
+      "year": "2021",
+      "source_type": "Military professional article",
+      "topics": [
+        "Military deception",
+        "Multi-domain operations",
+        "Adversary exposure",
+        "Decision influence"
+      ],
+      "url": "https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Pikner-Military-Deception/",
+      "annotation": "Prospective multi-domain deception argument relevant to eliciting adversary disclosure and response; scenario-based professional analysis, not empirical attribution validation.",
+      "review_status": "needs_metadata_review"
+    },
+    {
+      "id": "THOMAS-2002-ABRIDGED",
+      "citation": "Thomas, T. L. (2002). Reflexive control in Russia: Theory and military applications [Russian-language abridged reproduction; original publication details require verification]. Reflexive Processes and Control, 2(1), 71-89 [reported original pagination].",
+      "year": "2002",
+      "source_type": "Historical conceptual source - citation provisional",
+      "topics": [
+        "Reflexive control",
+        "Decision influence",
+        "Russian military thought",
+        "Attribution ambiguity"
+      ],
+      "url": "https://doi.org/10.1080/13518040490450529",
+      "annotation": "User-supplied Russian abridgment reportedly traces a longer 2002 work. Original title, edition and pagination are not independently authenticated. The URL points to a distinct Thomas (2004) journal article for cross-reference only, NOT to the 2002 item; do not use that DOI as its citation.",
+      "review_status": "needs_primary_source_verification",
+      "related_source_url": "https://doi.org/10.1080/13518040490450529"
+    },
+    {
+      "id": "UK-MOD-JDP-0-01-2022",
+      "citation": "UK Ministry of Defence. (2022). UK defence doctrine (Joint Doctrine Publication 0-01, 6th ed.). https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1118720/UK_Defence_Doctrine_Ed6.pdf",
+      "year": "2022",
+      "source_type": "National doctrine",
+      "topics": [
+        "Military manoeuvre",
+        "Joint operations",
+        "Multi-domain integration",
+        "Doctrine"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1118720/UK_Defence_Doctrine_Ed6.pdf",
+      "annotation": "Authoritative UK joint defence doctrine for comparison of manoeuvre, initiative and operational integration. General defence doctrine, not a dedicated cyber manoeuvre definition.",
+      "review_status": "source_identified"
+    },
+    {
+      "id": "USMC-MCDP1-1997",
+      "citation": "U.S. Marine Corps. (1997). Warfighting (Marine Corps Doctrinal Publication 1). https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899837/mcdp-1/",
+      "year": "1997",
+      "source_type": "National doctrine",
+      "topics": [
+        "Manoeuvre warfare",
+        "Initiative",
+        "Decision cycles",
+        "Military theory"
+      ],
+      "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899837/mcdp-1/",
+      "annotation": "Foundational US Marine Corps manoeuvre-warfare doctrine used as a comparative conceptual baseline, not as proof that physical manoeuvre principles map directly to cyber terrain.",
+      "review_status": "source_identified"
     }
   ]
 }
