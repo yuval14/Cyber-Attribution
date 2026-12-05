@@ -34,3 +34,15 @@ The source refers in one place to 'seven phases' while enumerating 0-7 (eight st
 **Source:** Soesanto, S., & Gajos, W. (2026). Military cyber operations and the art of manoeuvre in war. In J. MacColl, E. De Angelis, P. Hüsch, & T. Stevens (Eds.), *New thinking on UK cyber effects: An edited collection*. Royal United Services Institute. [Publisher PDF](https://static.rusi.org/new-thinking-on-uk-cyber-effects-essay-collection-july-2026-4_0.pdf).
 
 [Explore the interactive archetype panel](../index.html#archetypes).
+
+## Cyber Defense Review - campaigning and operational art
+
+- [Maneuverable applications: Advancing distributed computing](https://cyberdefensereview.army.mil/Portals/6/Documents/CDR%20Journal%20Articles/Maneuverable%20Applications_Moody_Apon.pdf) (2017)
+- [Reclaiming the cyber domain: Revising U.S. doctrine to treat cyberspace as battlespace and not a function](https://doi.org/10.55682/cdr/v5tk-6d9f) (2025)
+- [The missing grammar of cyber operations: Toward a theory of cyber operational art](https://www.jstor.org/stable/48886020) (2026)
+- [Initiative, not attrition: Reconceiving cyber operations as maneuver](https://doi.org/10.55682/cdr/f6tc-xdz0) (2026)
+- [Why alignment matters: Cyber capabilities and military operational schemes in all-domain operations](https://doi.org/10.55682/cdr/t41n-758s) (2026)
+- [The offense death cycle: Proactive environmental control as a method of persistent cyber defense](https://doi.org/10.55682/cdr/cybr-odc1) (2026)
+- [Cyber persistence theory is cyber praxis](https://doi.org/10.55682/cdr/vzp2-cfre) (2026)
+
+Do not infer strategic consequences from technical access alone.

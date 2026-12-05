@@ -27,3 +27,18 @@
 - [Fanelli and Conti - Cyber Operations Targeting and Collateral Damage](https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf): operational and legal constraints.
 
 [Complete 2012 CyCon proceedings](https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf). These conference papers reflect the authors' arguments, not approved NATO policy.
+
+## Additional The Cyber Defense Review literature (2016-2026)
+
+- [Can the warfare concept of maneuver be usefully applied in cyber operations?](https://cyberdefensereview.army.mil/CDR-Content/Articles/Article-View/Article/1136059/can-the-warfare-concept-of-maneuver-be-usefully-applied-in-cyber-operations/) (2016): Early examination of cyber key terrain, positional advantage and coordinated manoeuvre in physical, logical and human layers.
+- [The future of Army maneuver: Dominance in the land and cyber domains](https://cyberdefensereview.army.mil/CDR-Content/Articles/Article-View/Article/1589123/the-future-of-army-maneuver-dominance-in-the-land-and-cyber-domains/) (2016): Discusses integrated land/cyber manoeuvre; original journal issue is Spring 2016, despite a later archive-page date of 2018.
+- [Maneuverable applications: Advancing distributed computing](https://cyberdefensereview.army.mil/Portals/6/Documents/CDR%20Journal%20Articles/Maneuverable%20Applications_Moody_Apon.pdf) (2017): Models adaptive distributed systems and deception/survivability trade-offs; simulation evidence is not proof of operational-scale effectiveness.
+- [Cyber maneuver and schemes of maneuver: Preliminary concepts, definitions, and examples](https://www.jstor.org/stable/26954874) (2020): Connects commander's intent and mission goals to a scheme of manoeuvre, categories of cyber operations and effects.
+- [Reclaiming the cyber domain: Revising U.S. doctrine to treat cyberspace as battlespace and not a function](https://doi.org/10.55682/cdr/v5tk-6d9f) (2025): Argues for cyberspace as an independent operational domain and revising doctrine beyond a support-function framing.
+- [The missing grammar of cyber operations: Toward a theory of cyber operational art](https://www.jstor.org/stable/48886020) (2026): Examines positional cyber terrain, adaptation-driven tempo and why tactical effects do not reliably compound into operational advantage.
+- [Seven insights from a cyber operations maneuverist](https://doi.org/10.55682/cdr/rf1p-gw3a) (2026): Practitioner perspective on manoeuvre concepts, intelligence-operations integration, logistics and risk-informed command.
+- [Initiative, not attrition: Reconceiving cyber operations as maneuver](https://doi.org/10.55682/cdr/f6tc-xdz0) (2026): Conceptual argument for initiative, adversary orientation and campaign logic instead of assessing cyber power primarily as attrition.
+- [Why alignment matters: Cyber capabilities and military operational schemes in all-domain operations](https://doi.org/10.55682/cdr/t41n-758s) (2026): Uses Russia-Ukraine examples to discuss alignment between cyber capabilities and conventional operational schemes.
+- [The offense death cycle: Proactive environmental control as a method of persistent cyber defense](https://doi.org/10.55682/cdr/cybr-odc1) (2026): Proposes proactive environmental control and induced friction; conceptual operational framework, not validation of universally effective defence.
+
+Research records are journal articles and author arguments, not official NATO or U.S. military doctrine. Bibliographic records are curated, not a completed PRISMA screening set.

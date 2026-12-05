@@ -25,3 +25,9 @@ A single intrusion, movement within a network or exploit is not automatically a 
 - [Fahrenkrug (2012)](https://ccdcoe.org/uploads/2012/01/3_4_Fahrenkrug_AnIntegratedDefensiveStrategy.pdf) addresses defensive mobility, dispersion and network reconfiguration as a means of resilience.
 - [Caton (2012)](https://ccdcoe.org/uploads/2012/01/3_1_Caton_BeyondDomainsBeyond-Commons.pdf) questions domain-based assumptions.
 - [Fanelli and Conti (2012)](https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf) provide a lawful-effects and collateral-damage analytical perspective.
+
+## Selected research on operational manoeuvre and dynamic defence
+
+- [Maneuverable applications: Advancing distributed computing](https://cyberdefensereview.army.mil/Portals/6/Documents/CDR%20Journal%20Articles/Maneuverable%20Applications_Moody_Apon.pdf) (2017): Models adaptive distributed systems and deception/survivability trade-offs; simulation evidence is not proof of operational-scale effectiveness.
+- [Initiative, not attrition: Reconceiving cyber operations as maneuver](https://doi.org/10.55682/cdr/f6tc-xdz0) (2026): Conceptual argument for initiative, adversary orientation and campaign logic instead of assessing cyber power primarily as attrition.
+- [The offense death cycle: Proactive environmental control as a method of persistent cyber defense](https://doi.org/10.55682/cdr/cybr-odc1) (2026): Proposes proactive environmental control and induced friction; conceptual operational framework, not validation of universally effective defence.

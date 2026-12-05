@@ -2,7 +2,7 @@
   "title": "Cyber Manoeuvre Research Library",
   "version": "1.0.0",
   "updated": "2026-12-05",
-  "notes": "References are annotated seed records; some publication details and draft edition statuses require publisher validation.",
+  "notes": "Curated research records; inclusion in this library does not imply inclusion in a completed PRISMA review. Some article pagination remains unverified; publisher metadata and dates take precedence over site archive dates.",
   "records": [
     {
       "id": "RUSI-2026",
@@ -299,6 +299,198 @@
       "url": "https://ccdcoe.org/uploads/2019/03/CyCon_book_2012.pdf",
       "annotation": "Proposes analysis of cyber targeting, effects and collateral-damage control under law of armed conflict; relevant to constraints on operations, but not a direct manoeuvre taxonomy.",
       "review_status": "metadata_verified"
+    },
+    {
+      "id": "GIOE-2016",
+      "citation": "Gioe, D. (2016). Can the warfare concept of maneuver be usefully applied in cyber operations?. The Cyber Defense Review.",
+      "year": "2016",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cyber manoeuvre",
+        "Key terrain",
+        "Cross-domain operations"
+      ],
+      "url": "https://cyberdefensereview.army.mil/CDR-Content/Articles/Article-View/Article/1136059/can-the-warfare-concept-of-maneuver-be-usefully-applied-in-cyber-operations/",
+      "annotation": "Early examination of cyber key terrain, positional advantage and coordinated manoeuvre in physical, logical and human layers.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "Can the warfare concept of maneuver be usefully applied in cyber operations?"
+    },
+    {
+      "id": "CARDON-2016",
+      "citation": "Cardon, E. C. (2016). The future of Army maneuver: Dominance in the land and cyber domains. The Cyber Defense Review.",
+      "year": "2016",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cross-domain operations",
+        "Army manoeuvre",
+        "Defensive cyber manoeuvre"
+      ],
+      "url": "https://cyberdefensereview.army.mil/CDR-Content/Articles/Article-View/Article/1589123/the-future-of-army-maneuver-dominance-in-the-land-and-cyber-domains/",
+      "annotation": "Discusses integrated land/cyber manoeuvre; original journal issue is Spring 2016, despite a later archive-page date of 2018.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "The future of Army maneuver: Dominance in the land and cyber domains"
+    },
+    {
+      "id": "MOODY-APON-2017",
+      "citation": "Moody, W. C., & Apon, A. W. (2017). Maneuverable applications: Advancing distributed computing. The Cyber Defense Review, 2(3).",
+      "year": "2017",
+      "source_type": "Academic journal",
+      "topics": [
+        "Defensive cyber manoeuvre",
+        "Moving target defense",
+        "Network reconfiguration"
+      ],
+      "url": "https://cyberdefensereview.army.mil/Portals/6/Documents/CDR%20Journal%20Articles/Maneuverable%20Applications_Moody_Apon.pdf",
+      "annotation": "Models adaptive distributed systems and deception/survivability trade-offs; simulation evidence is not proof of operational-scale effectiveness.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct empirical/technical",
+      "publication_title": "Maneuverable applications: Advancing distributed computing"
+    },
+    {
+      "id": "ALLEN-2020",
+      "citation": "Allen, P. D. (2020). Cyber maneuver and schemes of maneuver: Preliminary concepts, definitions, and examples. The Cyber Defense Review, 5(3), 79-98.",
+      "year": "2020",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cyber manoeuvre",
+        "Operational planning",
+        "Scheme of manoeuvre"
+      ],
+      "url": "https://www.jstor.org/stable/26954874",
+      "annotation": "Connects commander's intent and mission goals to a scheme of manoeuvre, categories of cyber operations and effects.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "Cyber maneuver and schemes of maneuver: Preliminary concepts, definitions, and examples"
+    },
+    {
+      "id": "ONKEN-WEBBER-2025",
+      "citation": "Onken, S., & Webber, M. (2025). Reclaiming the cyber domain: Revising U.S. doctrine to treat cyberspace as battlespace and not a function. The Cyber Defense Review, 10(3), 147-162.",
+      "year": "2025",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cyber doctrine",
+        "Operational art",
+        "Cyberspace control"
+      ],
+      "url": "https://doi.org/10.55682/cdr/v5tk-6d9f",
+      "annotation": "Argues for cyberspace as an independent operational domain and revising doctrine beyond a support-function framing.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "Reclaiming the cyber domain: Revising U.S. doctrine to treat cyberspace as battlespace and not a function"
+    },
+    {
+      "id": "CARDON-HARRY-2026",
+      "citation": "Cardon, E., & Harry, C. (2026). The missing grammar of cyber operations: Toward a theory of cyber operational art. The Cyber Defense Review, 11(2), 35-46.",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Operational art",
+        "Positional manoeuvre",
+        "Campaign outcomes"
+      ],
+      "url": "https://www.jstor.org/stable/48886020",
+      "annotation": "Examines positional cyber terrain, adaptation-driven tempo and why tactical effects do not reliably compound into operational advantage.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "The missing grammar of cyber operations: Toward a theory of cyber operational art"
+    },
+    {
+      "id": "JANOVIC-2026",
+      "citation": "Janovic, R. M. (2026). Seven insights from a cyber operations maneuverist. The Cyber Defense Review, 11(2), 47-54.",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cyber manoeuvre",
+        "Cyber logistics",
+        "Operational tempo"
+      ],
+      "url": "https://doi.org/10.55682/cdr/rf1p-gw3a",
+      "annotation": "Practitioner perspective on manoeuvre concepts, intelligence-operations integration, logistics and risk-informed command.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "Seven insights from a cyber operations maneuverist"
+    },
+    {
+      "id": "WOLFMAN-2026",
+      "citation": "Wolfman, G. (2026). Initiative, not attrition: Reconceiving cyber operations as maneuver. The Cyber Defense Review, 11(2), 55-64.",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Initiative",
+        "Cyber manoeuvre",
+        "Decision tempo"
+      ],
+      "url": "https://doi.org/10.55682/cdr/f6tc-xdz0",
+      "annotation": "Conceptual argument for initiative, adversary orientation and campaign logic instead of assessing cyber power primarily as attrition.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct",
+      "publication_title": "Initiative, not attrition: Reconceiving cyber operations as maneuver"
+    },
+    {
+      "id": "ALIGNMENT-2026",
+      "citation": "Fischerkeller, M. P., Goldman, E. O., & Harknett, R. J. (2026). Why alignment matters: Cyber capabilities and military operational schemes in all-domain operations. The Cyber Defense Review, 11(1), 19-39.",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cross-domain operations",
+        "Campaign design",
+        "Operational schemes"
+      ],
+      "url": "https://doi.org/10.55682/cdr/t41n-758s",
+      "annotation": "Uses Russia-Ukraine examples to discuss alignment between cyber capabilities and conventional operational schemes.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct adjacent",
+      "publication_title": "Why alignment matters: Cyber capabilities and military operational schemes in all-domain operations"
+    },
+    {
+      "id": "STYRAN-2026",
+      "citation": "Styran, V. (2026). The offense death cycle: Proactive environmental control as a method of persistent cyber defense. The Cyber Defense Review, 11(1), 57-78.",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Defensive cyber manoeuvre",
+        "Environment control",
+        "Cyber persistence"
+      ],
+      "url": "https://doi.org/10.55682/cdr/cybr-odc1",
+      "annotation": "Proposes proactive environmental control and induced friction; conceptual operational framework, not validation of universally effective defence.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct defensive",
+      "publication_title": "The offense death cycle: Proactive environmental control as a method of persistent cyber defense"
+    },
+    {
+      "id": "CPT-PRAXIS-2026",
+      "citation": "Fischerkeller, M. P., Goldman, E. O., & Harknett, R. J. (2026). Cyber persistence theory is cyber praxis. The Cyber Defense Review, 11(2).",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Cyber persistence",
+        "Campaigns",
+        "Strategic competition"
+      ],
+      "url": "https://doi.org/10.55682/cdr/vzp2-cfre",
+      "annotation": "Examines cyber persistence theory and its relationship with contemporary campaigning and national strategy.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Indirect",
+      "publication_title": "Cyber persistence theory is cyber praxis"
+    },
+    {
+      "id": "POPIAK-2026",
+      "citation": "Popiak, J. F. (2026). The agentic cyber protection team: Trading mass for mastery in the algorithmic battlespace. The Cyber Defense Review, 11(2), 161-168.",
+      "year": "2026",
+      "source_type": "Academic journal",
+      "topics": [
+        "Agentic AI",
+        "Defensive cyber manoeuvre",
+        "Human oversight"
+      ],
+      "url": "https://doi.org/10.55682/cdr/57rp-j14v",
+      "annotation": "Proposal for agent-supported cyber protection teams and faster defensive decision-making; does not establish measured manoeuvre effectiveness.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Indirect",
+      "publication_title": "The agentic cyber protection team: Trading mass for mastery in the algorithmic battlespace"
     }
   ]
 }
