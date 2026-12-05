@@ -23,3 +23,14 @@ Use ordinal evidence grades (not psychometric scores): **documented**, **plausib
 Separate cases from dependent publications; specify unit of analysis; pre-register inclusion rules where feasible; distinguish operational effectiveness from technical compromise; perform rival-hypothesis analysis; assess observability bias; avoid treating technical telemetry as proof of state responsibility.
 
 Related: [Attribution warfare](../../Frameworks/Attribution-Warfare-and-Counter-Attribution.md), [Research Data](../../Research-Data/README.md).
+
+## Prior-art comparators for an option-space and mission advantage paper
+
+- [Shaping attacker behavior: Evaluation of an enhanced cyber maneuver framework](https://doi.org/10.1007/978-3-031-05563-8_23) (2022): Evaluates a framework shaping attacker behaviour; related research lineage to McKneely et al. (2023), not an independent external replication.
+- [Who touched my mission: Towards probabilistic mission impact assessment](https://doi.org/10.1145/2809826.2809834) (2015): Combines system-object dependencies, mission-task-asset mappings and Bayesian inference to assess likelihood of mission impact. Strong prior art against generic mission-effect measurement novelty claims.
+- [Analyzing mission impacts of cyber actions (AMICA)](https://www.ll.mit.edu/r-d/publications/analyzing-mission-impacts-cyber-actions-amica) (2015): Combines discrete-event simulation, process and dependency models to quantify cyber attack and defence effects on mission objectives. A close methodological comparator, distinct from official NATO doctrine.
+- [Terrain in cyberspace operations: Terminology](https://doi.org/10.1184/R1/27306129) (2024): Clarifies key cyber terrain and mission-relevant terrain terminology, warning against ambiguous transfer of physical-domain metaphors.
+- [iMIA: Assessing mission risk in uncertain, interdependent AI systems](https://doi.org/10.1145/3779065) (2026): Mission impact and attack-defence reasoning in interdependent AI systems; close prior art for assessing mission outcomes, though not a direct cyber manoeuvre taxonomy.
+- [A review of attacker-defender games and cyber security](https://doi.org/10.3390/g15040028) (2024): Review of game-theoretic models for attacker-defender interactions; relevant to avoiding novelty claims for ordinary adversarial game formulations.
+
+Novelty warning: mission-effect quantification, attacker-defender games and manoeuvre-induced attacker behaviour already have substantial prior art. A novel model must demonstrate incremental explanatory validity against these baselines.

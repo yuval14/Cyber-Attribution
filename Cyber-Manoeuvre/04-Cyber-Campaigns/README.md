@@ -46,3 +46,9 @@ The source refers in one place to 'seven phases' while enumerating 0-7 (eight st
 - [Cyber persistence theory is cyber praxis](https://doi.org/10.55682/cdr/vzp2-cfre) (2026)
 
 Do not infer strategic consequences from technical access alone.
+
+## Additional strategic campaigning and wargaming literature (2026)
+
+- [Playing the future: Insights from wargaming cyber conflict](https://doi.org/10.55682/cdr/7sc9-jf8s) (2026): Professional wargaming analysis of cyber campaign assumptions, capabilities, resource constraints and alternative courses of action. Useful for simulation design and caution about unrealistically available cyber capabilities.
+- [Exhaust, don't deter: Ukraine's lessons for allied strategy against Russia in cyberspace](https://doi.org/10.55682/cdr/61jq-bkb1) (2026): Ukrainian strategic perspective advocating cumulative cost imposition instead of deterrence-focused framing. An argued strategic position, not a controlled test of campaign outcomes.
+- [Re-defining defensive cyber operations: How organizations must rewire for the agentic age](https://doi.org/10.55682/cdr/ma3n-a3rc) (2026): Introduces intelligence requirements linking mission, adversary and terrain, with Aegis-4 agent workflow and METIS evaluation framework. Relevant prior art for mission-aware cyber operational assessments.

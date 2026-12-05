@@ -2,7 +2,7 @@
   "title": "Cyber Manoeuvre Research Library",
   "version": "1.0.0",
   "updated": "2026-12-05",
-  "notes": "Curated research records; inclusion in this library does not imply inclusion in a completed PRISMA review. Some article pagination remains unverified; publisher metadata and dates take precedence over site archive dates.",
+  "notes": "Curated bibliography, not a completed PRISMA screening sample. Record status distinguishes publisher-checked sources from those requiring final metadata verification.",
   "records": [
     {
       "id": "RUSI-2026",
@@ -491,6 +491,211 @@
       "review_status": "publisher_metadata_checked",
       "relevance": "Indirect",
       "publication_title": "The agentic cyber protection team: Trading mass for mastery in the algorithmic battlespace"
+    },
+    {
+      "id": "CURRY-2026",
+      "title": "Playing the future: Insights from wargaming cyber conflict",
+      "citation": "Curry, J. (2026). Playing the future: Insights from wargaming cyber conflict. The Cyber Defense Review, 11(2).",
+      "year": "2026",
+      "source_type": "Professional research commentary",
+      "topics": [
+        "Cyber wargaming",
+        "Operational options",
+        "Campaigns",
+        "Counterfactual scenarios"
+      ],
+      "url": "https://doi.org/10.55682/cdr/7sc9-jf8s",
+      "annotation": "Professional wargaming analysis of cyber campaign assumptions, capabilities, resource constraints and alternative courses of action. Useful for simulation design and caution about unrealistically available cyber capabilities.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct methodological"
+    },
+    {
+      "id": "POTII-2026",
+      "title": "Exhaust, don't deter: Ukraine's lessons for allied strategy against Russia in cyberspace",
+      "citation": "Potii, O. (2026). Exhaust, don't deter: Ukraine's lessons for allied strategy against Russia in cyberspace. The Cyber Defense Review, 11(2).",
+      "year": "2026",
+      "source_type": "Professional strategic commentary",
+      "topics": [
+        "Cyber persistence",
+        "Campaigns",
+        "Resource attrition",
+        "Strategic competition"
+      ],
+      "url": "https://doi.org/10.55682/cdr/61jq-bkb1",
+      "annotation": "Ukrainian strategic perspective advocating cumulative cost imposition instead of deterrence-focused framing. An argued strategic position, not a controlled test of campaign outcomes.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Adjacent strategic"
+    },
+    {
+      "id": "NESBURG-ETAL-2026",
+      "title": "Re-defining defensive cyber operations: How organizations must rewire for the agentic age",
+      "citation": "Nesburg, G., Atkins, L., Rao, A., & Krishnan, R. (2026). Re-defining defensive cyber operations: How organizations must rewire for the agentic age. The Cyber Defense Review, 11(3).",
+      "year": "2026",
+      "source_type": "Academic and professional research",
+      "topics": [
+        "Defensive cyber operations",
+        "Agentic AI",
+        "Mission context",
+        "Decision advantage",
+        "Evaluation"
+      ],
+      "url": "https://doi.org/10.55682/cdr/ma3n-a3rc",
+      "annotation": "Introduces intelligence requirements linking mission, adversary and terrain, with Aegis-4 agent workflow and METIS evaluation framework. Relevant prior art for mission-aware cyber operational assessments.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct methodological"
+    },
+    {
+      "id": "EUBANK-2026",
+      "title": "Commanding agentic forces in multi-domain operations: Mastering cognitive convergence and decision hand-off",
+      "citation": "Eubank, C. L. (2026). Commanding agentic forces in multi-domain operations: Mastering cognitive convergence and decision hand-off. The Cyber Defense Review, 11(2), 153-160.",
+      "year": "2026",
+      "source_type": "Academic and professional research",
+      "topics": [
+        "Agentic AI",
+        "Command authority",
+        "Operational tempo",
+        "Multi-domain operations"
+      ],
+      "url": "https://doi.org/10.55682/cdr/tq9x-ekn3",
+      "annotation": "Conceptual account of timing, authorization and decision hand-offs between human commanders and autonomous agents; indirectly constrains which manoeuvre options are executable.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Indirect"
+    },
+    {
+      "id": "MCKNEELY-2022",
+      "title": "Shaping attacker behavior: Evaluation of an enhanced cyber maneuver framework",
+      "citation": "McKneely, J. A. B., Sell, T. K., Straub, K. A., Ayenson, M. D., & Thomas, D. (2022). Shaping attacker behavior: Evaluation of an enhanced cyber maneuver framework. In A. Moallem (Ed.), HCI for cybersecurity, privacy and trust (pp. 358-379). Springer.",
+      "year": "2022",
+      "source_type": "Peer-reviewed conference",
+      "topics": [
+        "Defensive cyber manoeuvre",
+        "Attacker behavior",
+        "Human factors",
+        "Deception"
+      ],
+      "url": "https://doi.org/10.1007/978-3-031-05563-8_23",
+      "annotation": "Evaluates a framework shaping attacker behaviour; related research lineage to McKneely et al. (2023), not an independent external replication.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct"
+    },
+    {
+      "id": "SUN-SINGHAL-LIU-2015",
+      "title": "Who touched my mission: Towards probabilistic mission impact assessment",
+      "citation": "Sun, X., Singhal, A., & Liu, P. (2015). Who touched my mission: Towards probabilistic mission impact assessment. In Proceedings of the 2015 Workshop on Automated Decision Making for Active Cyber Defense (pp. 21-26).",
+      "year": "2015",
+      "source_type": "Peer-reviewed conference",
+      "topics": [
+        "Mission impact",
+        "Bayesian networks",
+        "Mission-task-asset dependency",
+        "Evaluation"
+      ],
+      "url": "https://doi.org/10.1145/2809826.2809834",
+      "annotation": "Combines system-object dependencies, mission-task-asset mappings and Bayesian inference to assess likelihood of mission impact. Strong prior art against generic mission-effect measurement novelty claims.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct methodological"
+    },
+    {
+      "id": "NOEL-ETAL-2015",
+      "title": "Analyzing mission impacts of cyber actions (AMICA)",
+      "citation": "Noel, S., Ludwig, J., Jain, P., Johnson, D., Thomas, R. K., McFarland, J., King, B., Webster, S. E., & Tello, B. C. (2015). Analyzing mission impacts of cyber actions (AMICA). NATO S&T Workshop on Cyber Attack, Detection, Forensics and Attribution for Assessment of Mission Impact.",
+      "year": "2015",
+      "source_type": "NATO workshop research",
+      "topics": [
+        "Mission impact",
+        "Simulation",
+        "Attack graphs",
+        "Mission dependencies",
+        "Counterfactual scenarios"
+      ],
+      "url": "https://www.ll.mit.edu/r-d/publications/analyzing-mission-impacts-cyber-actions-amica",
+      "annotation": "Combines discrete-event simulation, process and dependency models to quantify cyber attack and defence effects on mission objectives. A close methodological comparator, distinct from official NATO doctrine.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct methodological"
+    },
+    {
+      "id": "LAPIANA-RICHMOND-2024",
+      "title": "Terrain in cyberspace operations: Terminology",
+      "citation": "LaPiana, V., & Richmond, N. (2024). Terrain in cyberspace operations: Terminology. Software Engineering Institute, Carnegie Mellon University.",
+      "year": "2024",
+      "source_type": "Research institute report",
+      "topics": [
+        "Key cyber terrain",
+        "Mission-relevant terrain",
+        "Cyber doctrine",
+        "Operational options"
+      ],
+      "url": "https://doi.org/10.1184/R1/27306129",
+      "annotation": "Clarifies key cyber terrain and mission-relevant terrain terminology, warning against ambiguous transfer of physical-domain metaphors.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct conceptual"
+    },
+    {
+      "id": "YOON-ETAL-2026",
+      "title": "iMIA: Assessing mission risk in uncertain, interdependent AI systems",
+      "citation": "Yoon, H. J., Thukkaraju, A. R., Cho, J.-H., Matsumoto, S., Ferrari, J. F., Costa, P. C. G., Lee, D., & Ahn, M. K. (2026). iMIA: Assessing mission risk in uncertain, interdependent AI systems. ACM Transactions on Intelligent Systems and Technology, 17(2), Article 41.",
+      "year": "2026",
+      "source_type": "Peer-reviewed journal",
+      "topics": [
+        "Mission impact",
+        "Interdependent systems",
+        "Agentic AI",
+        "Probabilistic reasoning"
+      ],
+      "url": "https://doi.org/10.1145/3779065",
+      "annotation": "Mission impact and attack-defence reasoning in interdependent AI systems; close prior art for assessing mission outcomes, though not a direct cyber manoeuvre taxonomy.",
+      "review_status": "publisher_metadata_checked",
+      "relevance": "Direct methodological"
+    },
+    {
+      "id": "HAUSKEN-WELBURN-ZHUANG-2024",
+      "title": "A review of attacker-defender games and cyber security",
+      "citation": "Hausken, K., Welburn, J. W., & Zhuang, J. (2024). A review of attacker-defender games and cyber security. Games, 15(4), 28.",
+      "year": "2024",
+      "source_type": "Peer-reviewed review",
+      "topics": [
+        "Attacker-defender games",
+        "Dynamic strategy",
+        "Resource constraints"
+      ],
+      "url": "https://doi.org/10.3390/g15040028",
+      "annotation": "Review of game-theoretic models for attacker-defender interactions; relevant to avoiding novelty claims for ordinary adversarial game formulations.",
+      "review_status": "metadata_needs_fulltext_check",
+      "relevance": "Direct methodological"
+    },
+    {
+      "id": "PONNURU-ETAL-2026",
+      "title": "Moving target defense strategies for mission-critical cyber-physical systems: A comprehensive survey and open challenges",
+      "citation": "Ponnuru et al. (2026). Moving target defense strategies for mission-critical cyber-physical systems: A comprehensive survey and open challenges. Computer Science Review, 62, Article 101029.",
+      "year": "2026",
+      "source_type": "Peer-reviewed review",
+      "topics": [
+        "Moving target defense",
+        "Mission-critical systems",
+        "Operational constraints",
+        "System availability"
+      ],
+      "url": "https://doi.org/10.1016/j.cosrev.2026.101029",
+      "annotation": "Review of MTD trade-offs in critical cyber-physical environments; authorship requires complete publisher metadata check before journal submission.",
+      "review_status": "metadata_needs_fulltext_check",
+      "relevance": "Direct adjacent"
+    },
+    {
+      "id": "MTD-SDN-REVIEW-2026",
+      "title": "Moving target defense in software-defined networks: Systematic review",
+      "citation": "Moving target defense in software-defined networks: Systematic review. (2026). IEEE Access. [Full authorship and bibliographic metadata to verify].",
+      "year": "2026",
+      "source_type": "Systematic review",
+      "topics": [
+        "Moving target defense",
+        "Software-defined networking",
+        "Performance overhead",
+        "Systematic review"
+      ],
+      "url": "https://doi.org/10.1109/ACCESS.2026.3668537",
+      "annotation": "Systematic MTD-SDN review cited in prior research. Complete exact title, author list and article metadata must be verified at publisher; do not treat catalog metadata as final APA reference.",
+      "review_status": "metadata_needs_fulltext_check",
+      "relevance": "Direct adjacent"
     }
   ]
 }
