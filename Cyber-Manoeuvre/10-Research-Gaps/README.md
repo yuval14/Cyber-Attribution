@@ -27,3 +27,7 @@ A follow-on systematic review can pre-register language coverage, databases, dat
 - [Nesburg et al. (2026)](https://doi.org/10.55682/cdr/ma3n-a3rc): mission-linked intelligence and agentic operational evaluation.
 
 Unresolved: isolate causal impact of manoeuvre on independent mission results; avoid duplicate counts of related papers by one research group; resolve incomplete metadata before manuscript submission.
+
+## Cross-cultural theory and evidence gap
+
+Russian reflexive-control and Chinese systems-confrontation writing motivate two candidate mechanisms for induced vulnerabilities: decision-mediated and system-mediated. The outstanding empirical challenge is distinguishing a previously latent weakness from a new manoeuvre-caused disadvantage under alternative system and adversary policies. Translate terms carefully and avoid treating prescriptive military commentary as evidence of effective real-world operations.

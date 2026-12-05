@@ -1,6 +1,6 @@
 # Cyber Manoeuvre Research Library
 
-Curated bibliography updated 2026-12-05, with 45 unique source records.
+Curated bibliography updated 2026-12-05, with 50 unique source records.
 
 | ID | Reference | Research category | Contribution and caution |
 | --- | --- | --- | --- |
@@ -52,6 +52,12 @@ Curated bibliography updated 2026-12-05, with 45 unique source records.
 | HAUSKEN-WELBURN-ZHUANG-2024 | [Hausken, K., Welburn, J. W., & Zhuang, J. (2024). A review of attacker-defender games and cyber security. Games, 15(4), 28.](https://doi.org/10.3390/g15040028) | Peer-reviewed review | Review of game-theoretic models for attacker-defender interactions; relevant to avoiding novelty claims for ordinary adversarial game formulations. |
 | PONNURU-ETAL-2026 | [Ponnuru et al. (2026). Moving target defense strategies for mission-critical cyber-physical systems: A comprehensive survey and open challenges. Computer Science Review, 62, Article 101029.](https://doi.org/10.1016/j.cosrev.2026.101029) | Peer-reviewed review | Review of MTD trade-offs in critical cyber-physical environments; authorship requires complete publisher metadata check before journal submission. |
 | MTD-SDN-REVIEW-2026 | [Moving target defense in software-defined networks: Systematic review. (2026). IEEE Access. [Full authorship and bibliographic metadata to verify].](https://doi.org/10.1109/ACCESS.2026.3668537) | Systematic review | Systematic MTD-SDN review cited in prior research. Complete exact title, author list and article metadata must be verified at publisher; do not treat catalog metadata as final APA reference. |
+
+| XU-WU-2024 | [Xu, S., & Wu, P. (2024, March 21). 研析打破作战体系平衡之术 [Analyzing methods for breaking the balance of operational systems]. PLA Daily.](https://www.81.mil.cn/yw_208727/16295522.html) | Chinese military press analysis | Primary Chinese military commentary on unsettling system balance and eliciting response; conceptual perspective rather than validated cyber effectiveness. |
+| LIU-2018 | [Liu, R. (2018, June 12). 重视网络信息体系的结构安全 [Prioritizing structural security of network information systems]. PLA Daily.](https://www.mod.gov.cn/gfbw/jmsd/4816711.html) | Chinese military press analysis | Primary Chinese discussion of structural fragility, redundancy and coupling in military networked systems; analyzes defence and systemic dependencies. |
+| RASKIN-ETAL-2015 | [Raskin, A. V., Tarazevich, S. E., & Tarasov, I. V. (2015). Рефлексивное управление противником в современной парадигме войны [Reflexive control of the opponent in a modern paradigm of war]. Информационные войны [Information Wars], (1).](https://pstmprint.ru/2015/05/05/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B-%E2%84%961-2015/) | Russian military theory article | Russian discussion of reflexive control and contradictions in military command; conceptual antecedent to response-mediated operational vulnerability. |
+| TIKHANYCHEV-2024 | [Tikhanychev, O. V. (2024). Информатизация поля боя: некоторые возможности и возможные проблемы [Battlefield informatization: Some possibilities and possible problems]. National Security / Nota Bene, (2), 1-15.](https://doi.org/10.7256/2454-0668.2024.2.36142) | Russian academic journal | Analyzes decision-making vulnerabilities linked to the automated processing and presentation of information; source proposes a mechanism rather than empirical proof. |
+| ENGSTROM-2018 | [Engstrom, J. (2018). Systems confrontation and system destruction warfare: How the Chinese People's Liberation Army seeks to wage modern warfare. RAND Corporation.](https://www.rand.org/pubs/research_reports/RR1708.html) | Western secondary research on PLA | RAND analysis of Chinese-language military literature, including military operational systems and structural dependencies. Secondary analysis, not a direct PLA policy text. |
 
 ## Core reading pathway
 1. Begin with Applegate (2012), Danish doctrine (2019), NATO AJP-3.20 (edition verification), and the CCDCOE handbook (2025).

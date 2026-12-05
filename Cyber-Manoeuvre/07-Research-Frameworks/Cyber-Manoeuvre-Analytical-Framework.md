@@ -34,3 +34,19 @@ Related: [Attribution warfare](../../Frameworks/Attribution-Warfare-and-Counter-
 - [A review of attacker-defender games and cyber security](https://doi.org/10.3390/g15040028) (2024): Review of game-theoretic models for attacker-defender interactions; relevant to avoiding novelty claims for ordinary adversarial game formulations.
 
 Novelty warning: mission-effect quantification, attacker-defender games and manoeuvre-induced attacker behaviour already have substantial prior art. A novel model must demonstrate incremental explanatory validity against these baselines.
+
+## Non-Western perspectives on induced operational vulnerability
+
+- [Xu & Wu (2024)](https://www.81.mil.cn/yw_208727/16295522.html) discuss disturbance and rebalancing of operational systems.
+- [Liu (2018)](https://www.mod.gov.cn/gfbw/jmsd/4816711.html) analyzes structural vulnerabilities in tightly coupled command systems.
+- [Raskin, Tarazevich & Tarasov (2015)](https://pstmprint.ru/2015/05/05/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B-%E2%84%961-2015/) present reflexive control as a decision-influence concept.
+- [Tikhanychev (2024)](https://doi.org/10.7256/2454-0668.2024.2.36142) examines information processing and command-decision vulnerabilities.
+- [Engstrom (2018)](https://www.rand.org/pubs/research_reports/RR1708.html) offers a Western secondary assessment of PLA systems-confrontation literature.
+
+### Proposed two-path induction distinction
+
+**Decision-mediated induction:** an adversary's response or decision to a manoeuvre changes its mission-relevant feasible options.
+
+**System-mediated induction:** adaptation or rebalancing changes dependencies, redundancy, or coordination such that susceptibility differs from the no-manoeuvre baseline.
+
+These are proposed analytic pathways, not mutually exclusive event categories. Crucially, **revealing a pre-existing dependency is not proof of inducing a new vulnerability**. Establish baseline state, response evidence, independent mission outcome, and counterfactual comparator. The Chinese military press sources are not equivalent to official NATO doctrine; the Russian articles are theoretical or analytical, and RAND is a Western secondary source.
