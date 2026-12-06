@@ -130,6 +130,10 @@ For adversary concealment, OpSec behavior, anonymity methods, anti-forensics, th
 
 [CLOAK Concealment Framework](CLOAK-Concealment-Framework/README.md)
 
+For verified Chinese-language APT attribution studies, methods, research boundaries, and an evidence-quality comparison matrix:
+
+[Chinese APT Attribution Research (2024-2026)](Frameworks/Chinese-APT-Attribution-Research-2024-2026.md)
+
 For AI-assisted attribution, explainable attribution, human-in-the-loop validation, and AI limitations:
 
 [AI-Based Cyber Attribution](Frameworks/AI-Based-Cyber-Attribution.md)
