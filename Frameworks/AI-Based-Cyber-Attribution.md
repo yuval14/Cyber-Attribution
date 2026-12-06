@@ -132,6 +132,33 @@ This page complements:
 - [Incident Response Frameworks](Incident-Response-Frameworks.md)
 - [Threat Hunting Machine Learning Algorithms](../Threat-Hunting/Threat-Hunting-Machine-Learning-Algorithms.md)
 
+## Technical-political fusion for APT attribution (Lin et al., 2026)
+
+Lin et al. (2026) critically review established APT attribution paradigms and propose a *technical-political fusion* architecture. This source is already indexed in the [main attribution frameworks table](Cyber-Attribution-Frameworks.md) (research guidance, entry 31); the discussion here expands its AI and evidence-reasoning implications rather than creating a duplicate bibliographic entry.
+
+### Proposed architecture and research value
+
+| Component | Reported approach | Attribution significance and validation boundary |
+| --- | --- | --- |
+| Cross-domain representation | Ontology and knowledge graph combining technical, organizational, political and event entities | Makes different evidence domains comparable; links alone do not demonstrate causality. |
+| Semantic processing | LLM-assisted entity extraction and coreference resolution; supplementary retrieval and malware analysis | Supports scale, but source provenance and resistance to hallucination and adversarial manipulation remain necessary. |
+| Evidence conflict handling | Dempster-Shafer evidence theory with source discounting | May expose conflicting evidence; correlated reports must not be counted as independent corroboration. |
+| Probabilistic inference | Dynamic Bayesian networks using motive, capability and opportunity | Produces conditional actor rankings; priors, graph structure and likelihood assumptions require scrutiny. |
+| Robustness testing | Counterfactual checks of evidence contribution | Helps probe how conclusions change if evidence or assumptions are removed; not equivalent to proof of causal responsibility. |
+| Outputs | Candidate rankings, uncertainty intervals, visualized evidence chains and strategic interpretation | Model probability, analytic confidence, actor identity, state sponsorship and legal responsibility must remain separate claims. |
+
+The authors identify three persistent disconnects between technical and political attribution: **representation** (incompatible variables and ontologies), **time** (different temporal scales and lags) and **causality** (statistical association without an intervention-testable explanation).
+
+**Evidence status:** The accessible article describes a proposed conceptual architecture and future evaluation needs. This repository does **not** treat it as independently benchmarked or empirically validated. The publicly accessible Chinese-language summary was consulted; claims about full-text experiments, datasets or quantitative performance are not made here.
+
+**Suggested research comparison:** Evaluate evidence-lineage independence, bias in geopolitical priors, robustness against tool reuse and false flags, temporal lag assumptions, counterfactual sensitivity, calibration, and the separation of technical operator attribution from sponsor and state-responsibility assessments. This is particularly relevant when evaluating AI-assisted attribution rather than merely detecting or clustering malicious activity.
+
+**Reference (source-listed authors; full author list should be verified against the journal version):**
+
+Lin, X., Zhou, Y., Lu, H., et al. (2026). A critical review and paradigm reconstruction for APT attack attribution. *Journal of Cybersecurity, 4*(5), 2-17. https://doi.org/10.20172/j.issn.2097-3136.260622
+
+Accessible article: https://www.secrss.com/articles/91146
+
 ## Reference
 
 Alam, S., Alnfrawy, E., Jameel, A., Qadir, S., Parveen, Z., Noor, B., Arol, A., & Chaudhry, I. (2026). A comprehensive survey of artificial intelligence applications in cyber security: Taxonomy, challenges, and future directions. *Algorithms, 19*(7), 527. https://doi.org/10.3390/a19070527
