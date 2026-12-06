@@ -123,6 +123,8 @@ Important research directions for cyber attribution in the AI age include:
 
 ## Recommended repository integration
 
+For a comparative evidence map of Chinese APT attribution research, including claim boundaries and validation criteria, see [Chinese APT Attribution Research (2024-2026)](Chinese-APT-Attribution-Research-2024-2026.md).
+
 This page complements:
 
 - [Cyber Attribution Frameworks](Cyber-Attribution-Frameworks.md)
