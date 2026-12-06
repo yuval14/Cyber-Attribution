@@ -258,7 +258,34 @@ CTI products used for attribution should include evidence quality, source reliab
 | Expiry or review date | When to refresh, retire, or reassess |
 | Alternatives and gaps | What remains uncertain or could change the assessment |
 
+## Pyramid of Pain
+
+David J. Bianco's Pyramid of Pain (2013) ranks indicator categories by the relative difficulty imposed on an adversary when defenders effectively detect and deny their use.
+
+| Indicator category | Relative pain | Defensive application |
+| --- | --- | --- |
+| Hash values | Trivial | Known-file identification |
+| IP addresses | Easy | Infrastructure monitoring and blocking |
+| Domain names | Simple | DNS and domain monitoring |
+| Network and host artifacts | Annoying | Protocol, endpoint and artifact-based analytics |
+| Tools | Challenging | Tool-family and capability-based detection |
+| Tactics, techniques and procedures (TTPs) | Tough | Behaviour-based analytics and threat hunting |
+
+The hierarchy is qualitative and context-dependent. Lower-layer indicators remain useful for timely containment and investigation. Higher-layer analytics may improve detection resilience but require suitable telemetry, testing and analyst validation. MITRE's Summiting the Pyramid extends this perspective to the robustness of detection analytics.
+
+### Relationship to cyber attribution and operational attrition
+
+- Detection difficulty and adversary adaptation cost are not measures of attribution confidence. Shared tools and TTPs do not uniquely identify an actor or sponsor.
+- Preserve provenance, source independence, alternative hypotheses and corroboration across indicator categories.
+- As a conceptual connection to cumulative cyber operational attrition (CCOA), repeated effective denial may impose adaptation costs. The pyramid itself does not quantify cumulative attrition or establish causal effects.
+- Translate intelligence into validated detection requirements using [CTI to Detection Engineering Tools](CTI-to-Detection-Engineering-Tools.md) and [Detection Rule Languages](Detection-Rule-Languages.md).
+
 ## References
+
+Bianco, D. J. (2013, March 1). *The pyramid of pain*. Enterprise Detection & Response. https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html
+
+MITRE Center for Threat-Informed Defense. (n.d.). *Summiting the pyramid*. https://ctid.mitre.org/projects/summiting-the-pyramid/
+
 
 CERT-EU. (2026). *Cyber Threat Intelligence Framework*. https://www.cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework
 
