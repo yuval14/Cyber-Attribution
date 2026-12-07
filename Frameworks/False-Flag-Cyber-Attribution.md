@@ -33,6 +33,8 @@ It should also ask:
 | Unit 42 Attribution Framework | Industry attribution process | Useful as an example of transparent confidence, cluster tracking, and graduated attribution |
 | Synthetic APTs research | AI-driven adversary emulation and TTP convergence | Shows how AI agents configured as known APT groups may reproduce plausible TTP profiles while eroding TTP-based attribution |
 
+For the underlying literature tables, collection contexts, and version-specific references on language, timestamps, development artifacts, and infrastructure, see [Attribution Artifacts and Evidence Taxonomy](Attribution-Artifacts-and-Evidence-Taxonomy.md).
+
 ## False Flag Indicator Matrix
 
 | Indicator Type | Example | Spoofability | Analytic Risk | Mitigation |

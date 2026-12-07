@@ -4,6 +4,8 @@ This comparative table distinguishes source reliability, information credibility
 
 Research applications and limitations below are comparative interpretations for this repository, not claims that the cited organizations have validated a common scoring model.
 
+For concrete artifact families and their collection contexts, see [Attribution Artifacts and Evidence Taxonomy](Attribution-Artifacts-and-Evidence-Taxonomy.md). Its literature map identifies the relevant tables and distinguishes observable language, timing, code, and infrastructure features from attribution judgments.
+
 ## Comparative Table
 
 | Method or framework | Type | What is evaluated? | Main output | Practical application in cyber attribution and AI-assisted analysis | Limitation or overlap | Reference |

@@ -2,6 +2,8 @@
 
 This document maps attribution research, professional guidance and adjacent analytical models. Inclusion does not imply peer review, empirical validation or that every entry is a dedicated attribution algorithm. Planning and intrusion-lifecycle models provide context rather than direct actor-attribution baselines.
 
+For artifact inventories and table locations in the attribution literature, see [Attribution Artifacts and Evidence Taxonomy](Attribution-Artifacts-and-Evidence-Taxonomy.md). The guide covers language, timing, development environments, code, and infrastructure, with version-specific references and corroboration limits.
+
 ## Research Guidance and Adjacent Models
 
 | No. | Framework Name | Publication Year | Reference |

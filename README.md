@@ -71,6 +71,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 │   ├── Criteria for Assessing the Creativity Level of Cyber Attacks v1.0.png
 │   └── README.md
 ├── Frameworks/
+│   ├── Attribution-Artifacts-and-Evidence-Taxonomy.md
 │   ├── Attribution-Warfare-and-Counter-Attribution.md
 │   ├── AI-Based-Cyber-Attribution.md
 │   ├── Cyber-Attribution-Frameworks.md
@@ -165,6 +166,10 @@ For information influence operations:
 For an introduction to cyber threat intelligence:
 
 [Intro to Cyber Threat Intelligence](Frameworks/Intro-to-Cyber-Threat-Intelligence.md)
+
+For research tables of attribution artifacts, including language, timestamps, development environments, code, and infrastructure, with verified table locations and collection guidance:
+
+[Attribution Artifacts and Evidence Taxonomy](Frameworks/Attribution-Artifacts-and-Evidence-Taxonomy.md)
 
 For a detailed comparison of source reliability, evidence quality, independent corroboration, analytic confidence, and the Operational Analytic Confidence Rubric:
 
