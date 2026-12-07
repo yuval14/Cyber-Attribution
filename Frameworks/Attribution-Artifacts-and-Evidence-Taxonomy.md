@@ -36,6 +36,48 @@ Record natural-language use, system-language configuration, and programming lang
 
 For example, a language identifier and a debug path from one binary may share a single build origin. Treating them as two independent observations requires justification. Likewise, a linguistic match should not by itself be converted into nationality, geographical origin, organizational affiliation, or state sponsorship. These are analytical safeguards synthesized from the language and false-flag discussions in Skopik and Pahi (2020), Hwang and Kim (2023), and Rani et al. (2025).
 
+## AI-service acquisition study
+
+[Ma et al. (2026)](https://doi.org/10.1016/j.fsidi.2026.302178) compare seven conversational AI services and two agent browsers across Windows, macOS, web, and Android. Their six artifact categories are **account, conversation, files, images, external integration, and device/environment**. The abstract reports platform-dependent recovery, volatile-memory evidence, and volatility-based acquisition priorities.
+
+**Access boundary:** The publisher labels the work a mini review, while its abstract describes empirical acquisition. Publisher text and the [authors' institutional record](https://hanyang.scholarworks.kr/item/bf67909a-f498-405a-a6e0-7f15fc5ee5d3) were checked; full-text tables, exact artifact paths, and tested versions were not verified.
+
+**Curatorial inference:** Use this as an acquisition reference. A recovered AI-application trace still needs a demonstrated link to the investigated operation and its operator.
+
+## AI agent execution and delegation evidence
+
+[Synthetic Forensics: AI Agent Forensics](https://syntheticforensics.org/fields/agent-forensics/) is a supplementary technical reference by Jesse Shelley, version 1.1.0, updated October 9, 2026. The supplied field page is explicitly marked **Reference draft**. Its [companion guide](https://syntheticforensics.org/agent-forensics/) contains evidence-source and action-state tables. These pages support checklist design; inclusion does not establish peer-reviewed or empirical validation.
+
+The following matrix is a repository synthesis informed by that guidance and the primary references linked below. It extends collection beyond artifact style to records connecting a task with execution and an observed effect.
+
+| Candidate evidence family | Records to preserve where available | Supported analytical use | Limit |
+| --- | --- | --- | --- |
+| Recorded model interactions and task context | Generation requests and responses, reported model, task/session links, configuration, retained context | Support a recorded model interaction linked to a specified activity | A requested model preference is not proof of the model used; retained context does not reveal all internal computation |
+| Tool invocation and outcome | Tool name, request ID, arguments, returned content, structured results, and errors | Match a requested operation to the tool's reported result | A successful response does not by itself verify a durable external effect |
+| Delegation provenance | Parent/child task links, assigned scope, acting agent, returned result | Represent which participant acted for another in a particular activity | Parent/child fields depend on the implementation; a recorded relationship needs supporting evidence |
+| Account and authority context | Account identifiers, authentication events, effective permissions, approval records | Establish the recorded access and authorization context | Account use does not by itself identify the controlling human |
+| Independently collected effects | Process and network records, acquired file versions, service audit events | Corroborate a specific change in the affected system | Collection provenance and independence must be assessed |
+| Asynchronous execution | Job/task identifiers, state transitions, retries, cancellation, later results | Reconcile dispatch, acceptance, completion, and effects over time | A cancellation status does not prove that execution or downstream effects stopped |
+
+These records depend on access to the runtime, orchestrator, provider, endpoint, or affected service. They are not universal signatures recoverable from an isolated malware binary or a public incident report.
+
+**Primary-source boundaries:**
+
+- The [MCP Sampling specification](https://modelcontextprotocol.io/specification/2025-11-25/client/sampling) defines generation requests, returned model information, and tool-use exchanges. Model hints are advisory. Preserve the response and its provenance rather than equating a requested preference with verified model execution.
+- The [MCP Tools specification](https://modelcontextprotocol.io/specification/2025-11-25/server/tools) defines tool requests, results, and errors. It recommends audit logging but does not establish actual retention or completeness. Its interface flexibility also means that MCP traffic alone is insufficient evidence of AI involvement.
+- The [MCP Authorization specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) describes optional authorization for HTTP transports and addresses token theft. Account and permission records support access-context analysis; a valid credential alone does not identify its human controller.
+- The [MCP Tasks specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/tasks) labels tasks experimental in revision 2025-11-25. Retention may expire, and a cancelled task must retain that state even if execution continues. Examine downstream records before concluding that an effect was prevented.
+- [W3C PROV-DM](https://www.w3.org/TR/prov-dm/) represents entities, activities, agents, generation, association, and delegation. This provides a vocabulary for a proposed evidence graph, not verification that its asserted relationships are true.
+- [NIST SP 800-86](https://doi.org/10.6028/NIST.SP.800-86) supplies general forensic guidance spanning files, operating systems, networks, and applications. Applying it to agent execution is a repository synthesis; the 2006 guide is not an agent-specific standard.
+
+### Confirmation and attribution limits
+
+Use the companion guide's distinction between **proposed**, **attempted**, **reported**, and **confirmed** actions for a precisely defined effect. A task being accepted, an object being stored, and an object reaching a recipient are separate claims.
+
+For this repository, record two judgments separately: **evidence that AI participated** and **evidence connecting the operation to a human, organization, or sponsor**. Neither a characteristic writing style nor a tool call alone establishes both. Compare runtime evidence with independently collected records, and retain uncertainty where the connection cannot be demonstrated. A generated explanation or a copied log does not automatically add an independent evidence source.
+
+For responsibility assessment, see [agentic AI and responsibility attribution](International-Law-and-State-Responsibility.md#agentic-ai-and-responsibility-attribution), including the distinction between evidentiary reconstruction and a legal conclusion.
+
 ## Suggested evidence record
 
 This record is a repository proposal for reproducible analysis. Use it with [Source and Evidence Evaluation](Source-and-Evidence-Evaluation.md).
@@ -94,6 +136,28 @@ Prasad, N., Diro, A., Warren, M., & Fernando, M. (2025). A survey of cyber threa
 
 - [Publisher article](https://www.sciencedirect.com/science/article/pii/S0167404825002950)
 - Verification: Table 7's feature categories and examples were checked in indexed publisher text. Direct article retrieval was unavailable during review.
+
+## Supplementary AI-forensics references
+
+Kent, K., Chevalier, S., Grance, T., & Dang, H. (2006). *Guide to integrating forensic techniques into incident response* (NIST Special Publication 800-86). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-86
+
+Ma, W., Park, K., Hong, S., & Cho, Y. (2026). A forensic artifact survey of conversational AI services and AI agent browsers across multiple platforms. *Forensic Science International: Digital Investigation, 58*, Article 302178. https://doi.org/10.1016/j.fsidi.2026.302178
+
+Model Context Protocol. (2025a). *Authorization* (Specification revision 2025-11-25). https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization
+
+Model Context Protocol. (2025b). *Sampling* (Specification revision 2025-11-25). https://modelcontextprotocol.io/specification/2025-11-25/client/sampling
+
+Model Context Protocol. (2025c). *Tasks* (Specification revision 2025-11-25). https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/tasks
+
+Model Context Protocol. (2025d). *Tools* (Specification revision 2025-11-25). https://modelcontextprotocol.io/specification/2025-11-25/server/tools
+
+Moreau, L., & Missier, P. (Eds.). (2013, April 30). *PROV-DM: The PROV data model* [W3C Recommendation]. World Wide Web Consortium. https://www.w3.org/TR/prov-dm/
+
+Shelley, J. (2026a, October 9). *AI agent forensics* (Version 1.1.0) [Reference draft]. Synthetic Forensics. https://syntheticforensics.org/fields/agent-forensics/
+
+Shelley, J. (2026b, October 9). *AI agent forensics* (Version 1.1.0) [Practical reference guide]. Synthetic Forensics. https://syntheticforensics.org/agent-forensics/
+
+The Synthetic Forensics [editorial policy](https://syntheticforensics.org/editorial-policy/) distinguishes source checking from documented independent technical review.
 
 ## Related repository pages
 
