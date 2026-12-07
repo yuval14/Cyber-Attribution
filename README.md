@@ -73,6 +73,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 ├── Frameworks/
 │   ├── Attribution-Artifacts-and-Evidence-Taxonomy.md
 │   ├── Multilingual-Attribution-and-AI-Agent-Evidence-Review.md
+│   ├── Cyber-Attribution-in-AI-Mediated-Operations-Research-Plan.md
 │   ├── Attribution-Warfare-and-Counter-Attribution.md
 │   ├── AI-Based-Cyber-Attribution.md
 │   ├── Cyber-Attribution-Frameworks.md
@@ -175,6 +176,10 @@ For research tables of attribution artifacts, including language, timestamps, de
 For original Japanese, Korean, Russian, and German sources, alongside English-language studies of AI-agent evidence, with verified tables and explicit access limitations:
 
 [Multilingual Attribution and AI Agent Evidence Review](Frameworks/Multilingual-Attribution-and-AI-Agent-Evidence-Review.md)
+
+For a proposed study of cyber attribution under AI mediation, distinguishing shared tooling from shared operational control with partial evidence:
+
+[Cyber Attribution in AI-Mediated Operations - Research Plan](Frameworks/Cyber-Attribution-in-AI-Mediated-Operations-Research-Plan.md)
 
 For a detailed comparison of source reliability, evidence quality, independent corroboration, analytic confidence, and the Operational Analytic Confidence Rubric:
 

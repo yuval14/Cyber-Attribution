@@ -108,6 +108,7 @@ Language should remain three separate fields: natural-language behavior, environ
 
 ## Relationship to existing repository material
 
+- [Research plan: Cyber Attribution in AI-Mediated Operations](Cyber-Attribution-in-AI-Mediated-Operations-Research-Plan.md) develops the central question, claim objects, and proposed evaluation of shared tooling versus shared control. It is a research design, not a report of completed experiments.
 - [Attribution Artifacts and Evidence Taxonomy](Attribution-Artifacts-and-Evidence-Taxonomy.md) contains the foundational tables, collection matrix, and the earlier Ma et al. acquisition reference.
 - [Chinese APT Attribution Research](Chinese-APT-Attribution-Research-2024-2026.md) already covers Yang, Lin, Chen, Liu, and other relevant studies. Re-searching those sources does not create new independent references.
 - [AI-Based Cyber Attribution](AI-Based-Cyber-Attribution.md) separates AI-assisted analysis from investigation of AI activity.
