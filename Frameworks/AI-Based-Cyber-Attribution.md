@@ -12,6 +12,7 @@ AI can also be the object of an investigation. Keep evidence of its participatio
 | --- | --- | --- |
 | What AI-application evidence can be acquired? | [AI-service acquisition study](Attribution-Artifacts-and-Evidence-Taxonomy.md#ai-service-acquisition-study) | Ma et al. (2026), with explicit full-text verification limits |
 | What did an agent request, execute, and change? | [Agent execution and delegation evidence](Attribution-Artifacts-and-Evidence-Taxonomy.md#ai-agent-execution-and-delegation-evidence) | Candidate evidence matrix, a Synthetic Forensics reference draft, and primary MCP, W3C PROV, and NIST sources |
+| Which studies and field reports support these distinctions? | [Multilingual attribution and AI-agent evidence review](Multilingual-Attribution-and-AI-Agent-Evidence-Review.md) | Verified Japanese and Korean tables, memory and disk studies, model-family benchmarks, and primary operational reporting |
 | Who may bear responsibility, and on what basis? | [Agentic AI and responsibility attribution](International-Law-and-State-Responsibility.md#agentic-ai-and-responsibility-attribution) | Teichmann's (2026) legal and governance argument, with a traceability checklist and separate assessment of the applicable legal rule |
 
 ## Source basis

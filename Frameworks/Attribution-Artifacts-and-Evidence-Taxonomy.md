@@ -13,6 +13,10 @@ This page connects artifact collection to evidence assessment. An observed featu
 | [Rani et al. (2025)](https://doi.org/10.1016/j.jisa.2025.104076) | Table III, p. 9 of the 2024 arXiv v3 preprint | Compares language and writing style, time zone analysis, code, toolchains, infrastructure, TTPs, and contextual evidence across relevance, integrity, credibility, timeliness, and accessibility. | Table numbering is verified for the preprint, not the final journal edition. Qualitative ratings should not become universal weights. |
 | [Yang et al. (2025)](https://doi.org/10.13328/j.cnki.jos.007162) | Table 5 begins on journal p. 221, PDF p. 19 | Summarizes attribution features, including language, coding style, strings, PE metadata, compilation information, and static and dynamic behavior, with advantages and limitations. | Feature usefulness for classification or tracing does not establish real-world identity or sponsorship. |
 | [Prasad et al. (2025)](https://doi.org/10.1016/j.cose.2025.104606) | Table 7 | Broad feature inventory covering temporal, geospatial, behavioral, network, social, infrastructure, compromise, and forensic evidence. | The phishing-language example concerns message characteristics such as urgency; it is not a dedicated native-language attribution category. |
+| [Mimura (2019)](https://orsj.org/wp-content/corsj/or64-10/or64_10_607.pdf) | Table 1, p. 608; Tables 2 and 3, p. 609 | Japanese-language attribution framework; Table 3 explicitly includes language used in email or malware. | Grouping examples do not validate actor identities. |
+| [Markov and Romashkina (2022)](https://doi.org/10.20542/0131-2227-2022-66-12-58-68) | Table 4, journal p. 65, PDF p. 8 | Russian-language presentation of six MICTIC analytical classes. | This is a broad framework. Language is in Figure 4, not Table 4. |
+
+See the [multilingual review](Multilingual-Attribution-and-AI-Agent-Evidence-Review.md) for bibliographic details, original publication languages, access notes, and additional AI-agent evidence studies.
 
 ## Collection matrix
 
@@ -43,6 +47,18 @@ For example, a language identifier and a debug path from one binary may share a 
 **Access boundary:** The publisher labels the work a mini review, while its abstract describes empirical acquisition. Publisher text and the [authors' institutional record](https://hanyang.scholarworks.kr/item/bf67909a-f498-405a-a6e0-7f15fc5ee5d3) were checked; full-text tables, exact artifact paths, and tested versions were not verified.
 
 **Curatorial inference:** Use this as an acquisition reference. A recovered AI-application trace still needs a demonstrated link to the investigated operation and its operator.
+
+## Additional verified AI artifact tables
+
+The following inventory extends acquisition coverage. Full references and study boundaries appear in the [multilingual review](Multilingual-Attribution-and-AI-Agent-Evidence-Review.md#verified-artifact-and-evidence-tables).
+
+| Study | Verified location | Collection contribution |
+| --- | --- | --- |
+| An et al. (2026), Korean | Table 1, printed p. 380 | ChatGPT browser artifacts in iOS history, IndexedDB, and network cache |
+| Satter et al. (2026), MCPRecon | Tables 5 and A.6, camera-ready PDF pp. 8 and 12 | MCP artifacts recovered from volatile memory |
+| Gruber and Hilgert (2026), OpenClaw | Tables 1 and 2, arXiv v2 pp. 7 and 15 | Disk artifact locations and a comparative evidence taxonomy |
+
+Acquisition findings depend on tested versions and collection access. An application trace or protocol record needs a demonstrated connection to the investigated action.
 
 ## AI agent execution and delegation evidence
 
