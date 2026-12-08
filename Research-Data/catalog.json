@@ -396,6 +396,15 @@
     "details": "Approximately 13 million evidence records across one million incidents with analyst triage labels; dataset access described in paper / Evaluate evidence-to-alert-to-incident triage traceability. Triage labels are not actor identity or state responsibility labels; verify available join keys."
   },
   {
+    "name": "BCCC-Mal-NetMemLog-2026",
+    "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-malware-analysis-dataset-using-network-traffic-memory-and-logs-bccc-mal-netmemlog-2026/",
+    "category": "SOC and multi-source security logs",
+    "year": "2026 (publisher dataset designation)",
+    "origin": "Controlled / Emulated (malware execution testbed)",
+    "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
+    "details": "2,014 valid execution instances from a collection of 2,000 malicious and 250 benign samples; network traffic, volatile memory snapshots and Windows event logs (including Sysmon). Access by request; license and download access not independently verified. / Supports cross-source evidence correlation, memory forensics, behavioral analysis and evidence-availability experiments. Hold out entire execution runs and related samples; verify cross-source linkage and distinguish correlated observations from independent evidence. Malware labels are not actor or state attribution ground truth."
+  },
+  {
     "name": "EDR Telemetry Project",
     "url": "https://www.edr-telemetry.com/",
     "category": "Telemetry coverage and evidence availability",
