@@ -423,6 +423,15 @@
     "details": "Controlled Windows 10 simulations using CALDERA and adversary-emulation guidance, including FIN6, APT29, menuPass, OilRig, and Wizard Spider scenarios; additional malware scenarios and ground-truth documentation are provided / Supports reconstruction and matching observed activity to an emulated behavior profile. A scenario name is an emulation target, not evidence that the real group generated the logs. Hold out complete scenarios or independent runs and avoid learning environment artifacts."
   },
   {
+    "name": "BCCC-CAN-IDS-2026",
+    "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/controller-area-network-intrusion-detection-dataset-bccc-can-ids-2026/",
+    "category": "Network intrusion detection datasets",
+    "year": "2026 (publisher dataset designation)",
+    "origin": "Controlled / Emulated (heterogeneous vehicle CAN traffic and labeled attack captures)",
+    "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
+    "details": "More than 145.9 million records across two complementary datasets: 140.1 million raw benign CAN messages for pretraining and 5.83 million analyzed records for training and evaluation. Covers nine vehicle models from six manufacturers, driving and stationary states, and four malicious attack classes; includes 660 decoded signals and 666 training columns. / Dataset available by request through the publisher. The page does not state a license or detailed access terms; confirm both with BCCC before use. / Supports CAN intrusion detection, behavioral profiling, transfer learning, and transformer-based modeling. Evaluate with vehicle/model and capture-level holdouts; check for vehicle, signal, scenario, and temporal leakage. Attack-class labels describe malicious traffic, not real-world threat actors or state responsibility."
+  },
+  {
     "name": "BCCC-DLLayer-IDS-2025",
     "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/",
     "category": "Network intrusion detection datasets",
