@@ -48,7 +48,7 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 
 **Attribution boundary:** Maliciousness, malware family, campaign membership, reported group association, code authorship, and state responsibility are different targets. Preserve the original label meaning. An emulation of a named group's behavior is not an observed operation by that group. An original dataset and its corrected or preprocessed copy are not independent evaluation sets.
 
-Catalog additions documented: December 8, 2026. This date refers to documentation and repository checks, not to downloading or validating every underlying sample archive. Existing incident and static-malware entries retain their source-specific release information.
+Catalog additions documented: December 10, 2026. This date refers to documentation and repository checks, not to downloading or validating every underlying sample archive. Existing incident and static-malware entries retain their source-specific release information.
 
 ## Incident and campaign sources
 
@@ -172,6 +172,7 @@ This is a capability reference, not an event dataset. See [evidence observabilit
 
 | Source | Publication year | Data origin | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Encrypted Mobile Social Media Traffic Fingerprinting Dataset v4](https://data.mendeley.com/datasets/6v3zcxysh7/4) | 2026 (version 4; December 2) | Controlled (real encrypted Android app traffic collected under a repeatable laboratory protocol) | Bright Jiwueze, Erasmus Mfodwo, and Qingzhong Liu | 25,116 labeled bidirectional NFStream flow records derived from 50 capture sessions across five days, covering ten Android social media apps. Includes flow statistics, packet sizes, timings, transport attributes and encrypted-session metadata. | Public Mendeley Data record, version 4; CC BY 4.0. [DOI](https://doi.org/10.17632/6v3zcxysh7.4). Verify downloadable file content before analysis. | Encrypted traffic fingerprinting, application identification, network forensics and temporal-shift evaluation. Split by capture session/day (e.g., days 1-4 training, day 5 test); control app/session leakage and report class-level errors. Labels identify apps, not attacker groups, campaigns, or state responsibility. |
 | [BCCC-DLLayer-IDS-2025](https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/) | 2025 (publisher dataset designation) | Controlled / Emulated (physical testbed) | Behaviour-Centric Cybersecurity Center (BCCC), York University | Over 4.6 million labeled Layer-2 flows; 503.4 GB of raw Ethernet PCAP across 17 recording days; 352 features in 14 categories extracted using DLLFlowLyzer. Physical enterprise-style testbed with Cisco switches; benign traffic and 10 attack classes spanning ARP, DHCP, VLAN, CDP, STP, impersonation, switch spoofing, and CAM flooding. | Available by request through the dataset page; license and actual download access should be confirmed with the publisher. | Supports protocol-aware intrusion detection, temporal behavior analysis, explainable AI, and network-level evidence extraction. Hold out recording days or independent attack runs and check for MAC-address, topology, and scenario leakage. Attack-class labels are not real-world actor attribution labels. |
 | [MTA-KDD'19](https://github.com/IvanLetteri/MTA-KDD-19) | 2020 (paper; data through 2019) | Derived / Controlled (captured malware traffic and benign source traces) | Ivan Letteri and research collaborators | Public CSV files containing legitimate and malware traffic features | Public repository; verify dataset-specific reuse terms | Malware traffic classification; not malware binaries or actor ground truth. |
 | [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html) | 2017 (dataset designation) | Controlled / Emulated (generated traffic and executed attacks) | Canadian Institute for Cybersecurity, University of New Brunswick | Labeled benign and attack flows, PCAP and CSV | Public research download via form; citation required | Intrusion detection and flow analysis; split by recording day or scenario and check leakage. |
@@ -327,6 +328,8 @@ The following are research-design recommendations, not publisher guarantees.
 - This catalog links to external resources and does not redistribute sample binaries. Each source retains its own terms and access requirements.
 
 ## References for added resources
+
+Jiwueze, B., Mfodwo, E., & Liu, Q. (2026). *Encrypted mobile social media traffic fingerprinting dataset* (Version 4) [Data set]. Mendeley Data. https://doi.org/10.17632/6v3zcxysh7.4
 
 Cisco Talos. (2026). *EvidenceForge* [Computer software]. GitHub. https://github.com/Cisco-Talos/EvidenceForge
 
