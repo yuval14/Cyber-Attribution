@@ -585,6 +585,105 @@
     "details": "IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry / Free academic research use with required citations; commercial use requires permission / Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity."
   },
   {
+    "name": "Obfuscation Revealed",
+    "url": "https://zenodo.org/records/5414107",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2021",
+    "origin": "Controlled electromagnetic measurements",
+    "credit": "Duy-Phuc Pham, Damien Marion and Annelie Heuser",
+    "coverage": "Electromagnetic traces of malware execution and selected spectrogram bands.",
+    "access": "Zenodo hosts a reduced raw set (33.7 GB) and processed data (8.5 GB).",
+    "details": "Compare malware family classification across obfuscation techniques. The public release is a subset."
+  },
+  {
+    "name": "IoT EM-SCA",
+    "url": "https://aseados.ucd-cs.ie/datasets/EMSCA/",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2021",
+    "origin": "Controlled electromagnetic measurements",
+    "credit": "Asanka P. Sayakkara and Nhien-An Le-Khac",
+    "coverage": "Electromagnetic recordings of software activities on IoT devices.",
+    "access": "University College Dublin, compressed HDF5 (12 GB). [Paper](https://doi.org/10.1109/ACCESS.2021.3104525).",
+    "details": "Evaluate activity recognition for IoT forensics. Activity labels do not identify an operator."
+  },
+  {
+    "name": "Crossed-IoT EM-SCA",
+    "url": "https://aseados.ucd-cs.ie/datasets/EMSCA-2023-Latest/",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2023 (archive), 2025 (journal issue)",
+    "origin": "Controlled electromagnetic measurements",
+    "credit": "Tharindu Lakshan Yasarathna and colleagues",
+    "coverage": "Electromagnetic traces from multiple IoT devices for cross-device evaluation.",
+    "access": "University College Dublin, compressed HDF5 (5.4 GB). [Paper](https://doi.org/10.1142/S2196888824500052).",
+    "details": "Hold out devices to assess whether activity recognition transfers to different hardware."
+  },
+  {
+    "name": "Dragon_Pi",
+    "url": "https://zenodo.org/records/10784947",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2024",
+    "origin": "Controlled power measurements",
+    "credit": "Dominic Lightbody and colleagues, University College Cork",
+    "coverage": "Labeled power consumption time series from DragonBoard 410c and Raspberry Pi 3 under normal and attack conditions.",
+    "access": "Zenodo, version 1. [Paper](https://doi.org/10.3390/fi16030088).",
+    "details": "Compare intrusion detection across two IoT platforms. Attack labels describe testbed conditions."
+  },
+  {
+    "name": "Power Side-Channel Malware Detection (PMD)",
+    "url": "https://github.com/SLAM-Lab/PMD-Dataset",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2024 (paper and trace identifiers)",
+    "origin": "Controlled current measurements",
+    "credit": "SLAM Lab",
+    "coverage": "Paired infected and uninfected workloads on an Intel Xeon D-1539, sampled at 2 kHz.",
+    "access": "GitHub, CSV, CC BY 4.0.",
+    "details": "Compare matching workloads and keep related traces together when splitting by operating state."
+  },
+  {
+    "name": "IoMT Energy Consumption Dataset",
+    "url": "https://github.com/Htslam/IoMT-Energy-Consumption-Dataset",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2025 (paper)",
+    "origin": "Controlled power measurements",
+    "credit": "Islam Hentous and colleagues",
+    "coverage": "Power, voltage and current measurements from a smart hospital scenario on FIT IoT-LAB.",
+    "access": "GitHub repository.",
+    "details": "Evaluate anomaly detection in medical IoT workloads. The measurements describe a testbed, not clinical deployment."
+  },
+  {
+    "name": "MIMII",
+    "url": "https://zenodo.org/records/3384388",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2019",
+    "origin": "Industrial machine recordings",
+    "credit": "Harsh Purohit and colleagues",
+    "coverage": "Normal and abnormal sounds from fans, pumps, slide rails and valves.",
+    "access": "Zenodo, public 1.0.",
+    "details": "Benchmark acoustic anomaly detection with mechanical faults as labels."
+  },
+  {
+    "name": "MIMII DUE",
+    "url": "https://zenodo.org/records/4740355",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2021",
+    "origin": "Industrial machine recordings",
+    "credit": "Ryo Tanabe and colleagues",
+    "coverage": "Machine sounds under varying operational and environmental conditions.",
+    "access": "Zenodo, version 1.01.",
+    "details": "Measure how changes in operating conditions affect false alarms."
+  },
+  {
+    "name": "MIMII DG",
+    "url": "https://zenodo.org/records/6529888",
+    "category": "Physical side-channel and acoustic datasets",
+    "year": "2022",
+    "origin": "Industrial machine recordings",
+    "credit": "Kota Dohi and colleagues",
+    "coverage": "Normal and abnormal recordings of fans, gearboxes, bearings, slide rails and valves.",
+    "access": "Zenodo, version 1.0.",
+    "details": "Evaluate generalization to previously unseen acoustic conditions."
+  },
+  {
     "name": "EMBER 2018",
     "url": "https://github.com/elastic/ember",
     "category": "Static malware research datasets",
