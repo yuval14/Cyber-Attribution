@@ -423,6 +423,78 @@
     "details": "Controlled Windows 10 simulations using CALDERA and adversary-emulation guidance, including FIN6, APT29, menuPass, OilRig, and Wizard Spider scenarios; additional malware scenarios and ground-truth documentation are provided / Supports reconstruction and matching observed activity to an emulated behavior profile. A scenario name is an emulation target, not evidence that the real group generated the logs. Hold out complete scenarios or independent runs and avoid learning environment artifacts."
   },
   {
+    "name": "TQH-C2",
+    "url": "https://zenodo.org/records/23905375",
+    "category": "Network intrusion detection datasets",
+    "year": "2026 (v1.2.5)",
+    "origin": "Controlled (four testbeds)",
+    "credit": "Deokjo Jeon and DongGue Park",
+    "details": "48 scenarios with encrypted command-and-control (C&C) traffic and benign background traffic. Includes PCAP, Zeek logs, per-flow ATT&CK labels and Parquet features. / Zenodo / Compare detection across transports. Testbeds B and D use the same framework, reducing confounding by tool choice."
+  },
+  {
+    "name": "BH-KSU23",
+    "url": "https://data.mendeley.com/datasets/wjxc69xj3n/1",
+    "category": "Network intrusion detection datasets",
+    "year": "2023 (v1)",
+    "origin": "Controlled C&C and benign traffic",
+    "credit": "Khalid Binsaeed and Alaa-aldeen Hafez, King Saud University",
+    "details": "Approximately 400,000 records with 76 CICFlowMeter features and nearly equal class sizes. / Mendeley Data, CC BY 4.0 / Benchmark flow classification. Reassess precision at realistic C&C prevalence."
+  },
+  {
+    "name": "UDCDGA",
+    "url": "https://zenodo.org/records/23059998",
+    "category": "Network intrusion detection datasets",
+    "year": "2026 (v1.0.0)",
+    "origin": "Hybrid (benign sources and generated domains)",
+    "credit": "Victor Carneiro-Diaz, Marco Antonio Alvarez-Gonzalez, Héctor Padín-Torrente and Javier Bustos-Jiménez",
+    "details": "8,450,556 unique domains, evenly divided between benign and DGA classes. Each Parquet record includes 54 features. / Zenodo / Compare domain generation algorithm (DGA) classifiers. Domain labels do not confirm C&C connections."
+  },
+  {
+    "name": "Legitimate domains and DGA categorized morphologically and by families",
+    "url": "https://data.mendeley.com/datasets/nhvyvytn2h/1",
+    "category": "Network intrusion detection datasets",
+    "year": "2025 (v1)",
+    "origin": "Compiled (DGArchive and Majestic Million)",
+    "credit": "João Rafael Gregório and Adriano Mauro Cansian",
+    "details": "4,090,661 examples covering 160 DGA families and five morphological types, collected in September and October 2025. / Mendeley Data, CC BY 4.0 / Hold out entire families to measure generalization. The short collection window limits conclusions about drift."
+  },
+  {
+    "name": "Gravity Falls",
+    "url": "https://github.com/MalwareMorghulis/GravityFalls",
+    "category": "Network intrusion detection datasets",
+    "year": "2025 (archived release), ongoing repository",
+    "origin": "Semi-synthetic (SMS phishing campaigns)",
+    "credit": "Adam Dorian Wong",
+    "details": "Campaign-related domain lists derived from SMS phishing activity since 2022. / GitHub and [archived release](https://zenodo.org/records/17624570) / Study DGA domain clusters. Treat campaign names as analyst labels, not verified actor identities or observed C&C sessions."
+  },
+  {
+    "name": "DNS Threats Dataset",
+    "url": "https://zenodo.org/records/6508640",
+    "category": "Network intrusion detection datasets",
+    "year": "2022 (v1)",
+    "origin": "Hybrid (domain lists and lab-generated tunnels)",
+    "credit": "Franco Palau, Carlos Catania, Jorge Guerra, Sebastian Garcia and Maria Rigaki",
+    "details": "Benign domains, DGA domains from 51 malware families and 8,000 DNS tunnel names. / Zenodo / Distinguish DGA from DNS tunneling at the domain level. Names alone cannot establish session behavior."
+  },
+  {
+    "name": "CIC-Bell-DNS-EXF-2021",
+    "url": "https://www.unb.ca/cic/datasets/dns-exf-2021.html",
+    "category": "Network intrusion detection datasets",
+    "year": "2021 (dataset designation)",
+    "origin": "Controlled (DNS exfiltration)",
+    "credit": "Canadian Institute for Cybersecurity and Bell Canada",
+    "details": "270.8 MB of DNS traffic generated using files of various types and sizes. / University of New Brunswick dataset page / Evaluate slow DNS exfiltration detection. Exfiltration labels do not establish bidirectional C&C."
+  },
+  {
+    "name": "UMUDGA - University of Murcia Domain Generation Algorithm Dataset",
+    "url": "https://github.com/Cyberdefence-Lab-Murcia/UMUDGA",
+    "category": "Network intrusion detection datasets",
+    "year": "2020 (version 1)",
+    "origin": "Controlled (domains generated with fixed parameters)",
+    "credit": "Mattia Zago, Manuel Gil Pérez, and Gregorio Martínez Pérez, University of Murcia",
+    "details": "Over 30 million labeled domain names from 50 malware variants, with per-family domain lists and statistical and linguistic features. / [Mendeley Data, version 1](https://doi.org/10.17632/y8ph45msv8.1) and [data descriptor](https://doi.org/10.1016/j.dib.2020.105400). / Evaluate DGA detection and family classification. Family labels alone cannot establish which threat actor operated a domain."
+  },
+  {
     "name": "BCCC-CAN-IDS-2026",
     "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/controller-area-network-intrusion-detection-dataset-bccc-can-ids-2026/",
     "category": "Network intrusion detection datasets",
