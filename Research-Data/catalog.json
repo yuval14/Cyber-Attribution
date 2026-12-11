@@ -774,6 +774,15 @@
     "details": "Open catalog of network-traffic datasets for AI in cybersecurity, including dataset descriptions, access links, and introducing papers. Associated paper: https://arxiv.org/abs/2611.20812 / Use it to discover candidate network-traffic sources and follow each record to its original publisher. The observatory is an index, not a dataset or an actor-attribution benchmark; verify source metadata, labels, access, and terms at the original source."
   },
   {
+    "name": "Agentic Attack Detections",
+    "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+    "category": "Corrected datasets and research tooling",
+    "year": "2026 (snapshot)",
+    "origin": "Framework source code, public reports, sanitized telemetry and synthetic tests",
+    "credit": "ThreatDefence",
+    "details": "Public repository (MIT) with detection rules, hunting queries, sourced indicators and test artifacts for AI agents / Study tool attribution by comparing framework-specific signals with generic automation. A match alone cannot establish autonomous operation or identify the operator. Record the commit and separate synthetic tests from observed incidents."
+  },
+  {
     "name": "UCDP Georeferenced Event Dataset (GED)",
     "url": "https://ucdp.uu.se/downloads/",
     "category": "Conflict and political event datasets",
