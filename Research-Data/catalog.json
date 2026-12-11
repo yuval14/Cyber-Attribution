@@ -495,6 +495,17 @@
     "details": "Over 30 million labeled domain names from 50 malware variants, with per-family domain lists and statistical and linguistic features. / [Mendeley Data, version 1](https://doi.org/10.17632/y8ph45msv8.1) and [data descriptor](https://doi.org/10.1016/j.dib.2020.105400). / Evaluate DGA detection and family classification. Family labels alone cannot establish which threat actor operated a domain."
   },
   {
+    "name": "AdverCPM",
+    "url": "https://huggingface.co/datasets/DhiaNeifar/AdverCPM",
+    "category": "Network intrusion detection datasets",
+    "year": "2026 (paper)",
+    "origin": "Hybrid (CARLA simulation and detections derived from real CooperScene recordings)",
+    "credit": "Dhia Neifar and collaborators",
+    "coverage": "Cooperative Perception Messages (CPMs) for connected vehicles. The CARLA benchmark covers 30 episodes with 15 connected vehicles each and 324,450 perception frames. The release includes sensor data, per-frame detections and trained models.",
+    "access": "Hugging Face. The dataset card lists CC BY-NC-SA 4.0. [IEEE paper](https://ieeexplore.ieee.org/document/11797610).",
+    "details": "Evaluate V2X message integrity and distinguish individual from coordinated misbehavior. Keep frames from each episode together in evaluation splits. A simulated sender label does not identify a real threat actor."
+  },
+  {
     "name": "BCCC-CAN-IDS-2026",
     "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/controller-area-network-intrusion-detection-dataset-bccc-can-ids-2026/",
     "category": "Network intrusion detection datasets",
