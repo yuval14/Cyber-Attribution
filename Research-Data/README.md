@@ -34,6 +34,7 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | Adversary emulation | [Actor-inspired emulation datasets](#actor-inspired-emulation-datasets) | Controlled evaluation against a specified emulated behavior |
 | Network telemetry | [Network intrusion detection datasets](#network-intrusion-detection-datasets) | Layer-2 behavior, protocol-aware detection, and temporal analysis |
 | IoT telemetry | [IoT intrusion detection datasets](#iot-intrusion-detection-datasets) | Multi-source IoT detection and attack-stage analysis |
+| Physical signals | [Physical side-channel and acoustic datasets](#physical-side-channel-and-acoustic-datasets) | Electromagnetic activity, power consumption and acoustic anomaly detection |
 | Static malware data | [Static malware research datasets](#static-malware-research-datasets) | Detection, family classification, and static feature evaluation |
 | Mobile malware data | [Mobile malware research datasets](#mobile-malware-research-datasets) | Android static and dynamic feature evaluation |
 | Insider threat telemetry | [Insider threat and user behavior datasets](#insider-threat-and-user-behavior-datasets) | UEBA and identity-risk evaluation |
@@ -207,6 +208,22 @@ The publisher lists an associated ICISSP 2027 paper by Hilda Karim Pour, Shaila 
 | [ToN_IoT](https://research.unsw.edu.au/projects/toniot-datasets) | 2020 (associated dataset papers; release year unverified) | Controlled / Emulated (IoT/IIoT testbed) | UNSW Canberra at ADFA | IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry | Free academic research use with required citations; commercial use requires permission | Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity. |
 
 Suggested citation: Behaviour-Centric Cybersecurity Center. (2026). *Multi-source IoT APT detection dataset (BCCC-IoT-APT-ZWave-2026)* [Data set]. York University. https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-iot-apt-detection-dataset-bccc-iot-apt-zwave-2026/
+
+## Physical side-channel and acoustic datasets
+
+The first six resources measure electromagnetic emissions or power consumption. The three MIMII collections provide acoustic benchmarks for mechanical faults without cybersecurity labels. None of the cited descriptions establishes time-aligned command-and-control (C&C) labels. A malware execution label alone cannot establish when a connection occurred.
+
+| Source | Publication year | Data origin | Credit | Coverage and unit | Access | Research use and limitations |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Obfuscation Revealed](https://zenodo.org/records/5414107) | 2021 | Controlled electromagnetic measurements | Duy-Phuc Pham, Damien Marion and Annelie Heuser | Electromagnetic traces of malware execution and selected spectrogram bands. | Zenodo hosts a reduced raw set (33.7 GB) and processed data (8.5 GB). | Compare malware family classification across obfuscation techniques. The public release is a subset. |
+| [IoT EM-SCA](https://aseados.ucd-cs.ie/datasets/EMSCA/) | 2021 | Controlled electromagnetic measurements | Asanka P. Sayakkara and Nhien-An Le-Khac | Electromagnetic recordings of software activities on IoT devices. | University College Dublin, compressed HDF5 (12 GB). [Paper](https://doi.org/10.1109/ACCESS.2021.3104525). | Evaluate activity recognition for IoT forensics. Activity labels do not identify an operator. |
+| [Crossed-IoT EM-SCA](https://aseados.ucd-cs.ie/datasets/EMSCA-2023-Latest/) | 2023 (archive), 2025 (journal issue) | Controlled electromagnetic measurements | Tharindu Lakshan Yasarathna and colleagues | Electromagnetic traces from multiple IoT devices for cross-device evaluation. | University College Dublin, compressed HDF5 (5.4 GB). [Paper](https://doi.org/10.1142/S2196888824500052). | Hold out devices to assess whether activity recognition transfers to different hardware. |
+| [Dragon_Pi](https://zenodo.org/records/10784947) | 2024 | Controlled power measurements | Dominic Lightbody and colleagues, University College Cork | Labeled power consumption time series from DragonBoard 410c and Raspberry Pi 3 under normal and attack conditions. | Zenodo, version 1. [Paper](https://doi.org/10.3390/fi16030088). | Compare intrusion detection across two IoT platforms. Attack labels describe testbed conditions. |
+| [Power Side-Channel Malware Detection (PMD)](https://github.com/SLAM-Lab/PMD-Dataset) | 2024 (paper and trace identifiers) | Controlled current measurements | SLAM Lab | Paired infected and uninfected workloads on an Intel Xeon D-1539, sampled at 2 kHz. | GitHub, CSV, CC BY 4.0. | Compare matching workloads and keep related traces together when splitting by operating state. |
+| [IoMT Energy Consumption Dataset](https://github.com/Htslam/IoMT-Energy-Consumption-Dataset) | 2025 (paper) | Controlled power measurements | Islam Hentous and colleagues | Power, voltage and current measurements from a smart hospital scenario on FIT IoT-LAB. | GitHub repository. | Evaluate anomaly detection in medical IoT workloads. The measurements describe a testbed, not clinical deployment. |
+| [MIMII](https://zenodo.org/records/3384388) | 2019 | Industrial machine recordings | Harsh Purohit and colleagues | Normal and abnormal sounds from fans, pumps, slide rails and valves. | Zenodo, public 1.0. | Benchmark acoustic anomaly detection with mechanical faults as labels. |
+| [MIMII DUE](https://zenodo.org/records/4740355) | 2021 | Industrial machine recordings | Ryo Tanabe and colleagues | Machine sounds under varying operational and environmental conditions. | Zenodo, version 1.01. | Measure how changes in operating conditions affect false alarms. |
+| [MIMII DG](https://zenodo.org/records/6529888) | 2022 | Industrial machine recordings | Kota Dohi and colleagues | Normal and abnormal recordings of fans, gearboxes, bearings, slide rails and valves. | Zenodo, version 1.0. | Evaluate generalization to previously unseen acoustic conditions. |
 
 ## Static malware research datasets
 
