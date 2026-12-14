@@ -2,7 +2,7 @@
 
 ![Cyber Attribution research portal](Images/research-portal.svg)
 
-[Cyber Manoeuvre Interactive Observatory](Cyber-Manoeuvre/index.html) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/)
+[Cyber Manoeuvre Interactive Observatory](Cyber-Manoeuvre/index.html) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/) · [Institutional Publications](Frameworks/Institutional-Publications-on-Cyber-Attribution.md)
 
 ## Research at a glance
 
@@ -77,6 +77,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 │   ├── Attribution-Warfare-and-Counter-Attribution.md
 │   ├── AI-Based-Cyber-Attribution.md
 │   ├── Cyber-Attribution-Frameworks.md
+│   ├── Institutional-Publications-on-Cyber-Attribution.md
 │   ├── Public-and-Collective-Attribution-Literature.md
 │   ├── Defensive-Frameworks-and-Countermeasures.md
 │   ├── Detection-Rule-Languages.md
@@ -128,6 +129,10 @@ For annotated Oxford Academic, Springer Nature, and The Cyber Defense Review ref
 For annotated literature on public and collective attribution, coalition endorsement, and source-access limitations:
 
 [Public and Collective Attribution Literature](Frameworks/Public-and-Collective-Attribution-Literature.md)
+
+For institutional publications on cyber attribution, accountability, deterrence, and related AI research:
+
+[Institutional Publications on Cyber Attribution](Frameworks/Institutional-Publications-on-Cyber-Attribution.md)
 
 For adversary concealment, OpSec behavior, anonymity methods, anti-forensics, threat hunting, and concealment-based attribution:
 
