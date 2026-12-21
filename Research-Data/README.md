@@ -34,6 +34,7 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | Adversary emulation | [Actor-inspired emulation datasets](#actor-inspired-emulation-datasets) | Controlled evaluation against a specified emulated behavior |
 | Network telemetry | [Network intrusion detection datasets](#network-intrusion-detection-datasets) | Layer-2 behavior, protocol-aware detection, and temporal analysis |
 | IoT telemetry | [IoT intrusion detection datasets](#iot-intrusion-detection-datasets) | Multi-source IoT detection and attack-stage analysis |
+| ICS/OT security | [ICS and OT security datasets and research](#ics-and-ot-security-datasets-and-research) | Process telemetry, technique classification and distributed detection |
 | Physical signals | [Physical side-channel and acoustic datasets](#physical-side-channel-and-acoustic-datasets) | Electromagnetic activity, power consumption and acoustic anomaly detection |
 | Static malware data | [Static malware research datasets](#static-malware-research-datasets) | Detection, family classification, and static feature evaluation |
 | Mobile malware data | [Mobile malware research datasets](#mobile-malware-research-datasets) | Android static and dynamic feature evaluation |
@@ -211,6 +212,14 @@ The publisher lists an associated ICISSP 2027 paper by Hilda Karim Pour, Shaila 
 
 Suggested citation: Behaviour-Centric Cybersecurity Center. (2026). *Multi-source IoT APT detection dataset (BCCC-IoT-APT-ZWave-2026)* [Data set]. York University. https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-iot-apt-detection-dataset-bccc-iot-apt-zwave-2026/
 
+## ICS and OT security datasets and research
+
+| Source | Publication year | Data origin | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
+| --- | --- | --- | --- | --- | --- | --- |
+| [GRFICSv3 MITRE-Annotated ICS Security Dataset (GRAD-RL)](https://zenodo.org/records/20433521) | 2026 (v1; May 28) | Controlled (GRFICSv3 ICS digital twin) | Veysel Alevcan | 90,728 multivariate time-series samples of normal and attack activity with sensor readings, actuator states, Modbus/TCP metadata, binary labels and MITRE ATT&CK for ICS technique IDs. Includes operational audit telemetry, SHAP-based incident explanations and ground-truth journal. | Zenodo, public v1 (14.7 MB); CC BY 4.0 dataset. A newer version is available; cite and record the actual version used. [DOI](https://doi.org/10.5281/zenodo.20433521). | Evaluate technique classification, anomaly detection, evidence correlation, XAI and safety-constrained defensive decision support. Use independent attack episodes and temporal holdouts; check label and topology leakage. Technique labels are not actor identities or state attribution ground truth. |
+| [Communication-Efficient Federated Anomaly Detection Across the IT/OT DMZ](https://ieeexplore.ieee.org/document/11725204) | 2026 (IEEE ETFA paper) | Research paper (HAI and SWaT testbed evaluation) | Veysel Alevcan, Yakubu Tsado, Mohammad Furqan Ali, Teresa Sousa, and Luís Miguel Campos | Federated learning architecture that trains at OT edge nodes, transferring encrypted model updates across the IT/OT DMZ rather than raw telemetry. The authors report comparable or improved detection and 70% to over 97.5% less per-round inter-zone transmission, depending on cadence. | IEEE Xplore abstract; full text may require access. [DOI](https://doi.org/10.1109/ETFA68377.2026.11725204). | Compare distributed anomaly detection, communication overhead, and evidence availability when raw OT telemetry cannot be centralized. Not an independent dataset, not evidence of actor attribution, and not the GRAD-RL manuscript. Reported regulatory compliance is not independently established. |
+| [GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) | 2026 (repository snapshot) | Research tooling and controlled testbed artifacts | Veysel Alevcan | Code, trained models, evaluation logs, GRFICSv3 extended benchmarks, and reproducibility scripts; combines LSTM autoencoder detection, XGBoost technique classification, graph-informed risk, PPO decision support, human approval gate and XAI. Covers GRFICSv3, SWaT and WADI. | Public GitHub repository, MIT license for code; primary datasets have separate access terms. Links to the Zenodo GRAD-RL dataset. | Reproduce defensive analytics and compare detection, technique labels and human oversight. Record commit, dataset version and episode-disjoint splits. The repository acknowledges original GRFICSv3 within-episode splitting and test-set early stopping; use extended independent-episode benchmarks. Not an independent actor-attribution dataset. Distinct from the ETFA federated learning paper. |
+
 ## Physical side-channel and acoustic datasets
 
 The first six resources measure electromagnetic emissions or power consumption. The three MIMII collections provide acoustic benchmarks for mechanical faults without cybersecurity labels. None of the cited descriptions establishes time-aligned command-and-control (C&C) labels. A malware execution label alone cannot establish when a connection occurred.
@@ -362,6 +371,12 @@ The following are research-design recommendations, not publisher guarantees.
 - This catalog links to external resources and does not redistribute sample binaries. Each source retains its own terms and access requirements.
 
 ## References for added resources
+
+Alevcan, V. (2026). *GRFICSv3 MITRE-annotated ICS security dataset (GRAD-RL)* (Version 1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20433521
+
+Alevcan, V., Tsado, Y., Ali, M. F., Sousa, T., & Campos, L. M. (2026). Communication-efficient federated anomaly detection across the IT/OT DMZ: A deployment architecture for industrial control systems. In *2026 IEEE 31st International Conference on Emerging Technologies and Factory Automation (ETFA)*. IEEE. https://doi.org/10.1109/ETFA68377.2026.11725204
+
+Alevcan, V. (n.d.). *GRAD-RL: Autonomous cyber-physical defense for industrial control systems* [Computer software]. GitHub. https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS
 
 DhiaNeifar. (n.d.). *AdverCPM* [Data set]. Hugging Face. https://huggingface.co/datasets/DhiaNeifar/AdverCPM
 
