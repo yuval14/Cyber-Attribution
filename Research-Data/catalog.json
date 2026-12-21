@@ -605,6 +605,33 @@
     "details": "IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry / Free academic research use with required citations; commercial use requires permission / Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity."
   },
   {
+    "name": "GRFICSv3 MITRE-Annotated ICS Security Dataset (GRAD-RL)",
+    "url": "https://zenodo.org/records/20433521",
+    "category": "ICS and OT security datasets and research",
+    "year": "2026 (v1; May 28)",
+    "origin": "Controlled (GRFICSv3 ICS digital twin)",
+    "credit": "Veysel Alevcan",
+    "details": "90,728 multivariate time-series samples of normal and attack activity with sensor readings, actuator states, Modbus/TCP metadata, binary labels and MITRE ATT&CK for ICS technique IDs. Includes operational audit telemetry, SHAP-based incident explanations and ground-truth journal. / Zenodo, public v1 (14.7 MB); CC BY 4.0 dataset. A newer version is available; cite and record the actual version used. [DOI](https://doi.org/10.5281/zenodo.20433521). / Evaluate technique classification, anomaly detection, evidence correlation, XAI and safety-constrained defensive decision support. Use independent attack episodes and temporal holdouts; check label and topology leakage. Technique labels are not actor identities or state attribution ground truth."
+  },
+  {
+    "name": "Communication-Efficient Federated Anomaly Detection Across the IT/OT DMZ",
+    "url": "https://ieeexplore.ieee.org/document/11725204",
+    "category": "ICS and OT security datasets and research",
+    "year": "2026 (IEEE ETFA paper)",
+    "origin": "Research paper (HAI and SWaT testbed evaluation)",
+    "credit": "Veysel Alevcan, Yakubu Tsado, Mohammad Furqan Ali, Teresa Sousa, and Luís Miguel Campos",
+    "details": "Federated learning architecture that trains at OT edge nodes, transferring encrypted model updates across the IT/OT DMZ rather than raw telemetry. The authors report comparable or improved detection and 70% to over 97.5% less per-round inter-zone transmission, depending on cadence. / IEEE Xplore abstract; full text may require access. [DOI](https://doi.org/10.1109/ETFA68377.2026.11725204). / Compare distributed anomaly detection, communication overhead, and evidence availability when raw OT telemetry cannot be centralized. Not an independent dataset, not evidence of actor attribution, and not the GRAD-RL manuscript. Reported regulatory compliance is not independently established."
+  },
+  {
+    "name": "GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems",
+    "url": "https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS",
+    "category": "ICS and OT security datasets and research",
+    "year": "2026 (repository snapshot)",
+    "origin": "Research tooling and controlled testbed artifacts",
+    "credit": "Veysel Alevcan",
+    "details": "Code, trained models, evaluation logs, GRFICSv3 extended benchmarks, and reproducibility scripts; combines LSTM autoencoder detection, XGBoost technique classification, graph-informed risk, PPO decision support, human approval gate and XAI. Covers GRFICSv3, SWaT and WADI. / Public GitHub repository, MIT license for code; primary datasets have separate access terms. Links to the Zenodo GRAD-RL dataset. / Reproduce defensive analytics and compare detection, technique labels and human oversight. Record commit, dataset version and episode-disjoint splits. The repository acknowledges original GRFICSv3 within-episode splitting and test-set early stopping; use extended independent-episode benchmarks. Not an independent actor-attribution dataset. Distinct from the ETFA federated learning paper."
+  },
+  {
     "name": "Obfuscation Revealed",
     "url": "https://zenodo.org/records/5414107",
     "category": "Physical side-channel and acoustic datasets",
