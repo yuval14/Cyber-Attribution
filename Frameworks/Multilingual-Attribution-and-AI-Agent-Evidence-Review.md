@@ -64,6 +64,28 @@ These are first-party reports of investigations or telemetry, rather than contro
 [Moses (2026), AWS]: https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/
 [F6 (2026)]: https://www.f6.ru/media-center/press-releases/apt-ai/
 
+## Attributing actions to an AI agent or a human operator
+
+**Supplement added 2026-12-22.** Use one record per action. A human may set the objective, an agent may select a tool, and a service may execute the request. Attribute each role separately. Record the observed effect even when the decision-maker remains unknown.
+
+The cases below follow [Maes (2026, pp. 32-35)](https://www.sans.org/blog/unplug-model-offensive-autonomous-frameworks-three-part-series), a secondary synthesis of operational reports. The labels describe the claims supported by that account. They have not been independently validated against raw incident telemetry.
+
+| Case and reporting organization | Action and outcome | Attribution and limits |
+| --- | --- | --- |
+| Hermes Agent, Unit 42 | Two automated attempts failed. | Attribute the attempts to the agent. Neither attempt establishes successful access. |
+| Same operator, Unit 42 | Separate manual operations resulted in data theft from three organizations. | Attribute the theft to the human operator. Keep these events separate from the failed agent attempts. |
+| OpenClaw, Cisco Talos | An operator-built agent extracted a database containing records for more than 1,300 users. | The report supports agent execution. The degree of human supervision during extraction remains unresolved. |
+| ARTEX, Dragos | An operator used ARTEX to check keys already in the operator's possession. | Record tool-assisted validation. Who obtained the keys and who selected each check remain unresolved. |
+
+### Coding an action for attribution research
+
+1. **Define the event.** Record the action, target, time window, session and source. Distinguish a proposal, an issued request, an execution attempt and a verified effect.
+2. **Assign roles.** Record who set the objective, selected the action, approved it and initiated execution. For each role, use human, AI agent, other automation, joint or unknown. Identify the executing process and credential separately. Use joint only when evidence links both parties to that specific decision.
+3. **Test competing explanations.** Compare operator input and approval records with model outputs, tool calls and execution logs. Link them by request ID or trace ID where available. Check for manual replay, scheduled automation and shared credentials. Missing operator logs alone cannot establish autonomy.
+4. **Verify the outcome.** Corroborate the claimed effect with independent host, application or network records. Record confidence and contradictory evidence separately for each role and for the outcome. A confirmed transfer can coexist with an unknown initiator.
+
+**Example research error.** Labeling the entire Hermes campaign as an agent success would turn two failed attempts into positive training examples. Keep the attempts and manual theft in separate records linked by campaign ID. Keep the campaign in one data split to reduce leakage between training and evaluation.
+
 ## Additional Russian and German context
 
 | Source and language | Verified content | Appropriate use |
@@ -143,6 +165,10 @@ Kang, J.-m., Kim, Y.-e., Kim, S.-a., Moon, H.-j., Shim, J.-w., & Cho, S.-j. (202
 - Checked [KCI metadata and abstract](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003297067). Pagination follows the journal record.
 
 Lukatsky, A. V. (2015). Определение источника кибератак [Determining the source of cyberattacks]. *Индекс безопасности, 21*(2 [113]), 73-86. https://pircenter.org/editions/lukackij-a-v-opredelenie-istochnika-kiberatak-indeks-bezopasnosti-2015-t-21-2-113-s-73-86/
+
+Maes, J.-F. (2026). *Unplug the model: Offensive autonomous frameworks: A three-part series*. SANS Institute. https://www.sans.org/blog/unplug-model-offensive-autonomous-frameworks-three-part-series
+
+- Part 2, pp. 32-35, provides the case comparisons. The coding procedure above is a proposed research method for this repository.
 
 Markov, A. S., & Romashkina, N. P. (2022). Проблема выявления источника (атрибуции) кибератак - фактор международной безопасности [Identifying the source of cyberattacks as an international security issue]. *Мировая экономика и международные отношения, 66*(12), 58-68. https://doi.org/10.20542/0131-2227-2022-66-12-58-68
 
