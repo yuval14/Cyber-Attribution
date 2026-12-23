@@ -46,6 +46,7 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | Derived data and tooling | [Corrected datasets and research tooling](#corrected-datasets-and-research-tooling) | Data preparation and reproducible comparison |
 | Availability watchlist | [Research resources requiring access verification](#research-resources-requiring-access-verification) | Candidate resources not yet verified as usable downloads |
 
+| Cyber agent performance | [Cyber agent performance and attribution evidence](#cyber-agent-performance-and-attribution-evidence) | Paired evaluations, execution logs and limits of operator attribution |
 | Agentic AI benchmarks | [Agentic AI security, reasoning integrity and attribution benchmarks](#agentic-ai-security-reasoning-integrity-and-attribution-benchmarks) | Reasoning integrity, agent execution and causal failure analysis |
 
 **Attribution boundary:** Maliciousness, malware family, campaign membership, reported group association, code authorship, and state responsibility are different targets. Preserve the original label meaning. An emulation of a named group's behavior is not an observed operation by that group. An original dataset and its corrected or preprocessed copy are not independent evaluation sets.
@@ -313,6 +314,20 @@ Maliciousness, malware family, and threat actor identity are separate labels. Us
 | APTClass - [related authorship survey](https://doi.org/10.1145/3653973) | 2024 (associated survey; dataset release unverified) | Reported real-world-derived (malware metadata and CTI labels) | Candidate actor-labeled malware metadata resource; versions and coverage may differ. | Exact primary dataset location, version, hash-to-actor mapping and reuse terms require verification. Do not treat the linked survey as a dataset download. |
 | [APTracker](https://doi.org/10.1109/ACCESS.2024.3473021) | 2024 (associated paper; data release unverified) | Reported real-world (collected malware and curated attribution labels) | Paper reports 64,440 samples associated with 22 APT groups and at least 40 malware families. | Primary download, licensing, PE subset and family-to-actor mapping not independently verified. Candidate for shared-family and temporal attribution evaluation. |
 
+
+## Cyber agent performance and attribution evidence
+
+These controlled evaluations measure different outcomes. Compare scores only within a common task, role, time budget and scoring protocol.
+
+| Source | Publication year | Data origin | Publisher or maintainer | Coverage and unit | Access | Research use and limitations |
+| --- | --- | --- | --- | --- | --- | --- |
+| [CyberWarBench](https://www.cyberwarbench.com/) | 2026 | Simulated enterprise networks | Thoughtful Lab | Separate and paired runs of attackers and defenders, including service availability | Report, leaderboard and annotated sample replay | Compare role-specific outcomes. The replay summarizes one run and omits raw network traffic. A failed replay alone cannot confirm remediation. |
+| [CyberArena](https://huggingface.co/blog/2077AIDataFoundation/cyberarena) | 2026 | Live controlled competition | 2077AIDataFoundation | Two agents compete across three rounds while each handles both roles | Project article and [paper](https://arxiv.org/abs/2610.19005) | Examine how the opponent changes observed behavior. Keep opponent and round identifiers when comparing runs. |
+| [Cybench](https://cybench.github.io/) | 2024 | Competition tasks | Cybench team | 40 challenges from four competitions, with intermediate subtasks | Leaderboard and links to evaluation logs | Compare recorded actions with subtask outcomes. Keep guided and unguided runs separate because guidance can change the sequence. |
+| [BountyBench](https://crfm.stanford.edu/2025/05/21/bountybench.html) | 2025 | Controlled software snapshots | Stanford CRFM | Detection, exploitation and repair evaluated as separate tasks | Research overview and evaluation design | Distinguish evidence that an agent identified a problem from evidence that a change resolved it. Separate tasks do not establish one continuous session. |
+| [SOCBench](https://socbench.org/) | Undated | Labeled network flows | SOCBench team | Detection decisions across 1,205 flow units and four analyst personas | Detection results and project links | Measure how analyst instructions affect classification errors. Flow labels describe activity and cannot identify who authorized it. |
+
+**Attribution example.** A timestamped score shows when the evaluator credited an outcome. To attribute a change to an agent, correlate its run ID and tool call with an independent host audit event. Record the initiating account, human approvals and later interventions separately. If only the score survives, mark the executor and operator as unknown.
 
 ## Agentic AI security, reasoning integrity and attribution benchmarks
 
