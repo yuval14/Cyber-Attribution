@@ -182,9 +182,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported ransomware incidents)",
     "credit": "Temple University, CARE Lab",
-    "coverage": "Ransomware incidents affecting critical infrastructure",
-    "access": "Public project and dataset page",
-    "details": "Build ransomware case samples and corroborate operational effects with original reporting."
+    "coverage": "Ransomware incidents affecting critical infrastructure; version 12.16 covers reported incidents through December 31, 2025",
+    "access": "Project page; dataset requests currently closed; [methodology paper](https://doi.org/10.1007/978-981-19-6414-5_2)",
+    "details": "Build ransomware case samples and corroborate operational effects with original reporting. The source page was independently verified on January 1, 2027; automated HTTP results may differ."
   },
   {
     "name": "ROCCA",
