@@ -177,14 +177,14 @@
   },
   {
     "name": "Critical Infrastructure Ransomware Attacks",
-    "url": "https://sites.temple.edu/care/cira/",
+    "url": "https://sites.temple.edu/care/",
     "category": "Critical infrastructure and service disruption",
     "year": "Unverified",
     "origin": "Real-world (reported ransomware incidents)",
     "credit": "Temple University, CARE Lab",
     "coverage": "Ransomware incidents affecting critical infrastructure; version 12.16 covers reported incidents through December 31, 2025",
-    "access": "Project page; dataset requests currently closed; [methodology paper](https://doi.org/10.1007/978-981-19-6414-5_2)",
-    "details": "Build ransomware case samples and corroborate operational effects with original reporting. The source page was independently verified on January 1, 2027; automated HTTP results may differ."
+    "access": "CARE Lab (select Ransomware Dataset); dataset requests currently closed; [methodology paper](https://doi.org/10.1007/978-981-19-6414-5_2)",
+    "details": "Build ransomware case samples and corroborate operational effects with original reporting. The CARE Lab home page links to the CIRA project under Ransomware Dataset. The direct project page was independently verified on January 1, 2027, but returned HTTP 404 from the GitHub Actions runner; dataset requests are currently closed."
   },
   {
     "name": "ROCCA",
