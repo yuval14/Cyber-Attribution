@@ -259,7 +259,7 @@ Use this page together with:
 |---|---|
 | [Cyber Attribution Frameworks](Cyber-Attribution-Frameworks.md) | Connect incident evidence to attribution models, actor levels, sponsorship, and confidence |
 | [Investigation Techniques](Investigation-Techniques.md) | Apply SATs, ACH, WEP, LCA, and Admiralty/NATO source evaluation to incident evidence |
-| [Influence Operations (IIO) Attribution](Influence%20Operations-(IIO)-Attribution.md) | Connect cyber incident response with influence operations when incidents have narrative or cognitive effects |
+| [Influence Operations (IIO) Attribution](Influence-Operations-%28IIO%29-Attribution.md) | Connect cyber incident response with influence operations when incidents have narrative or cognitive effects |
 
 ## References
 
