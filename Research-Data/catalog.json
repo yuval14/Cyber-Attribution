@@ -7,8 +7,8 @@
     "origin": "Real-world (coded public reports)",
     "credit": "European Repository of Cyber Incidents (EuRepoC)",
     "coverage": "Global cyber incidents since 2000, with more systematic collection since 2023",
-    "access": "Downloadable releases and live table. [Version 1.3 and codebook](https://zenodo.org/records/14965395)",
-    "details": "Compare incident, target, and attribution coding. Use incident IDs to avoid counting related rows as separate events."
+    "access": "Downloadable releases and live table. [Version 1.3.2 archive and documentation](https://zenodo.org/records/14965395); XLSX: [Global](https://zenodo.org/records/14965395/files/eurepoc_global_dataset_1_3.xlsx), [Attribution](https://zenodo.org/records/14965395/files/eurepoc_attribution_dataset_1.3.xlsx), [Receiver](https://zenodo.org/records/14965395/files/eurepoc_receiver_dataset_1.3.xlsx), [Dyadic](https://zenodo.org/records/14965395/files/eurepoc_dyadic_dataset_0_1.xlsx); [codebook](https://zenodo.org/records/14965395/files/eurepoc_codebook_1_2.pdf), [handbook](https://zenodo.org/records/14965395/files/eurepoc_dataset_handbook_0_1.pdf)",
+    "details": "Compare incident, target, and attribution coding. The four tables are related views, not independent datasets; join by incident ID and retain original attribution confidence."
   },
   {
     "name": "Cyber Events Database 2.0",
@@ -28,9 +28,9 @@
     "year": "2022 (v2.0)",
     "origin": "Real-world (coded public reports)",
     "credit": "Brandon Valeriano and dataset collaborators",
-    "coverage": "Historical incidents in interstate rivalries",
-    "access": "Versioned download via Harvard Dataverse",
-    "details": "Study rivalry and escalation. Check release coverage before using it for recent events."
+    "coverage": "Historical incidents and campaigns in interstate rivalries; v2.0 covers 2000-2020",
+    "access": "Versioned download via Harvard Dataverse; [maintainer's dataset page](https://www.ryanmaness.com/cyber-conflict-dataset)",
+    "details": "Study rivalry and escalation. Distinguish incident-level from campaign-level data; avoid treating its time coverage as current."
   },
   {
     "name": "Cyber Operations Tracker",
@@ -41,7 +41,7 @@
     "credit": "Council on Foreign Relations",
     "coverage": "Publicly known state-sponsored incidents since 2005",
     "access": "Web tracker",
-    "details": "Examine suspected sponsorship and targeting. Record the source and confidence of the attribution."
+    "details": "Examine suspected sponsorship and targeting. Record the source and confidence of the attribution. Distinguish a dated historical export from the current tracker."
   },
   {
     "name": "Significant Cyber Incidents",
@@ -121,6 +121,17 @@
     "details": "Analyze claimed targeting, group activity and temporal patterns. Claims are not independently verified incidents or state attribution; deduplicate and corroborate with independent sources. The ACIG study used an enriched historical subset, not necessarily reproducible from the current live feed."
   },
   {
+    "name": "Cyber Disruptions Dataset (CDD)",
+    "url": "https://www.sipa.columbia.edu/global-research-impact/initiatives/cyber/research-and-projects/cyber-disruptions-dataset",
+    "category": "Incident and campaign sources",
+    "year": "2020 (research publication)",
+    "origin": "Real-world (coded historical cases)",
+    "credit": "Columbia University SIPA; Jason Healey, Neil Jenkins, and J. D. Work",
+    "coverage": "Disruptive counter-cyber operations against malicious actors, including non-state actors; historical cases, 1987-2019",
+    "access": "[Project paper and dataset description](https://ccdcoe.org/uploads/2020/05/CyCon_2020_14_Healey_Jenkins_Work.pdf); publisher project page",
+    "details": "Compare counter-cyber disruption and intervention; distinguish defender actions from original attacks and from measured durable effects."
+  },
+  {
     "name": "UCDP Georeferenced Event Dataset (GED)",
     "url": "https://ucdp.uu.se/downloads/",
     "category": "Conflict and political event datasets",
@@ -152,6 +163,50 @@
     "coverage": "Historical coded interactions between sociopolitical actors",
     "access": "Versioned archive and documentation on Harvard Dataverse",
     "details": "Useful for reproducing or comparing legacy event-based forecasting studies. Collection ended on April 11, 2023; POLECAT is a related successor. Not a cyber-specific dataset or a substitute for current POLECAT releases."
+  },
+  {
+    "name": "EU Cyber Diplomacy Toolbox Extended Dataset v1.1",
+    "url": "https://eurepoc.eu/wp-content/uploads/2025/07/EU-CDT-extended_1.1-2.xlsx",
+    "category": "Conflict and political event datasets",
+    "year": "2025 (v1.1)",
+    "origin": "Real-world (coded diplomatic measures)",
+    "credit": "European Repository of Cyber Incidents (EuRepoC)",
+    "coverage": "EU and member-state cyber diplomacy measures, 2017-June 2024",
+    "access": "Excel; [publisher release and codebook](https://eurepoc.eu/database/)",
+    "details": "Compare sanctions, statements and other diplomatic responses; the unit is a policy response, not necessarily a distinct cyber incident."
+  },
+  {
+    "name": "National Cyber Power Index (NCPI) 2022",
+    "url": "https://www.belfercenter.org/publication/national-cyber-power-index-2022",
+    "category": "State power and cyber capability indices",
+    "year": "2022",
+    "origin": "Derived (composite national indicators)",
+    "credit": "Harvard Kennedy School, Belfer Center",
+    "coverage": "30 countries; national cyber capabilities and intentions across strategic objectives",
+    "access": "Public report and published index tables",
+    "details": "Country-level cyber power comparator; not an incident dataset, a historical time series, or a measure of operation outcomes. Avoid circular definitions when testing cyber capability."
+  },
+  {
+    "name": "National Material Capabilities (CINC) v7.0",
+    "url": "https://correlatesofwar.org/data-sets/national-material-capabilities/",
+    "category": "State power and cyber capability indices",
+    "year": "Version 7.0",
+    "origin": "Derived (historical national indicators)",
+    "credit": "Correlates of War Project",
+    "coverage": "Country-year data, 1816-2022; six demographic, industrial and military indicators, with Composite Index of National Capability",
+    "access": "Downloadable versioned data and documentation",
+    "details": "Independent material-power covariate. Not a direct cyber-power measure; align country identifiers and years before linking to incidents."
+  },
+  {
+    "name": "SIPRI Military Expenditure Database",
+    "url": "https://www.sipri.org/databases/milex",
+    "category": "State power and cyber capability indices",
+    "year": "2026 (annual release)",
+    "origin": "Real-world (compiled expenditure estimates)",
+    "credit": "Stockholm International Peace Research Institute (SIPRI)",
+    "coverage": "Annual national military expenditure, 1949-2025, subject to country coverage",
+    "access": "Public downloadable workbook; publisher terms apply",
+    "details": "Country-year resource covariate, not a direct proxy for offensive cyber capability or a classification of great powers."
   },
   {
     "name": "Critical Infrastructure Tracker",
