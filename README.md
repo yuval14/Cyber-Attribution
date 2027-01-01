@@ -8,7 +8,7 @@
 
 | Research resources | Data categories | Interactive explorer |
 | ---: | ---: | --- |
-| 141 | 25 | [Open explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Cyber-Attribution/explorer.html) |
+| 146 | 26 | [Open explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Cyber-Attribution/explorer.html) |
 
 Browse the [full research catalog](Research-Data/README.md), or use the explorer to search, filter and export its current entries. Repository content and source-specific access conditions remain authoritative.
 
