@@ -2,7 +2,7 @@
 
 ![Cyber Attribution research portal](Images/research-portal.svg)
 
-[Cyber Manoeuvre Interactive Observatory](Cyber-Manoeuvre/index.html) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/) · [Institutional Publications](Frameworks/Institutional-Publications-on-Cyber-Attribution.md)
+[Cyber Manoeuvre Interactive Observatory](Cyber-Manoeuvre/index.html) · [National Cyber Power Library](Cyber-Power/index.html) · [Research Data](Research-Data/README.md) · [Frameworks](Frameworks/) · [Threat Hunting](Threat-Hunting/) · [CLOAK](CLOAK-Concealment-Framework/) · [Cyber Attack Creativity](Cyber-Attack-Creativity/) · [Books](Books/) · [Institutional Publications](Frameworks/Institutional-Publications-on-Cyber-Attribution.md)
 
 ## Research at a glance
 
@@ -19,6 +19,10 @@ A public knowledge repository for structured cyber attribution frameworks, refer
 
 A new interactive [Cyber Manoeuvre Research Observatory](Cyber-Manoeuvre/index.html) complements the [research documentation](Cyber-Manoeuvre/README.md) and covers [Cyber Manoeuvre](Cyber-Manoeuvre/README.md), including [doctrine](Cyber-Manoeuvre/01-Doctrine-and-Strategy/README.md), [academic bibliography](Cyber-Manoeuvre/02-Academic-Literature/Cyber-Manoeuvre-Library.md), and the proposed [analytical framework](Cyber-Manoeuvre/07-Research-Frameworks/Cyber-Manoeuvre-Analytical-Framework.md). This area distinguishes operations and campaign effectiveness from attribution claims.
 
+## National cyber power
+
+The [National Cyber Power Research Library](Cyber-Power/README.md) and [interactive comparison](Cyber-Power/index.html) distinguish national cyber power, offensive capability, defensive readiness, digital enablers and general national power. The catalog includes 33 entries (including dependent subindices and conceptual frameworks), explanatory annotations, strengths, limitations, APA 7 references, search, filters and CSV export. It also provides methodological cautions for SCOT research without mirroring third-party datasets.
+
 ## Purpose
 
 This repository supports disciplined cyber attribution analysis. It is intended for analysts, cyber threat intelligence teams, incident responders, policy advisers, legal advisers, and national security practitioners who need a structured way to reason about the source, sponsorship, intent, and confidence level of cyber and information influence operations.
@@ -34,6 +38,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 | Threat hunting and machine learning | Machine learning assisted threat hunting, algorithm selection, anomaly detection, clustering, feature engineering, analyst validation, and retro-hunting workflows |
 | Defensive frameworks | MITRE D3FEND, MITRE Engage, ATT&CK-to-defense mapping, defensive countermeasures, denial, deception, adversary engagement, and control validation |
 | Vulnerability intelligence | KEV, CVSS, EPSS, CWE, CAPEC, CPE, OSV, GSD, vulnerability prioritisation, weakness classes, attack patterns, exploit likelihood, product matching, open source vulnerability mapping, and exposure-driven remediation |
+| National cyber power | Comparative power measures, defensive readiness, offensive capability, national power proxies, and SCOT research methodology |
 | Cyber manoeuvre and operational art | Cyber manoeuvre, operational advantage, defensive reconfiguration, campaigning, cross-domain effects, and doctrinal comparison |
 | Cyber attribution frameworks | Analytical frameworks, workflows, confidence language, and reasoning discipline |
 | Adversary concealment | CLOAK, OpSec behavior, anonymity methods, anti-forensics, identity separation, and concealment-based behavioral fingerprinting |
@@ -61,6 +66,9 @@ The core principle is to separate evidence from assessment. Analysts should docu
 ├── CONTRIBUTING.md
 ├── ROADMAP.md
 ├── SECURITY.md
+├── Cyber-Power/
+│   ├── README.md (comparative model catalog and references)
+│   └── index.html (interactive comparison)
 ├── Cyber-Manoeuvre/
 │   └── README.md (doctrine, literature, case studies and research framework)
 ├── Books/
