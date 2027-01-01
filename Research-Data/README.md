@@ -40,9 +40,9 @@ The categories distinguish research artifacts from knowledge bases, simulated ac
 | Mobile malware data | [Mobile malware research datasets](#mobile-malware-research-datasets) | Android static and dynamic feature evaluation |
 | Insider threat telemetry | [Insider threat and user behavior datasets](#insider-threat-and-user-behavior-datasets) | UEBA and identity-risk evaluation |
 | Synthetic media | [Synthetic media and deepfake datasets](#synthetic-media-and-deepfake-datasets) | Forgery detection and provenance research |
-| Binary code similarity and authorship | [Binary code similarity and authorship datasets](#Binary-code-similarity-and-authorship-datasets) | Compiler effects, function similarity and source-code lineage |
-| Malware family evolution | [Malware family evolution and concept drift datasets](#Malware-family-evolution-and-concept-drift-datasets) | Temporal generalization, family labels and static features |
-| Dynamic malware analysis | [Dynamic malware analysis datasets](#Dynamic-malware-analysis-datasets) | API behavior and comparison with static evidence |
+| Binary code similarity and authorship | [Binary code similarity and authorship datasets](#binary-code-similarity-and-authorship-datasets) | Compiler effects, function similarity and source-code lineage |
+| Malware family evolution | [Malware family evolution and concept drift datasets](#malware-family-evolution-and-concept-drift-datasets) | Temporal generalization, family labels and static features |
+| Dynamic malware analysis | [Dynamic malware analysis datasets](#dynamic-malware-analysis-datasets) | API behavior and comparison with static evidence |
 | Derived data and tooling | [Corrected datasets and research tooling](#corrected-datasets-and-research-tooling) | Data preparation and reproducible comparison |
 | Availability watchlist | [Research resources requiring access verification](#research-resources-requiring-access-verification) | Candidate resources not yet verified as usable downloads |
 
