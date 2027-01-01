@@ -124,12 +124,12 @@
     "name": "Cyber Disruptions Dataset (CDD)",
     "url": "https://www.sipa.columbia.edu/global-research-impact/initiatives/cyber/research-and-projects/cyber-disruptions-dataset",
     "category": "Incident and campaign sources",
-    "year": "2020 (research publication)",
+    "year": "2020 (associated research publication; live project page)",
     "origin": "Real-world (coded historical cases)",
-    "credit": "Columbia University SIPA; Jason Healey, Neil Jenkins, and J. D. Work",
-    "coverage": "Disruptive counter-cyber operations against malicious actors, including non-state actors; historical cases, 1987-2019",
-    "access": "[Project paper and dataset description](https://ccdcoe.org/uploads/2020/05/CyCon_2020_14_Healey_Jenkins_Work.pdf); publisher project page",
-    "details": "Compare counter-cyber disruption and intervention; distinguish defender actions from original attacks and from measured durable effects."
+    "credit": "Columbia University - School of International and Public Affairs (SIPA); Jason Healey, Neil Jenkins, and J. D. Work",
+    "coverage": "100+ defensive disruption cases reported in the 2020 study (1987-2019); includes state-linked, criminal and hacktivist activity. Unit: disruptive event or campaign. Published sheet records approximate date, adversary motivation, disruption actor and source references.",
+    "access": "[Published Google Sheets dataset](https://docs.google.com/spreadsheets/d/1ShsER_v6mBL1wphaUbfRirLbYH3EeqyUDeyFWaR3auc/edit) (view-only); [project paper and framework](https://ccdcoe.org/uploads/2020/05/CyCon_2020_14_Healey_Jenkins_Work.pdf); consult source terms before reuse or redistribution.",
+    "details": "Supports SCOT research and comparative analysis of defensive counter-cyber disruption. Separate genuine operational disruption from public attribution, indictments or other responses; source visibility and case selection constrain inference. The table does not directly measure recovery time, retained strategic options or state sponsorship for every case; independently code and corroborate follow-up outcomes. No external dataset is mirrored."
   },
   {
     "name": "UCDP Georeferenced Event Dataset (GED)",
