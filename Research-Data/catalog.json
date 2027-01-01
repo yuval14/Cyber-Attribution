@@ -6,7 +6,9 @@
     "year": "2022 (v1.0; extraction); 2025 (v1.3.2)",
     "origin": "Real-world (coded public reports)",
     "credit": "European Repository of Cyber Incidents (EuRepoC)",
-    "details": "Global cyber incidents since 2000, with more systematic collection since 2023 / Downloadable releases and live table. [Version 1.3 and codebook](https://zenodo.org/records/14965395) / Compare incident, target, and attribution coding. Use incident IDs to avoid counting related rows as separate events."
+    "coverage": "Global cyber incidents since 2000, with more systematic collection since 2023",
+    "access": "Downloadable releases and live table. [Version 1.3 and codebook](https://zenodo.org/records/14965395)",
+    "details": "Compare incident, target, and attribution coding. Use incident IDs to avoid counting related rows as separate events."
   },
   {
     "name": "Cyber Events Database 2.0",
@@ -15,7 +17,9 @@
     "year": "Unverified",
     "origin": "Real-world (coded public reports)",
     "credit": "University of Maryland, GoTech and CISSM",
-    "details": "Global cyber events since 2014 / CSV, JSON, and codebook / Compare sectors and observable effects. Event date and publication date represent different observations."
+    "coverage": "Global cyber events since 2014",
+    "access": "CSV, JSON, and codebook",
+    "details": "Compare sectors and observable effects. Event date and publication date represent different observations."
   },
   {
     "name": "Dyadic Cyber Incident Dataset v2.0",
@@ -24,7 +28,9 @@
     "year": "2022 (v2.0)",
     "origin": "Real-world (coded public reports)",
     "credit": "Brandon Valeriano and dataset collaborators",
-    "details": "Historical incidents in interstate rivalries / Versioned download via Harvard Dataverse / Study rivalry and escalation. Check release coverage before using it for recent events."
+    "coverage": "Historical incidents in interstate rivalries",
+    "access": "Versioned download via Harvard Dataverse",
+    "details": "Study rivalry and escalation. Check release coverage before using it for recent events."
   },
   {
     "name": "Cyber Operations Tracker",
@@ -33,7 +39,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported operations)",
     "credit": "Council on Foreign Relations",
-    "details": "Publicly known state-sponsored incidents since 2005 / Web tracker / Examine suspected sponsorship and targeting. Record the source and confidence of the attribution."
+    "coverage": "Publicly known state-sponsored incidents since 2005",
+    "access": "Web tracker",
+    "details": "Examine suspected sponsorship and targeting. Record the source and confidence of the attribution."
   },
   {
     "name": "Significant Cyber Incidents",
@@ -42,7 +50,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported incidents)",
     "credit": "Center for Strategic and International Studies",
-    "details": "Selected significant incidents since 2006 / Web timeline / Identify cases and timelines. The selection criteria limit incidence and recovery comparisons."
+    "coverage": "Selected significant incidents since 2006",
+    "access": "Web timeline",
+    "details": "Identify cases and timelines. The selection criteria limit incidence and recovery comparisons."
   },
   {
     "name": "VERIS Community Database",
@@ -51,7 +61,9 @@
     "year": "Unverified",
     "origin": "Real-world (public disclosures)",
     "credit": "VERIS Community Database contributors",
-    "details": "Publicly reported security incidents, including data breaches / Open repository linked by VERIS / Compare coded incident characteristics. Public disclosure affects coverage."
+    "coverage": "Publicly reported security incidents, including data breaches",
+    "access": "Open repository linked by VERIS",
+    "details": "Compare coded incident characteristics. Public disclosure affects coverage."
   },
   {
     "name": "Cyber Attacks in Times of Conflict",
@@ -60,7 +72,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported conflict incidents)",
     "credit": "CyberPeace Institute",
-    "details": "Incidents in the context of Russia's war against Ukraine / Public portal / Trace conflict-related activity and reported civilian harm. Distinguish claims from corroborated findings."
+    "coverage": "Incidents in the context of Russia's war against Ukraine",
+    "access": "Public portal",
+    "details": "Trace conflict-related activity and reported civilian harm. Distinguish claims from corroborated findings."
   },
   {
     "name": "Campaign escalation registry",
@@ -69,7 +83,9 @@
     "year": "Unverified",
     "origin": "Real-world (curated campaigns)",
     "credit": "Salim Arfaoui, Patrick H. Engebretson, and Youssef Dr. Harrath",
-    "details": "54 documented campaigns from 2007 to 2025 / Research publication and registry description / Compare escalation coding. The curated sample supports method validation."
+    "coverage": "54 documented campaigns from 2007 to 2025",
+    "access": "Research publication and registry description",
+    "details": "Compare escalation coding. The curated sample supports method validation."
   },
   {
     "name": "Japan Cybersecurity Tracker",
@@ -78,7 +94,9 @@
     "year": "2026 (documented release)",
     "origin": "Real-world (disclosures)",
     "credit": "Matthew Ketchum, MKUltraman",
-    "details": "Organization-level cyber incident disclosures in Japan; one row per organization's notice, with sector, disclosure date, reported attack type, affected records, vendor exposure, and source links / Public summary; CSV available on request. CC BY 4.0 with attribution to Matthew Ketchum, MKUltraman / Study supplier dependencies and downstream exposure. Vendor links may be named, inferred, or unidentified; they are not threat actor attribution labels. Disclosure dates are not attack dates; related notices and record totals can overlap. Coverage depends on published disclosures."
+    "coverage": "Organization-level cyber incident disclosures in Japan; one row per organization's notice, with sector, disclosure date, reported attack type, affected records, vendor exposure, and source links",
+    "access": "Public summary; CSV available on request. CC BY 4.0 with attribution to Matthew Ketchum, MKUltraman",
+    "details": "Study supplier dependencies and downstream exposure. Vendor links may be named, inferred, or unidentified; they are not threat actor attribution labels. Disclosure dates are not attack dates; related notices and record totals can overlap. Coverage depends on published disclosures."
   },
   {
     "name": "AI Incident Database (AIID) - Database Snapshots",
@@ -87,7 +105,9 @@
     "year": "2021 (associated paper)",
     "origin": "Real-world (reported AI incidents)",
     "credit": "Responsible AI Collaborative",
-    "details": "Reported incidents involving harms or near harms associated with deployed AI systems. Multiple reports can be linked to a single incident / Weekly full database snapshots in JSON, CSV, and MongoDB archive formats / Identify cases and trace their reporting history. Use incident IDs to deduplicate reports, record the snapshot date, and corroborate actor attribution independently."
+    "coverage": "Reported incidents involving harms or near harms associated with deployed AI systems. Multiple reports can be linked to a single incident",
+    "access": "Weekly full database snapshots in JSON, CSV, and MongoDB archive formats",
+    "details": "Identify cases and trace their reporting history. Use incident IDs to deduplicate reports, record the snapshot date, and corroborate actor attribution independently."
   },
   {
     "name": "RansomLook",
@@ -96,7 +116,42 @@
     "year": "Unverified",
     "origin": "Real-world (unverified victim claims and public reporting)",
     "credit": "RansomLook project and contributors",
-    "details": "Continuously updated ransomware group and victim-claim records collected from public sources / Public portal and API; consult current terms and endpoint documentation / Analyze claimed targeting, group activity and temporal patterns. Claims are not independently verified incidents or state attribution; deduplicate and corroborate with independent sources. The ACIG study used an enriched historical subset, not necessarily reproducible from the current live feed."
+    "coverage": "Continuously updated ransomware group and victim-claim records collected from public sources",
+    "access": "Public portal and API; consult current terms and endpoint documentation",
+    "details": "Analyze claimed targeting, group activity and temporal patterns. Claims are not independently verified incidents or state attribution; deduplicate and corroborate with independent sources. The ACIG study used an enriched historical subset, not necessarily reproducible from the current live feed."
+  },
+  {
+    "name": "UCDP Georeferenced Event Dataset (GED)",
+    "url": "https://ucdp.uu.se/downloads/",
+    "category": "Conflict and political event datasets",
+    "year": "2026 (Global version 26.1)",
+    "origin": "Real-world (coded armed-conflict events)",
+    "credit": "Uppsala Conflict Data Program (UCDP), Uppsala University",
+    "coverage": "Georeferenced event-level data on organized violence and armed conflict",
+    "access": "Download center with datasets, codebooks, and version history",
+    "details": "Use as a conventional-conflict baseline or comparator alongside cyber incident data. GED is not a cyber incident or attribution dataset; its fatality-based event scope omits latent cyber activity and many non-fatal events."
+  },
+  {
+    "name": "POLECAT Weekly Data",
+    "url": "https://doi.org/10.7910/DVN/AJGVIT",
+    "category": "Conflict and political event datasets",
+    "year": "2023 (initial deposit; versioned releases)",
+    "origin": "Derived (machine-coded news reports)",
+    "credit": "Program on Geostrategic Risk and POLECAT contributors",
+    "coverage": "Geolocated and time-stamped political events coded from news in multiple languages",
+    "access": "Weekly data releases via Harvard Dataverse; see [companion documentation](https://doi.org/10.7910/DVN/LMFPIP)",
+    "details": "Provides non-fatal political-event context for conflict early warning. It is not a cyber-specific incident or attribution dataset; news coverage, coding, and source access constrain interpretation."
+  },
+  {
+    "name": "ICEWS Coded Event Data (historical)",
+    "url": "https://doi.org/10.7910/DVN/28075",
+    "category": "Conflict and political event datasets",
+    "year": "2015 (Version 37.0; collection discontinued in 2023)",
+    "origin": "Derived (automatically coded news reports)",
+    "credit": "Integrated Crisis Early Warning System (ICEWS) contributors; Harvard Dataverse",
+    "coverage": "Historical coded interactions between sociopolitical actors",
+    "access": "Versioned archive and documentation on Harvard Dataverse",
+    "details": "Useful for reproducing or comparing legacy event-based forecasting studies. Collection ended on April 11, 2023; POLECAT is a related successor. Not a cyber-specific dataset or a substitute for current POLECAT releases."
   },
   {
     "name": "Critical Infrastructure Tracker",
@@ -105,7 +160,9 @@
     "year": "Unverified",
     "origin": "Derived (real-world EuRepoC records)",
     "credit": "EuRepoC",
-    "details": "Critical infrastructure incidents in EuRepoC / Public dashboard / Sector filtering. Records share provenance with the parent dataset."
+    "coverage": "Critical infrastructure incidents in EuRepoC",
+    "access": "Public dashboard",
+    "details": "Sector filtering. Records share provenance with the parent dataset."
   },
   {
     "name": "SMICI",
@@ -114,7 +171,9 @@
     "year": "Unverified",
     "origin": "Real-world (coded incidents)",
     "credit": "University of Maryland, START",
-    "details": "Cyber-physical and cyber-operational incidents affecting critical infrastructure / Public subset. Full data by request / Find cases with physical or operational impact."
+    "coverage": "Cyber-physical and cyber-operational incidents affecting critical infrastructure",
+    "access": "Public subset. Full data by request",
+    "details": "Find cases with physical or operational impact."
   },
   {
     "name": "Critical Infrastructure Ransomware Attacks",
@@ -123,7 +182,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported ransomware incidents)",
     "credit": "Temple University, CARE Lab",
-    "details": "Ransomware incidents affecting critical infrastructure / Public project and dataset page / Build ransomware case samples and corroborate operational effects with original reporting."
+    "coverage": "Ransomware incidents affecting critical infrastructure",
+    "access": "Public project and dataset page",
+    "details": "Build ransomware case samples and corroborate operational effects with original reporting."
   },
   {
     "name": "ROCCA",
@@ -132,7 +193,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported incidents)",
     "credit": "Orion Policy Institute",
-    "details": "Critical incidents affecting governments, infrastructure, and industry / Public dashboard / Compare significant cases across sectors. Review source and attribution on each record."
+    "coverage": "Critical incidents affecting governments, infrastructure, and industry",
+    "access": "Public dashboard",
+    "details": "Compare significant cases across sectors. Review source and attribution on each record."
   },
   {
     "name": "The Observatory",
@@ -141,7 +204,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported incidents)",
     "credit": "The Observatory project",
-    "details": "Cross-sector critical infrastructure incidents / Public web catalog / Track verification status when selecting records."
+    "coverage": "Cross-sector critical infrastructure incidents",
+    "access": "Public web catalog",
+    "details": "Track verification status when selecting records."
   },
   {
     "name": "Cyber Incident Tracer #HEALTH",
@@ -150,7 +215,9 @@
     "year": "Unverified",
     "origin": "Real-world (reported incidents)",
     "credit": "CyberPeace Institute",
-    "details": "Disruptive cyberattacks affecting healthcare / Public resource listing / Identify reported impacts on care and corroborate recovery milestones."
+    "coverage": "Disruptive cyberattacks affecting healthcare",
+    "access": "Public resource listing",
+    "details": "Identify reported impacts on care and corroborate recovery milestones."
   },
   {
     "name": "Breach Portal",
@@ -159,7 +226,9 @@
     "year": "Unverified",
     "origin": "Real-world (regulatory disclosures)",
     "credit": "U.S. HHS Office for Civil Rights",
-    "details": "U.S. reports of breaches of protected health information / Public regulatory portal / Confirm disclosures and affected organizations. Patient counts measure breach scope."
+    "coverage": "U.S. reports of breaches of protected health information",
+    "access": "Public regulatory portal",
+    "details": "Confirm disclosures and affected organizations. Patient counts measure breach scope."
   },
   {
     "name": "Electric Disturbance Events and Event-Correlated Outage Dataset",
@@ -168,7 +237,9 @@
     "year": "Unverified (two distinct sources)",
     "origin": "Real-world (outage records); derived for correlated dataset",
     "credit": "U.S. Department of Energy and Energy Information Administration",
-    "details": "U.S. electric disturbances and outages from multiple causes / Public archive and downloadable dataset / Corroborate outage scope and timing. Establish the cyber link independently."
+    "coverage": "U.S. electric disturbances and outages from multiple causes",
+    "access": "Public archive and downloadable dataset",
+    "details": "Corroborate outage scope and timing. Establish the cyber link independently."
   },
   {
     "name": "EDGAR",
@@ -177,7 +248,9 @@
     "year": "Unverified (portal; 8-K Item 1.05 effective 2023)",
     "origin": "Real-world (regulatory filings)",
     "credit": "U.S. Securities and Exchange Commission",
-    "details": "Public company filings, including Form 8-K Item 1.05 disclosures / Public search / Corroborate reported business and operational impact. Track incident, discovery, and filing dates separately."
+    "coverage": "Public company filings, including Form 8-K Item 1.05 disclosures",
+    "access": "Public search",
+    "details": "Corroborate reported business and operational impact. Track incident, discovery, and filing dates separately."
   },
   {
     "name": "CTIBench - CTI-TAA",
@@ -186,7 +259,9 @@
     "year": "2024 (associated paper)",
     "origin": "Derived (CTI reports and benchmark annotations)",
     "credit": "CTIBench authors and contributors",
-    "details": "Downloadable threat actor attribution examples / Evaluate attribution from CTI descriptions against benchmark labels."
+    "coverage": "Downloadable threat actor attribution examples",
+    "access": "",
+    "details": "Evaluate attribution from CTI descriptions against benchmark labels."
   },
   {
     "name": "AttackER",
@@ -195,7 +270,20 @@
     "year": "2024 (preprint)",
     "origin": "Derived (annotated CTI text)",
     "credit": "AttackER paper authors and dataset contributors",
-    "details": "Annotated CTI text for named entity recognition. See publication for dataset details / Evaluate entity extraction as an input to attribution analysis."
+    "coverage": "Annotated CTI text for named entity recognition. See publication for dataset details",
+    "access": "",
+    "details": "Evaluate entity extraction as an input to attribution analysis."
+  },
+  {
+    "name": "Agent-Based Methodology for the Detection, Attribution, and Deanonymization of Cyber Threat Actors in Dynamic Open-Source Intelligence Collections",
+    "url": "https://ccdcoe.org/library/publications/agent-based-methodology-for-the-detection-attribution-and-deanonymization-of-cyber-threat-actors-in-dynamic-open-source-intelligence-collections/",
+    "category": "Attribution and CTI benchmarks",
+    "year": "2026 (paper; OSINT collected August 2026)",
+    "origin": "Real-world-derived (multilingual OSINT collections and derived attribution analysis)",
+    "credit": "Dmytro Lande and Anastasiia Roskot; NATO CCDCOE",
+    "coverage": "302 OSINT documents (229 Ukrainian, 73 English); 126 actor mentions consolidated into 18 canonical actors and 214 attribution statements into 47 canonical assertions. [Research repository and representative datasets](https://github.com/DmytroLande/cyber-threat-actor-analysis). Verify availability of complete raw corpus and evaluation annotations before reuse",
+    "access": "",
+    "details": "Study multilingual entity resolution, evidence provenance, independent source clustering, RAG-assisted attribution, and agentic knowledge graphs. Reported benchmarks are not independently reproducible in full because historical execution logs, parameters, and item-level annotations were not retained."
   },
   {
     "name": "APTMalware",
@@ -204,7 +292,9 @@
     "year": "Unverified",
     "origin": "Real-world (collected malware; report-derived labels)",
     "credit": "Cyber Research contributors",
-    "details": "3,594 malware samples associated with 12 APT groups. Downloadable sample archives and a CSV mapping sample hashes to public threat intelligence reports / Supports sample-level attribution research. Filter to Windows PE and review the cited reports to distinguish observed group use from authorship or sponsorship."
+    "coverage": "3,594 malware samples associated with 12 APT groups. Downloadable sample archives and a CSV mapping sample hashes to public threat intelligence reports",
+    "access": "",
+    "details": "Supports sample-level attribution research. Filter to Windows PE and review the cited reports to distinguish observed group use from authorship or sponsorship."
   },
   {
     "name": "ADAPT",
@@ -213,7 +303,9 @@
     "year": "2024 (associated paper)",
     "origin": "Real-world (collected samples; curated labels)",
     "credit": "Aakanksha Saha and the ADAPT project, SecPriv",
-    "details": "The project reports 6,134 samples associated with 92 threat groups and a separate test set of 230 samples with campaign and group labels. Executables and documents are represented. Full samples and feature files require a research access request to the maintainers / Supports campaign-level and group-level association across file types. Confirm access, release identity, labeling provenance, and the usable PE subset before selecting it as an experimental dependency."
+    "coverage": "The project reports 6,134 samples associated with 92 threat groups and a separate test set of 230 samples with campaign and group labels. Executables and documents are represented. Full samples and feature files require a research access request to the maintainers",
+    "access": "",
+    "details": "Supports campaign-level and group-level association across file types. Confirm access, release identity, labeling provenance, and the usable PE subset before selecting it as an experimental dependency."
   },
   {
     "name": "Cyber Science Lab APT Malware Dataset",
@@ -222,7 +314,9 @@
     "year": "2020 (associated paper)",
     "origin": "Real-world (malware samples and derived features)",
     "credit": "Cyber Science Lab. Research by H. Haddadpajouh, A. Azmoodeh, A. Dehghantanha, and R. M. Parizi",
-    "details": "1,200 malware samples associated with five APT groups. The project describes header, opcode, bytecode, and system-call views and links to its dataset repository / The static views support comparison with the [MVFCC study](https://doi.org/10.1109/ACCESS.2020.3012907). Confirm which views and files are available before reproducing the benchmark."
+    "coverage": "1,200 malware samples associated with five APT groups. The project describes header, opcode, bytecode, and system-call views and links to its dataset repository",
+    "access": "",
+    "details": "The static views support comparison with the [MVFCC study](https://doi.org/10.1109/ACCESS.2020.3012907). Confirm which views and files are available before reproducing the benchmark."
   },
   {
     "name": "APTnotes",
@@ -231,7 +325,9 @@
     "year": "Unverified",
     "origin": "Real-world (public reports)",
     "credit": "APTnotes contributors",
-    "details": "Public reports and blogs indexed by title, publisher, date, report hash, and link in CSV and JSON; report files are hosted externally / Supports evidence retrieval, CTI extraction, and source tracing. The index's SHA-1 identifies the report file, not a malware sample. Deduplicate reports and trace shared underlying sources."
+    "coverage": "Public reports and blogs indexed by title, publisher, date, report hash, and link in CSV and JSON; report files are hosted externally",
+    "access": "",
+    "details": "Supports evidence retrieval, CTI extraction, and source tracing. The index's SHA-1 identifies the report file, not a malware sample. Deduplicate reports and trace shared underlying sources."
   },
   {
     "name": "MITRE ATT&CK Groups",
@@ -240,7 +336,9 @@
     "year": "Unverified (continuously updated)",
     "origin": "Real-world-derived knowledge base",
     "credit": "MITRE ATT&CK",
-    "details": "Public mappings from activity groups to reported techniques, software, campaigns, and source references / Supports behavior-based hypothesis comparison. Associated group names can overlap only partially; do not merge all names automatically. Technique coverage reflects public reporting rather than complete actor behavior."
+    "coverage": "Public mappings from activity groups to reported techniques, software, campaigns, and source references",
+    "access": "",
+    "details": "Supports behavior-based hypothesis comparison. Associated group names can overlap only partially; do not merge all names automatically. Technique coverage reflects public reporting rather than complete actor behavior."
   },
   {
     "name": "MISP Galaxy",
@@ -249,7 +347,9 @@
     "year": "Unverified (continuously updated)",
     "origin": "Real-world-derived knowledge base",
     "credit": "MISP Project and contributors",
-    "details": "Machine-readable clusters covering threat actors, tools, malware, and related concepts / Supports vocabulary alignment and enrichment. Distinguish actors, operations, campaigns, and activity clusters; retain source-specific names and provenance when resolving aliases."
+    "coverage": "Machine-readable clusters covering threat actors, tools, malware, and related concepts",
+    "access": "",
+    "details": "Supports vocabulary alignment and enrichment. Distinguish actors, operations, campaigns, and activity clusters; retain source-specific names and provenance when resolving aliases."
   },
   {
     "name": "Malpedia",
@@ -258,7 +358,9 @@
     "year": "Unverified (continuously updated)",
     "origin": "Real-world (malware catalog and references)",
     "credit": "Fraunhofer FKIE",
-    "details": "Public malware family catalog with aliases and references, plus [mappings to actor groups](https://malpedia.caad.fkie.fraunhofer.de/actors). Sample access requires an invite-only account / Normalize family labels and corroborate reported group use. Check sample-level evidence before assigning an actor label."
+    "coverage": "Public malware family catalog with aliases and references, plus [mappings to actor groups](https://malpedia.caad.fkie.fraunhofer.de/actors). Sample access requires an invite-only account",
+    "access": "",
+    "details": "Normalize family labels and corroborate reported group use. Check sample-level evidence before assigning an actor label."
   },
   {
     "name": "dAPTaset",
@@ -267,7 +369,9 @@
     "year": "2019 (associated paper)",
     "origin": "Derived (public CTI); tooling",
     "credit": "Giuseppe Laurenza and Riccardo Lazzeretti",
-    "details": "Research code associated with a semi-automatic method for collecting and mapping APT-related data from public sources / Supports dataset construction and relationship mapping. The repository description does not establish that a complete, current, ready-to-download sample corpus is available; verify data artifacts and dependencies separately."
+    "coverage": "Research code associated with a semi-automatic method for collecting and mapping APT-related data from public sources",
+    "access": "",
+    "details": "Supports dataset construction and relationship mapping. The repository description does not establish that a complete, current, ready-to-download sample corpus is available; verify data artifacts and dependencies separately."
   },
   {
     "name": "Brandefense Threat Actor Dataset",
@@ -276,7 +380,9 @@
     "year": "Unverified (repository release date)",
     "origin": "Derived (real-world CTI reports and curated relationships)",
     "credit": "Brandefense and contributors",
-    "details": "Threat actor profiles, aliases, malware, tools and reported techniques; repository advertises JSON, CSV and STIX 2.1 formats and CC BY 4.0. Confirm current release and license before use. / Alias reconciliation and evidence enrichment. Group-level relationships do not establish sample-level attribution; trace each assertion to its original source."
+    "coverage": "Threat actor profiles, aliases, malware, tools and reported techniques; repository advertises JSON, CSV and STIX 2.1 formats and CC BY 4.0. Confirm current release and license before use.",
+    "access": "",
+    "details": "Alias reconciliation and evidence enrichment. Group-level relationships do not establish sample-level attribution; trace each assertion to its original source."
   },
   {
     "name": "DARPA Transparent Computing (TC)",
@@ -285,7 +391,9 @@
     "year": "2020 (Engagement 5 documentation)",
     "origin": "Controlled / Emulated (instrumented testbeds)",
     "credit": "DARPA and TC program performers",
-    "details": "Engagement data, CDM schemas, tools, and red-team ground-truth documentation. The main README describes Engagement 5; bulk data are hosted externally / Supports process, file, and network relationship analysis and attack reconstruction. Record engagement, performer, schema, and subset. CADETS, THEIA, TRACE, and other performer streams belong to this program and should not be counted as unrelated corpora. Research-prototype data can be incomplete."
+    "coverage": "Engagement data, CDM schemas, tools, and red-team ground-truth documentation. The main README describes Engagement 5; bulk data are hosted externally",
+    "access": "",
+    "details": "Supports process, file, and network relationship analysis and attack reconstruction. Record engagement, performer, schema, and subset. CADETS, THEIA, TRACE, and other performer streams belong to this program and should not be counted as unrelated corpora. Research-prototype data can be incomplete."
   },
   {
     "name": "DARPA OpTC",
@@ -294,7 +402,9 @@
     "year": "2019 (collection; release year unverified)",
     "origin": "Controlled / Emulated (enterprise testbed)",
     "credit": "DARPA, Boston Fusion, Five Directions, BAE, and Provatek",
-    "details": "Windows 10 endpoint telemetry in eCAR, Bro network data, and red-team documentation. The release covers about 500 collected hosts from a 1,000-host test environment; the README reports about 1 TB of compressed JSON-compatible data. Bulk data are hosted externally / Supports enterprise-scale and cross-host investigation. Preserve host, time, and entity identifiers; review the project's errata. Red-team documentation is not equivalent to a complete event-by-event actor label."
+    "coverage": "Windows 10 endpoint telemetry in eCAR, Bro network data, and red-team documentation. The release covers about 500 collected hosts from a 1,000-host test environment; the README reports about 1 TB of compressed JSON-compatible data. Bulk data are hosted externally",
+    "access": "",
+    "details": "Supports enterprise-scale and cross-host investigation. Preserve host, time, and entity identifiers; review the project's errata. Red-team documentation is not equivalent to a complete event-by-event actor label."
   },
   {
     "name": "ATLAS",
@@ -303,7 +413,9 @@
     "year": "2021 (associated paper)",
     "origin": "Controlled / Emulated (attack scenarios and audit logs)",
     "credit": "Abdulellah Alsaheel and coauthors, PurSec Lab",
-    "details": "Audit logs, processed experiment inputs, graph and sequence generation code, and attack-investigation experiments / Supports attack-entity identification and reconstruction. The documented evaluation includes manual cleaning and result editing; define and report those decisions when reproducing or automating it. This project is distinct from MITRE ATLAS."
+    "coverage": "Audit logs, processed experiment inputs, graph and sequence generation code, and attack-investigation experiments",
+    "access": "",
+    "details": "Supports attack-entity identification and reconstruction. The documented evaluation includes manual cleaning and result editing; define and report those decisions when reproducing or automating it. This project is distinct from MITRE ATLAS."
   },
   {
     "name": "StreamSpot",
@@ -312,7 +424,9 @@
     "year": "2016 (associated paper)",
     "origin": "Controlled / Emulated (scenario graphs)",
     "credit": "StreamSpot researchers; raw data credited to the University of Illinois Chicago team",
-    "details": "The ALL dataset contains edges from 600 graphs covering five benign scenario types and one drive-by-download attack scenario type / Supports graph anomaly detection. The published preprocessing removes timestamps, encodes entity and edge types, and collapses some repeated edges. It is less suitable for detailed temporal or text-based forensic reconstruction."
+    "coverage": "The ALL dataset contains edges from 600 graphs covering five benign scenario types and one drive-by-download attack scenario type",
+    "access": "",
+    "details": "Supports graph anomaly detection. The published preprocessing removes timestamps, encodes entity and edge types, and collapses some repeated edges. It is less suitable for detailed temporal or text-based forensic reconstruction."
   },
   {
     "name": "EvidenceForge",
@@ -321,7 +435,9 @@
     "year": "2026 (software copyright)",
     "origin": "Tooling (synthetic data generator)",
     "credit": "Cisco Talos / Cisco Systems, Inc.",
-    "details": "Scenario-driven generation of correlated endpoint, network, identity and application logs, with deterministic seeds and machine-readable ground truth. Open-source software (MIT). / Supports cross-source evidence reconstruction and controlled evaluation of visibility gaps. Generated scenario truth is not real-world actor or state attribution ground truth. Record scenario, seed, software version and sensor configuration."
+    "coverage": "Scenario-driven generation of correlated endpoint, network, identity and application logs, with deterministic seeds and machine-readable ground truth. Open-source software (MIT).",
+    "access": "",
+    "details": "Supports cross-source evidence reconstruction and controlled evaluation of visibility gaps. Generated scenario truth is not real-world actor or state attribution ground truth. Record scenario, seed, software version and sensor configuration."
   },
   {
     "name": "SIEVE",
@@ -330,7 +446,9 @@
     "year": "2025 (associated paper)",
     "origin": "Synthetic (generated from log patterns)",
     "credit": "Pierpaolo Artioli, Vincenzo Dentamaro, Stefano Galantucci, Alessio Magrì, Gianluca Pellegrini, and Gianfranco Semeraro; CYBERSUITE/BV TECH access contact",
-    "details": "Six synthetic log datasets generated with SPICE from public log samples, with different perturbation levels and 30 balanced event classes. CSV columns: `category` and `log`. Access by email request to sieve.requests@bvtech.com, with affiliation, intended use, and a citation commitment / Supports SIEM event classification and log-text robustness evaluation. Class labels follow Elastic Common Schema categorization guidelines. Synthetic event categories are not actor-attribution labels or a provenance graph. Check source-pattern overlap across splits. See the [recommended BibTeX citation](#sieve-dataset-citation)."
+    "coverage": "Six synthetic log datasets generated with SPICE from public log samples, with different perturbation levels and 30 balanced event classes. CSV columns: `category` and `log`. Access by email request using the contact listed on the linked publisher page, with affiliation, intended use, and a citation commitment",
+    "access": "",
+    "details": "Supports SIEM event classification and log-text robustness evaluation. Class labels follow Elastic Common Schema categorization guidelines. Synthetic event categories are not actor-attribution labels or a provenance graph. Check source-pattern overlap across splits. See the [recommended BibTeX citation](#sieve-dataset-citation)."
   },
   {
     "name": "OTRF Security Datasets",
@@ -339,7 +457,9 @@
     "year": "Unverified (multiple releases)",
     "origin": "Controlled / Emulated (dataset-specific provenance varies)",
     "credit": "Roberto Rodriguez, Jose Luis Rodriguez, and OTRF contributors",
-    "details": "Collections of benign and malicious security events from multiple platforms, with project documentation and dataset links / Supports detection analytics and analyst or agent investigation. Choose a specific package and inspect its scenario, background activity, collection method, and labels; the repository is not one uniform provenance dataset."
+    "coverage": "Collections of benign and malicious security events from multiple platforms, with project documentation and dataset links",
+    "access": "",
+    "details": "Supports detection analytics and analyst or agent investigation. Choose a specific package and inspect its scenario, background activity, collection method, and labels; the repository is not one uniform provenance dataset."
   },
   {
     "name": "LANL Comprehensive, Multi-Source Cybersecurity Events",
@@ -348,7 +468,9 @@
     "year": "2015 (dataset citation)",
     "origin": "Hybrid (operational telemetry and red-team activity)",
     "credit": "Alexander D. Kent, Los Alamos National Laboratory",
-    "details": "58 consecutive days of de-identified authentication, process, DNS, network-flow, and red-team event data. Approximately 1.65 billion events and 12 GB compressed, according to the publisher / Supports lateral-movement and cross-source analysis. The red-team file labels selected authentication compromise events, not all malicious events or actor identities. De-identification limits semantic interpretation."
+    "coverage": "58 consecutive days of de-identified authentication, process, DNS, network-flow, and red-team event data. Approximately 1.65 billion events and 12 GB compressed, according to the publisher",
+    "access": "",
+    "details": "Supports lateral-movement and cross-source analysis. The red-team file labels selected authentication compromise events, not all malicious events or actor identities. De-identification limits semantic interpretation."
   },
   {
     "name": "Splunk BOTS v3",
@@ -357,7 +479,9 @@
     "year": "2018 (documented release)",
     "origin": "Controlled / Emulated (simulated enterprise activity)",
     "credit": "Splunk BOTS authors and contributors",
-    "details": "SOC investigation data spanning endpoint, network, cloud, and service sources; distributed as a pre-indexed Splunk package / Supports multi-source investigation and query-based agent evaluation. Installation depends on Splunk and documented add-ons; check version compatibility. It is not a neutral raw-log archive or a sample-to-actor attribution benchmark."
+    "coverage": "SOC investigation data spanning endpoint, network, cloud, and service sources; distributed as a pre-indexed Splunk package",
+    "access": "",
+    "details": "Supports multi-source investigation and query-based agent evaluation. Installation depends on Splunk and documented add-ons; check version compatibility. It is not a neutral raw-log archive or a sample-to-actor attribution benchmark."
   },
   {
     "name": "LLNL Wintap ACME",
@@ -366,7 +490,9 @@
     "year": "Unverified",
     "origin": "Controlled / Emulated (simulated Windows enterprise)",
     "credit": "Lawrence Livermore National Laboratory (LLNL)",
-    "details": "Windows process, file and network telemetry in Parquet; data dictionary and downloads at source / Evaluate event-to-asset and evidence-source linkage. Testbed observations are not independent actor-attribution labels."
+    "coverage": "Windows process, file and network telemetry in Parquet; data dictionary and downloads at source",
+    "access": "",
+    "details": "Evaluate event-to-asset and evidence-source linkage. Testbed observations are not independent actor-attribution labels."
   },
   {
     "name": "SOCBED",
@@ -375,7 +501,9 @@
     "year": "2021 (ACSAC evaluation)",
     "origin": "Controlled / Emulated (testbed)",
     "credit": "Fraunhofer FKIE and SOCBED contributors",
-    "details": "Logs and alerts from 40 runs across two logging configurations; evaluation repository links to data / Evaluate how collection coverage changes visible evidence and analyst conclusions. Repeated runs are not independent real-world incidents."
+    "coverage": "Logs and alerts from 40 runs across two logging configurations; evaluation repository links to data",
+    "access": "",
+    "details": "Evaluate how collection coverage changes visible evidence and analyst conclusions. Repeated runs are not independent real-world incidents."
   },
   {
     "name": "LANL Unified Host and Network Data Set",
@@ -384,7 +512,9 @@
     "year": "2017 (dataset designation)",
     "origin": "Real-world (de-identified enterprise telemetry)",
     "credit": "Los Alamos National Laboratory (LANL)",
-    "details": "Approximately 90 days of Windows host events (JSON) and NetFlow (CSV), with consistent anonymized identities; download form at source / Link endpoints to network activity across sources. Anonymization and aggregation limit interpretation; no actor-attribution ground truth is established."
+    "coverage": "Approximately 90 days of Windows host events (JSON) and NetFlow (CSV), with consistent anonymized identities; download form at source",
+    "access": "",
+    "details": "Link endpoints to network activity across sources. Anonymization and aggregation limit interpretation; no actor-attribution ground truth is established."
   },
   {
     "name": "Microsoft GUIDE",
@@ -393,7 +523,9 @@
     "year": "2024 (associated paper)",
     "origin": "Real-world (analyst-labeled security incidents)",
     "credit": "Microsoft; Scott Freitas, Jovan Kalajdjieski, Amir Gharib, and Robert McCann",
-    "details": "Approximately 13 million evidence records across one million incidents with analyst triage labels; dataset access described in paper / Evaluate evidence-to-alert-to-incident triage traceability. Triage labels are not actor identity or state responsibility labels; verify available join keys."
+    "coverage": "Approximately 13 million evidence records across one million incidents with analyst triage labels; dataset access described in paper",
+    "access": "",
+    "details": "Evaluate evidence-to-alert-to-incident triage traceability. Triage labels are not actor identity or state responsibility labels; verify available join keys."
   },
   {
     "name": "BCCC-Mal-NetMemLog-2026",
@@ -402,7 +534,9 @@
     "year": "2026 (publisher dataset designation)",
     "origin": "Controlled / Emulated (malware execution testbed)",
     "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
-    "details": "2,014 valid execution instances from a collection of 2,000 malicious and 250 benign samples; network traffic, volatile memory snapshots and Windows event logs (including Sysmon). Access by request; license and download access not independently verified. / Supports cross-source evidence correlation, memory forensics, behavioral analysis and evidence-availability experiments. Hold out entire execution runs and related samples; verify cross-source linkage and distinguish correlated observations from independent evidence. Malware labels are not actor or state attribution ground truth."
+    "coverage": "2,014 valid execution instances from a collection of 2,000 malicious and 250 benign samples; network traffic, volatile memory snapshots and Windows event logs (including Sysmon). Access by request; license and download access not independently verified.",
+    "access": "",
+    "details": "Supports cross-source evidence correlation, memory forensics, behavioral analysis and evidence-availability experiments. Hold out entire execution runs and related samples; verify cross-source linkage and distinguish correlated observations from independent evidence. Malware labels are not actor or state attribution ground truth."
   },
   {
     "name": "EDR Telemetry Project",
@@ -411,7 +545,9 @@
     "year": "Live resource (no fixed release)",
     "origin": "Third-party capability assessment (community-maintained)",
     "credit": "EDR Telemetry Project maintainers and contributors",
-    "details": "Feature-level comparison of endpoint telemetry capabilities across EDR products and endpoint agents; website and [source repository](https://github.com/tsale/EDR-Telemetry). External link only; source license [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). / Assess potential evidence availability and collection bias. Product capability is not proof of enabled collection, retention, successful ingestion, detection, prevention, or actor attribution. Verify version, configuration, platform and actual sensor health locally; pending responses are unknown, not confirmed absence."
+    "coverage": "Feature-level comparison of endpoint telemetry capabilities across EDR products and endpoint agents; website and [source repository](https://github.com/tsale/EDR-Telemetry). External link only; source license [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).",
+    "access": "",
+    "details": "Assess potential evidence availability and collection bias. Product capability is not proof of enabled collection, retention, successful ingestion, detection, prevention, or actor attribution. Verify version, configuration, platform and actual sensor health locally; pending responses are unknown, not confirmed absence."
   },
   {
     "name": "APT Simulation Datasets",
@@ -420,7 +556,9 @@
     "year": "Unverified",
     "origin": "Controlled / Emulated (actor-inspired scenarios)",
     "credit": "Sutanu Kumar Ghosh and project collaborators",
-    "details": "Controlled Windows 10 simulations using CALDERA and adversary-emulation guidance, including FIN6, APT29, menuPass, OilRig, and Wizard Spider scenarios; additional malware scenarios and ground-truth documentation are provided / Supports reconstruction and matching observed activity to an emulated behavior profile. A scenario name is an emulation target, not evidence that the real group generated the logs. Hold out complete scenarios or independent runs and avoid learning environment artifacts."
+    "coverage": "Controlled Windows 10 simulations using CALDERA and adversary-emulation guidance, including FIN6, APT29, menuPass, OilRig, and Wizard Spider scenarios; additional malware scenarios and ground-truth documentation are provided",
+    "access": "",
+    "details": "Supports reconstruction and matching observed activity to an emulated behavior profile. A scenario name is an emulation target, not evidence that the real group generated the logs. Hold out complete scenarios or independent runs and avoid learning environment artifacts."
   },
   {
     "name": "TQH-C2",
@@ -429,7 +567,9 @@
     "year": "2026 (v1.2.5)",
     "origin": "Controlled (four testbeds)",
     "credit": "Deokjo Jeon and DongGue Park",
-    "details": "48 scenarios with encrypted command-and-control (C&C) traffic and benign background traffic. Includes PCAP, Zeek logs, per-flow ATT&CK labels and Parquet features. / Zenodo / Compare detection across transports. Testbeds B and D use the same framework, reducing confounding by tool choice."
+    "coverage": "48 scenarios with encrypted command-and-control (C&C) traffic and benign background traffic. Includes PCAP, Zeek logs, per-flow ATT&CK labels and Parquet features.",
+    "access": "Zenodo",
+    "details": "Compare detection across transports. Testbeds B and D use the same framework, reducing confounding by tool choice."
   },
   {
     "name": "BH-KSU23",
@@ -438,7 +578,9 @@
     "year": "2023 (v1)",
     "origin": "Controlled C&C and benign traffic",
     "credit": "Khalid Binsaeed and Alaa-aldeen Hafez, King Saud University",
-    "details": "Approximately 400,000 records with 76 CICFlowMeter features and nearly equal class sizes. / Mendeley Data, CC BY 4.0 / Benchmark flow classification. Reassess precision at realistic C&C prevalence."
+    "coverage": "Approximately 400,000 records with 76 CICFlowMeter features and nearly equal class sizes.",
+    "access": "Mendeley Data, CC BY 4.0",
+    "details": "Benchmark flow classification. Reassess precision at realistic C&C prevalence."
   },
   {
     "name": "UDCDGA",
@@ -447,7 +589,9 @@
     "year": "2026 (v1.0.0)",
     "origin": "Hybrid (benign sources and generated domains)",
     "credit": "Victor Carneiro-Diaz, Marco Antonio Alvarez-Gonzalez, Héctor Padín-Torrente and Javier Bustos-Jiménez",
-    "details": "8,450,556 unique domains, evenly divided between benign and DGA classes. Each Parquet record includes 54 features. / Zenodo / Compare domain generation algorithm (DGA) classifiers. Domain labels do not confirm C&C connections."
+    "coverage": "8,450,556 unique domains, evenly divided between benign and DGA classes. Each Parquet record includes 54 features.",
+    "access": "Zenodo",
+    "details": "Compare domain generation algorithm (DGA) classifiers. Domain labels do not confirm C&C connections."
   },
   {
     "name": "Legitimate domains and DGA categorized morphologically and by families",
@@ -456,7 +600,9 @@
     "year": "2025 (v1)",
     "origin": "Compiled (DGArchive and Majestic Million)",
     "credit": "João Rafael Gregório and Adriano Mauro Cansian",
-    "details": "4,090,661 examples covering 160 DGA families and five morphological types, collected in September and October 2025. / Mendeley Data, CC BY 4.0 / Hold out entire families to measure generalization. The short collection window limits conclusions about drift."
+    "coverage": "4,090,661 examples covering 160 DGA families and five morphological types, collected in September and October 2025.",
+    "access": "Mendeley Data, CC BY 4.0",
+    "details": "Hold out entire families to measure generalization. The short collection window limits conclusions about drift."
   },
   {
     "name": "Gravity Falls",
@@ -465,7 +611,9 @@
     "year": "2025 (archived release), ongoing repository",
     "origin": "Semi-synthetic (SMS phishing campaigns)",
     "credit": "Adam Dorian Wong",
-    "details": "Campaign-related domain lists derived from SMS phishing activity since 2022. / GitHub and [archived release](https://zenodo.org/records/17624570) / Study DGA domain clusters. Treat campaign names as analyst labels, not verified actor identities or observed C&C sessions."
+    "coverage": "Campaign-related domain lists derived from SMS phishing activity since 2022.",
+    "access": "GitHub and [archived release](https://zenodo.org/records/17624570)",
+    "details": "Study DGA domain clusters. Treat campaign names as analyst labels, not verified actor identities or observed C&C sessions."
   },
   {
     "name": "DNS Threats Dataset",
@@ -474,7 +622,9 @@
     "year": "2022 (v1)",
     "origin": "Hybrid (domain lists and lab-generated tunnels)",
     "credit": "Franco Palau, Carlos Catania, Jorge Guerra, Sebastian Garcia and Maria Rigaki",
-    "details": "Benign domains, DGA domains from 51 malware families and 8,000 DNS tunnel names. / Zenodo / Distinguish DGA from DNS tunneling at the domain level. Names alone cannot establish session behavior."
+    "coverage": "Benign domains, DGA domains from 51 malware families and 8,000 DNS tunnel names.",
+    "access": "Zenodo",
+    "details": "Distinguish DGA from DNS tunneling at the domain level. Names alone cannot establish session behavior."
   },
   {
     "name": "CIC-Bell-DNS-EXF-2021",
@@ -483,7 +633,9 @@
     "year": "2021 (dataset designation)",
     "origin": "Controlled (DNS exfiltration)",
     "credit": "Canadian Institute for Cybersecurity and Bell Canada",
-    "details": "270.8 MB of DNS traffic generated using files of various types and sizes. / University of New Brunswick dataset page / Evaluate slow DNS exfiltration detection. Exfiltration labels do not establish bidirectional C&C."
+    "coverage": "270.8 MB of DNS traffic generated using files of various types and sizes.",
+    "access": "University of New Brunswick dataset page",
+    "details": "Evaluate slow DNS exfiltration detection. Exfiltration labels do not establish bidirectional C&C."
   },
   {
     "name": "UMUDGA - University of Murcia Domain Generation Algorithm Dataset",
@@ -492,7 +644,20 @@
     "year": "2020 (version 1)",
     "origin": "Controlled (domains generated with fixed parameters)",
     "credit": "Mattia Zago, Manuel Gil Pérez, and Gregorio Martínez Pérez, University of Murcia",
-    "details": "Over 30 million labeled domain names from 50 malware variants, with per-family domain lists and statistical and linguistic features. / [Mendeley Data, version 1](https://doi.org/10.17632/y8ph45msv8.1) and [data descriptor](https://doi.org/10.1016/j.dib.2020.105400). / Evaluate DGA detection and family classification. Family labels alone cannot establish which threat actor operated a domain."
+    "coverage": "Over 30 million labeled domain names from 50 malware variants, with per-family domain lists and statistical and linguistic features.",
+    "access": "[Mendeley Data, version 1](https://doi.org/10.17632/y8ph45msv8.1) and [data descriptor](https://doi.org/10.1016/j.dib.2020.105400).",
+    "details": "Evaluate DGA detection and family classification. Family labels alone cannot establish which threat actor operated a domain."
+  },
+  {
+    "name": "Encrypted Mobile Social Media Traffic Fingerprinting Dataset v4",
+    "url": "https://data.mendeley.com/datasets/6v3zcxysh7/4",
+    "category": "Network intrusion detection datasets",
+    "year": "2026 (version 4; December 2)",
+    "origin": "Controlled (real encrypted Android app traffic collected under a repeatable laboratory protocol)",
+    "credit": "Bright Jiwueze, Erasmus Mfodwo, and Qingzhong Liu",
+    "coverage": "25,116 labeled bidirectional NFStream flow records derived from 50 capture sessions across five days, covering ten Android social media apps. Includes flow statistics, packet sizes, timings, transport attributes and encrypted-session metadata.",
+    "access": "Public Mendeley Data record, version 4; CC BY 4.0. [DOI](https://doi.org/10.17632/6v3zcxysh7.4). Verify downloadable file content before analysis.",
+    "details": "Encrypted traffic fingerprinting, application identification, network forensics and temporal-shift evaluation. Split by capture session/day (e.g., days 1-4 training, day 5 test); control app/session leakage and report class-level errors. Labels identify apps, not attacker groups, campaigns, or state responsibility."
   },
   {
     "name": "AdverCPM",
@@ -512,7 +677,9 @@
     "year": "2026 (publisher dataset designation)",
     "origin": "Controlled / Emulated (heterogeneous vehicle CAN traffic and labeled attack captures)",
     "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
-    "details": "More than 145.9 million records across two complementary datasets: 140.1 million raw benign CAN messages for pretraining and 5.83 million analyzed records for training and evaluation. Covers nine vehicle models from six manufacturers, driving and stationary states, and four malicious attack classes; includes 660 decoded signals and 666 training columns. / Dataset available by request through the publisher. The page does not state a license or detailed access terms; confirm both with BCCC before use. / Supports CAN intrusion detection, behavioral profiling, transfer learning, and transformer-based modeling. Evaluate with vehicle/model and capture-level holdouts; check for vehicle, signal, scenario, and temporal leakage. Attack-class labels describe malicious traffic, not real-world threat actors or state responsibility."
+    "coverage": "More than 145.9 million records across two complementary datasets: 140.1 million raw benign CAN messages for pretraining and 5.83 million analyzed records for training and evaluation. Covers nine vehicle models from six manufacturers, driving and stationary states, and four malicious attack classes; includes 660 decoded signals and 666 training columns.",
+    "access": "Dataset available by request through the publisher. The page does not state a license or detailed access terms; confirm both with BCCC before use.",
+    "details": "Supports CAN intrusion detection, behavioral profiling, transfer learning and transformer-based modeling. Evaluate with vehicle/model and capture-level holdouts; check for vehicle, signal, scenario and temporal leakage. Attack-class labels describe malicious traffic, not real-world threat actors or state responsibility."
   },
   {
     "name": "BCCC-DLLayer-IDS-2025",
@@ -521,7 +688,9 @@
     "year": "2025 (publisher dataset designation)",
     "origin": "Controlled / Emulated (physical testbed)",
     "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
-    "details": "Over 4.6 million labeled Layer-2 flows; 503.4 GB of raw Ethernet PCAP across 17 recording days; 352 features in 14 categories extracted using DLLFlowLyzer. Physical enterprise-style testbed with Cisco switches; benign traffic and 10 attack classes spanning ARP, DHCP, VLAN, CDP, STP, impersonation, switch spoofing, and CAM flooding. / Available by request through the dataset page; license and actual download access should be confirmed with the publisher. / Supports protocol-aware intrusion detection, temporal behavior analysis, explainable AI, and network-level evidence extraction. Hold out recording days or independent attack runs and check for MAC-address, topology, and scenario leakage. Attack-class labels are not real-world actor attribution labels."
+    "coverage": "Over 4.6 million labeled Layer-2 flows; 503.4 GB of raw Ethernet PCAP across 17 recording days; 352 features in 14 categories extracted using DLLFlowLyzer. Physical enterprise-style testbed with Cisco switches; benign traffic and 10 attack classes spanning ARP, DHCP, VLAN, CDP, STP, impersonation, switch spoofing, and CAM flooding.",
+    "access": "Available by request through the dataset page; license and actual download access should be confirmed with the publisher.",
+    "details": "Supports protocol-aware intrusion detection, temporal behavior analysis, explainable AI, and network-level evidence extraction. Hold out recording days or independent attack runs and check for MAC-address, topology, and scenario leakage. Attack-class labels are not real-world actor attribution labels."
   },
   {
     "name": "MTA-KDD'19",
@@ -530,7 +699,9 @@
     "year": "2020 (paper; data through 2019)",
     "origin": "Derived / Controlled (captured malware traffic and benign source traces)",
     "credit": "Ivan Letteri and research collaborators",
-    "details": "Public CSV files containing legitimate and malware traffic features / Public repository; verify dataset-specific reuse terms / Malware traffic classification; not malware binaries or actor ground truth."
+    "coverage": "Public CSV files containing legitimate and malware traffic features",
+    "access": "Public repository; verify dataset-specific reuse terms",
+    "details": "Malware traffic classification; not malware binaries or actor ground truth."
   },
   {
     "name": "CIC-IDS2017",
@@ -539,7 +710,9 @@
     "year": "2017 (dataset designation)",
     "origin": "Controlled / Emulated (generated traffic and executed attacks)",
     "credit": "Canadian Institute for Cybersecurity, University of New Brunswick",
-    "details": "Labeled benign and attack flows, PCAP and CSV / Public research download via form; citation required / Intrusion detection and flow analysis; split by recording day or scenario and check leakage."
+    "coverage": "Labeled benign and attack flows, PCAP and CSV",
+    "access": "Public research download via form; citation required",
+    "details": "Intrusion detection and flow analysis; split by recording day or scenario and check leakage."
   },
   {
     "name": "UNSW-NB15",
@@ -548,7 +721,9 @@
     "year": "2015 (dataset designation)",
     "origin": "Controlled / Emulated (testbed normal and synthetic attack traffic)",
     "credit": "UNSW Canberra at ADFA",
-    "details": "2,540,044 network records, nine attack categories; PCAP and extracted features / Publisher provides research downloads; consult terms and cite original work / Network attack classification; synthetic attack labels do not establish actor identity."
+    "coverage": "2,540,044 network records, nine attack categories; PCAP and extracted features",
+    "access": "Publisher provides research downloads; consult terms and cite original work",
+    "details": "Network attack classification; synthetic attack labels do not establish actor identity."
   },
   {
     "name": "NSL-KDD",
@@ -557,7 +732,9 @@
     "year": "2009 (associated paper)",
     "origin": "Derived (controlled KDD Cup 1999 data)",
     "credit": "Canadian Institute for Cybersecurity; NSL-KDD research team",
-    "details": "125,973 standard training records and 22,544 standard test records; derived from KDD Cup 1999 / Public research download links; consult source terms / Historical intrusion classification benchmark; not representative of modern traffic and not independent of KDD Cup 1999."
+    "coverage": "125,973 standard training records and 22,544 standard test records; derived from KDD Cup 1999",
+    "access": "Public research download links; consult source terms",
+    "details": "Historical intrusion classification benchmark; not representative of modern traffic and not independent of KDD Cup 1999."
   },
   {
     "name": "ISCX IDS 2012",
@@ -566,7 +743,9 @@
     "year": "2012 (dataset designation)",
     "origin": "Controlled / Emulated (testbed traffic)",
     "credit": "University of New Brunswick, ISCX",
-    "details": "Labeled testbed network traffic, including benign and attack activity / Publisher research dataset page; follow access instructions / Historical flow and intrusion detection benchmark. Hold out scenarios or recording periods."
+    "coverage": "Labeled testbed network traffic, including benign and attack activity",
+    "access": "Publisher research dataset page; follow access instructions",
+    "details": "Historical flow and intrusion detection benchmark. Hold out scenarios or recording periods."
   },
   {
     "name": "KDD Cup 1999",
@@ -575,7 +754,9 @@
     "year": "1999 (competition release)",
     "origin": "Derived (controlled DARPA traffic)",
     "credit": "KDD Cup organizers; UCI archive",
-    "details": "Historical connection records derived from DARPA intrusion evaluation data / Public archive / Historical baseline only; duplicates, outdated traffic and shared ancestry with NSL-KDD constrain evaluation."
+    "coverage": "Historical connection records derived from DARPA intrusion evaluation data",
+    "access": "Public archive",
+    "details": "Historical baseline only; duplicates, outdated traffic and shared ancestry with NSL-KDD constrain evaluation."
   },
   {
     "name": "BCCC-IoT-APT-ZWave-2026",
@@ -584,7 +765,9 @@
     "year": "2026 (publisher dataset designation)",
     "origin": "Controlled / Emulated (smart-home testbed)",
     "credit": "Behaviour-Centric Cybersecurity Center (BCCC), York University",
-    "details": "11 labeled, multi-stage APT scenarios in a Z-Wave smart-home testbed (April-May 2025). Five data sources: IP network traffic, Z-Wave communications, MQTT traffic, device telemetry, and application/service logs. / Available by request through the dataset page. / Evaluate multi-source intrusion detection and attack-stage analysis. Hold out entire episodes to reduce leakage across data sources. The testbed labels describe simulated activity and provide no ground truth for real-world actor attribution."
+    "coverage": "11 labeled, multi-stage APT scenarios in a Z-Wave smart-home testbed (April-May 2025). Five data sources: IP network traffic, Z-Wave communications, MQTT traffic, device telemetry, and application/service logs.",
+    "access": "Available by request through the dataset page.",
+    "details": "Evaluate multi-source intrusion detection and attack-stage analysis. Hold out entire episodes to reduce leakage across data sources. The testbed labels describe simulated activity and provide no ground truth for real-world actor attribution."
   },
   {
     "name": "IoT-23",
@@ -593,7 +776,9 @@
     "year": "2020 (v1.0.0)",
     "origin": "Controlled (Internet-connected lab)",
     "credit": "Stratosphere Laboratory, Czech Technical University in Prague",
-    "details": "23 network captures from 2018-2019 covering 20 malware scenarios and 3 benign device scenarios. Analysts defined rules that Flaber applied to Zeek connection logs to label individual flows. / Public download with PCAP files and labeled Zeek logs (conn.log.labeled). A smaller download omits PCAP files. / Evaluate IoT malware and C&C detection. Hold out entire captures to reduce leakage. Flow labels describe behavior and do not establish threat actor identity."
+    "coverage": "23 network captures from 2018-2019 covering 20 malware scenarios and 3 benign device scenarios. Analysts defined rules that Flaber applied to Zeek connection logs to label individual flows.",
+    "access": "Public download with PCAP files and labeled Zeek logs (conn.log.labeled). A smaller download omits PCAP files.",
+    "details": "Evaluate IoT malware and C&C detection. Hold out entire captures to reduce leakage. Flow labels describe behavior and do not establish threat actor identity."
   },
   {
     "name": "ToN_IoT",
@@ -602,7 +787,9 @@
     "year": "2020 (associated dataset papers; release year unverified)",
     "origin": "Controlled / Emulated (IoT/IIoT testbed)",
     "credit": "UNSW Canberra at ADFA",
-    "details": "IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry / Free academic research use with required citations; commercial use requires permission / Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity."
+    "coverage": "IoT/IIoT sensor telemetry, network flows and Windows/Linux telemetry",
+    "access": "Free academic research use with required citations; commercial use requires permission",
+    "details": "Multi-source detection and investigation; preserve scenario boundaries and avoid interpreting simulated labels as real actor identity."
   },
   {
     "name": "GRFICSv3 MITRE-Annotated ICS Security Dataset (GRAD-RL)",
@@ -611,7 +798,9 @@
     "year": "2026 (v1; May 28)",
     "origin": "Controlled (GRFICSv3 ICS digital twin)",
     "credit": "Veysel Alevcan",
-    "details": "90,728 multivariate time-series samples of normal and attack activity with sensor readings, actuator states, Modbus/TCP metadata, binary labels and MITRE ATT&CK for ICS technique IDs. Includes operational audit telemetry, SHAP-based incident explanations and ground-truth journal. / Zenodo, public v1 (14.7 MB); CC BY 4.0 dataset. A newer version is available; cite and record the actual version used. [DOI](https://doi.org/10.5281/zenodo.20433521). / Evaluate technique classification, anomaly detection, evidence correlation, XAI and safety-constrained defensive decision support. Use independent attack episodes and temporal holdouts; check label and topology leakage. Technique labels are not actor identities or state attribution ground truth."
+    "coverage": "90,728 multivariate time-series samples of normal and attack activity with sensor readings, actuator states, Modbus/TCP metadata, binary labels and MITRE ATT&CK for ICS technique IDs. Includes operational audit telemetry, SHAP-based incident explanations and ground-truth journal.",
+    "access": "Zenodo, public v1 (14.7 MB); CC BY 4.0 dataset. A newer version is available; cite and record the actual version used. [DOI](https://doi.org/10.5281/zenodo.20433521).",
+    "details": "Evaluate technique classification, anomaly detection, evidence correlation, XAI and safety-constrained defensive decision support. Use independent attack episodes and temporal holdouts; check label and topology leakage. Technique labels are not actor identities or state attribution ground truth."
   },
   {
     "name": "Communication-Efficient Federated Anomaly Detection Across the IT/OT DMZ",
@@ -620,7 +809,9 @@
     "year": "2026 (IEEE ETFA paper)",
     "origin": "Research paper (HAI and SWaT testbed evaluation)",
     "credit": "Veysel Alevcan, Yakubu Tsado, Mohammad Furqan Ali, Teresa Sousa, and Luís Miguel Campos",
-    "details": "Federated learning architecture that trains at OT edge nodes, transferring encrypted model updates across the IT/OT DMZ rather than raw telemetry. The authors report comparable or improved detection and 70% to over 97.5% less per-round inter-zone transmission, depending on cadence. / IEEE Xplore abstract; full text may require access. [DOI](https://doi.org/10.1109/ETFA68377.2026.11725204). / Compare distributed anomaly detection, communication overhead, and evidence availability when raw OT telemetry cannot be centralized. Not an independent dataset, not evidence of actor attribution, and not the GRAD-RL manuscript. Reported regulatory compliance is not independently established."
+    "coverage": "Federated learning architecture that trains at OT edge nodes, transferring encrypted model updates across the IT/OT DMZ rather than raw telemetry. The authors report comparable or improved detection and 70% to over 97.5% less per-round inter-zone transmission, depending on cadence.",
+    "access": "IEEE Xplore abstract; full text may require access. [DOI](https://doi.org/10.1109/ETFA68377.2026.11725204).",
+    "details": "Compare distributed anomaly detection, communication overhead, and evidence availability when raw OT telemetry cannot be centralized. Not an independent dataset, not evidence of actor attribution, and not the GRAD-RL manuscript. Reported regulatory compliance is not independently established."
   },
   {
     "name": "GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems",
@@ -629,7 +820,9 @@
     "year": "2026 (repository snapshot)",
     "origin": "Research tooling and controlled testbed artifacts",
     "credit": "Veysel Alevcan",
-    "details": "Code, trained models, evaluation logs, GRFICSv3 extended benchmarks, and reproducibility scripts; combines LSTM autoencoder detection, XGBoost technique classification, graph-informed risk, PPO decision support, human approval gate and XAI. Covers GRFICSv3, SWaT and WADI. / Public GitHub repository, MIT license for code; primary datasets have separate access terms. Links to the Zenodo GRAD-RL dataset. / Reproduce defensive analytics and compare detection, technique labels and human oversight. Record commit, dataset version and episode-disjoint splits. The repository acknowledges original GRFICSv3 within-episode splitting and test-set early stopping; use extended independent-episode benchmarks. Not an independent actor-attribution dataset. Distinct from the ETFA federated learning paper."
+    "coverage": "Code, trained models, evaluation logs, GRFICSv3 extended benchmarks, and reproducibility scripts; combines LSTM autoencoder detection, XGBoost technique classification, graph-informed risk, PPO decision support, human approval gate and XAI. Covers GRFICSv3, SWaT and WADI.",
+    "access": "Public GitHub repository, MIT license for code; primary datasets have separate access terms. Links to the Zenodo GRAD-RL dataset.",
+    "details": "Reproduce defensive analytics and compare detection, technique labels and human oversight. Record commit, dataset version and episode-disjoint splits. The repository acknowledges original GRFICSv3 within-episode splitting and test-set early stopping; use extended independent-episode benchmarks. Not an independent actor-attribution dataset. Distinct from the ETFA federated learning paper."
   },
   {
     "name": "Obfuscation Revealed",
@@ -737,7 +930,9 @@
     "year": "2018 (version designation; exact release date unverified)",
     "origin": "Derived (real-world PE files)",
     "credit": "Hyrum S. Anderson and Phil Roth. Hosted by Elastic",
-    "details": "Version 2 static features extracted from 1 million Windows PE files scanned in or before 2018. Downloadable feature archive / Historical baseline for static malware detection. The feature archive supports feature-based experiments. Evaluating YARA rules directly requires separately obtained samples."
+    "coverage": "Version 2 static features extracted from 1 million Windows PE files scanned in or before 2018. Downloadable feature archive",
+    "access": "",
+    "details": "Historical baseline for static malware detection. The feature archive supports feature-based experiments. Evaluating YARA rules directly requires separately obtained samples."
   },
   {
     "name": "EMBER2024",
@@ -746,7 +941,9 @@
     "year": "2025 (associated paper and dataset release)",
     "origin": "Derived (real-world files and labels)",
     "credit": "Robert J. Joyce, Gideon Miller, Phil Roth, Richard Zak, Elliott Zaresky-Williams, Hyrum Anderson, Edward Raff, and James Holt",
-    "details": "Downloadable features and labels for approximately 3.2 million benign and malicious files across Win32, Win64, .NET, APK, ELF, and PDF / Supports detection, family classification, and behavior prediction. Restrict to Windows PE for PE-only comparisons and align feature definitions across releases."
+    "coverage": "Downloadable features and labels for approximately 3.2 million benign and malicious files across Win32, Win64, .NET, APK, ELF, and PDF",
+    "access": "",
+    "details": "Supports detection, family classification, and behavior prediction. Restrict to Windows PE for PE-only comparisons and align feature definitions across releases."
   },
   {
     "name": "MOTIF",
@@ -755,7 +952,9 @@
     "year": "2022 (associated paper)",
     "origin": "Real-world (disarmed samples and derived features)",
     "credit": "Robert J. Joyce and coauthors. Hosted by Booz Allen Hamilton",
-    "details": "3,095 disarmed Windows PE malware samples from 454 families. Downloadable samples, JSONL metadata, EMBER v2 features, and family aliases / Supports family classification and alias analysis using labels curated from threat intelligence. Account for modified PE header fields when extracting features from the disarmed samples."
+    "coverage": "3,095 disarmed Windows PE malware samples from 454 families. Downloadable samples, JSONL metadata, EMBER v2 features, and family aliases",
+    "access": "",
+    "details": "Supports family classification and alias analysis using labels curated from threat intelligence. Account for modified PE header fields when extracting features from the disarmed samples."
   },
   {
     "name": "WinMalware2025",
@@ -764,7 +963,9 @@
     "year": "2025 (dataset designation; publication year unverified)",
     "origin": "Real-world (collected malware; curated labels)",
     "credit": "ACSR contributors, University of Delhi",
-    "details": "The [dataset paper](https://ieeexplore.ieee.org/abstract/document/11290447) reports 401,508 Windows malware samples across 160 families and 16 categories. The repository lists dataset and metadata directories and the CyberClassify curation tool / Supports large-scale family classification research. Verify binary availability and review the automated curation and labeling workflow before selecting a reproducible subset."
+    "coverage": "The [dataset paper](https://ieeexplore.ieee.org/abstract/document/11290447) reports 401,508 Windows malware samples across 160 families and 16 categories. The repository lists dataset and metadata directories and the CyberClassify curation tool",
+    "access": "",
+    "details": "Supports large-scale family classification research. Verify binary availability and review the automated curation and labeling workflow before selecting a reproducible subset."
   },
   {
     "name": "RawMal-TF",
@@ -773,7 +974,9 @@
     "year": "2025 (preprint)",
     "origin": "Real-world (collected binaries and derived features)",
     "credit": "David Bálik, Martin Jureček, and Mark Stamp",
-    "details": "Windows PE binaries grouped by type and family, plus precomputed features. The [dataset paper](https://arxiv.org/abs/2506.23909) reports 17 families and 14 types. The project links to an external download / Supports static feature extraction and YARA evaluation. Family labels were parsed from filenames. Check hash overlap with VirusShare and MalwareBazaar, both used as source collections."
+    "coverage": "Windows PE binaries grouped by type and family, plus precomputed features. The [dataset paper](https://arxiv.org/abs/2506.23909) reports 17 families and 14 types. The project links to an external download",
+    "access": "",
+    "details": "Supports static feature extraction and YARA evaluation. Family labels were parsed from filenames. Check hash overlap with VirusShare and MalwareBazaar, both used as source collections."
   },
   {
     "name": "MalwareBazaar",
@@ -782,7 +985,9 @@
     "year": "2020 (project launch)",
     "origin": "Real-world (submitted malware samples)",
     "credit": "abuse.ch and Spamhaus",
-    "details": "Continuously updated malware samples and metadata. The [Community API](https://bazaar.abuse.ch/api/) requires an authentication key and supports queries by hash, signature, tag, and file type / Build a dated Windows PE sample set for temporal evaluation. Corroborate family labels and check hash overlap with other collections."
+    "coverage": "Continuously updated malware samples and metadata. The [Community API](https://bazaar.abuse.ch/api/) requires an authentication key and supports queries by hash, signature, tag, and file type",
+    "access": "",
+    "details": "Build a dated Windows PE sample set for temporal evaluation. Corroborate family labels and check hash overlap with other collections."
   },
   {
     "name": "SOREL-20M",
@@ -791,7 +996,9 @@
     "year": "2020 (associated paper)",
     "origin": "Real-world (disarmed samples and derived features)",
     "credit": "Sophos AI and ReversingLabs",
-    "details": "Approximately 20 million benign and malicious Windows PE records with EMBER v2 features, labels, and metadata. Downloadable data include disarmed malware binaries / Large-scale static detection and false-positive evaluation. Account for modified PE header fields when extracting features from disarmed binaries."
+    "coverage": "Approximately 20 million benign and malicious Windows PE records with EMBER v2 features, labels, and metadata. Downloadable data include disarmed malware binaries",
+    "access": "",
+    "details": "Large-scale static detection and false-positive evaluation. Account for modified PE header fields when extracting features from disarmed binaries."
   },
   {
     "name": "BODMAS",
@@ -800,7 +1007,9 @@
     "year": "2021 (associated paper)",
     "origin": "Real-world (collected PE files and derived features)",
     "credit": "Limin Yang and the BODMAS project collaborators",
-    "details": "57,293 malicious and 77,142 benign PE samples, with 581 malware families and first-seen metadata. Features and metadata are downloadable. Access to malware binaries is by request / Family classification and temporal evaluation. Use first-seen dates to build chronological splits."
+    "coverage": "57,293 malicious and 77,142 benign PE samples, with 581 malware families and first-seen metadata. Features and metadata are downloadable. Access to malware binaries is by request",
+    "access": "",
+    "details": "Family classification and temporal evaluation. Use first-seen dates to build chronological splits."
   },
   {
     "name": "MalDICT",
@@ -809,7 +1018,9 @@
     "year": "Unverified",
     "origin": "Derived (real-world malware and capability tags)",
     "credit": "Robert J. Joyce and the MalDICT paper coauthors",
-    "details": "Malware datasets with behavior, platform, vulnerability exploitation, and packer tags. The project provides static features and disarmed PE downloads / Test whether static features reflect shared capabilities or packers. Check for hash overlap with VirusShare, which supplies the source samples."
+    "coverage": "Malware datasets with behavior, platform, vulnerability exploitation, and packer tags. The project provides static features and disarmed PE downloads",
+    "access": "",
+    "details": "Test whether static features reflect shared capabilities or packers. Check for hash overlap with VirusShare, which supplies the source samples."
   },
   {
     "name": "Microsoft BIG 2015",
@@ -818,7 +1029,9 @@
     "year": "2015 (competition release)",
     "origin": "Derived (real-world malware byte dumps and assembly)",
     "credit": "Microsoft, hosted by Kaggle",
-    "details": "Nine malware families. Competition data include hexadecimal byte dumps with PE headers removed and assembly listings / Historical baseline for family classification using bytes or opcodes. Full PE header analysis and structure-dependent YARA evaluation require other samples."
+    "coverage": "Nine malware families. Competition data include hexadecimal byte dumps with PE headers removed and assembly listings",
+    "access": "",
+    "details": "Historical baseline for family classification using bytes or opcodes. Full PE header analysis and structure-dependent YARA evaluation require other samples."
   },
   {
     "name": "CICMalDroid2020",
@@ -827,7 +1040,9 @@
     "year": "2020 (associated dataset paper)",
     "origin": "Real-world-derived (APK samples and sandbox-extracted features)",
     "credit": "Canadian Institute for Cybersecurity, University of New Brunswick; Mahdavifar et al.",
-    "details": "17,341 collected Android APKs; 11,598 samples in final feature tables; static and dynamic features and network traces. Public research access via download form; citation required / Android malware category classification and robustness evaluation. Categories are not actor labels. The original release is distinct from any augmented or multimodal derivative; exact derivative access is not verified."
+    "coverage": "17,341 collected Android APKs; 11,598 samples in final feature tables; static and dynamic features and network traces. Public research access via download form; citation required",
+    "access": "",
+    "details": "Android malware category classification and robustness evaluation. Categories are not actor labels. The original release is distinct from any augmented or multimodal derivative; exact derivative access is not verified."
   },
   {
     "name": "CERT Insider Threat Test Dataset",
@@ -836,7 +1051,9 @@
     "year": "Unverified (r4.2; archive version may differ)",
     "origin": "Synthetic (simulated users and insider scenarios)",
     "credit": "Carnegie Mellon University, Software Engineering Institute and CERT",
-    "details": "Synthetic organizational user activity across releases, including r4.2; logon, email, file, web and device events. Public dataset record; consult release-specific terms / UEBA, insider threat detection and identity-risk assessment. Hold out users or scenarios where appropriate; synthetic personas and scenario labels do not identify real threat actors."
+    "coverage": "Synthetic organizational user activity across releases, including r4.2; logon, email, file, web and device events. Public dataset record; consult release-specific terms",
+    "access": "",
+    "details": "UEBA, insider threat detection and identity-risk assessment. Hold out users or scenarios where appropriate; synthetic personas and scenario labels do not identify real threat actors."
   },
   {
     "name": "FaceForensics++",
@@ -845,7 +1062,9 @@
     "year": "2019 (associated paper)",
     "origin": "Hybrid (real source videos and manipulated videos)",
     "credit": "Andreas Rössler and coauthors",
-    "details": "Original and manipulated facial videos; public documentation and code; dataset access requires application and acceptance of terms / Evaluate visual forgery detection; split by source video or identity. Manipulation labels are not operator, author or influence-operation attribution labels."
+    "coverage": "Original and manipulated facial videos; public documentation and code; dataset access requires application and acceptance of terms",
+    "access": "",
+    "details": "Evaluate visual forgery detection; split by source video or identity. Manipulation labels are not operator, author or influence-operation attribution labels."
   },
   {
     "name": "Celeb-DF",
@@ -854,7 +1073,9 @@
     "year": "2020 (associated paper)",
     "origin": "Hybrid (real source videos and generated deepfakes)",
     "credit": "Yuezun Li and coauthors",
-    "details": "Real and synthetic celebrity face videos; public documentation; follow dataset access instructions and terms / Evaluate deepfake detection and cross-dataset generalization. Preserve identity/video separation and do not infer campaign or actor identity from synthetic-media labels."
+    "coverage": "Real and synthetic celebrity face videos; public documentation; follow dataset access instructions and terms",
+    "access": "",
+    "details": "Evaluate deepfake detection and cross-dataset generalization. Preserve identity/video separation and do not infer campaign or actor identity from synthetic-media labels."
   },
   {
     "name": "BinKit",
@@ -863,7 +1084,9 @@
     "year": "2021 (initial publication; version 2 release date unverified)",
     "origin": "Controlled (compiled open-source programs)",
     "credit": "SoftSec, KAIST and BinKit contributors",
-    "details": "Cross-architecture, compiler and optimization benchmark; repository links to artifacts. Verify release-specific access and file formats. / Quantify compiler and optimization confounding. Source or function identity is not threat actor identity; do not assume Windows PE coverage."
+    "coverage": "Cross-architecture, compiler and optimization benchmark; repository links to artifacts. Verify release-specific access and file formats.",
+    "access": "",
+    "details": "Quantify compiler and optimization confounding. Source or function identity is not threat actor identity; do not assume Windows PE coverage."
   },
   {
     "name": "Assemblage",
@@ -872,7 +1095,9 @@
     "year": "2024 (associated paper)",
     "origin": "Controlled (compiled open-source projects)",
     "credit": "Assemblage project contributors",
-    "details": "Compiled programs with build and source/function metadata. Repository provides project documentation and access instructions; confirm exact subset and release. / Evaluate source lineage, compiler effects and similarity across builds. Split by project and source lineage; verify Windows PE subset."
+    "coverage": "Compiled programs with build and source/function metadata. Repository provides project documentation and access instructions; confirm exact subset and release.",
+    "access": "",
+    "details": "Evaluate source lineage, compiler effects and similarity across builds. Split by project and source lineage; verify Windows PE subset."
   },
   {
     "name": "Cisco Talos Binary Function Similarity",
@@ -881,7 +1106,9 @@
     "year": "2022 (associated USENIX Security paper)",
     "origin": "Controlled (compiled software and function representations)",
     "credit": "Cisco Talos and research contributors",
-    "details": "Benchmark artifacts and code for evaluating binary function similarity. Consult release documentation and terms. / Compare function matching across builds. Shared library functions are not independent evidence of common authorship or actor association."
+    "coverage": "Benchmark artifacts and code for evaluating binary function similarity. Consult release documentation and terms.",
+    "access": "",
+    "details": "Compare function matching across builds. Shared library functions are not independent evidence of common authorship or actor association."
   },
   {
     "name": "CEBin",
@@ -890,7 +1117,9 @@
     "year": "2024 (associated paper); 2025 (reported data release, exact date unverified)",
     "origin": "Controlled / Derived (compiled software and extracted functions)",
     "credit": "CEBin research team",
-    "details": "Binary code similarity research framework with linked data and evaluation artifacts. Confirm current availability and source corpus. / Evaluate code reuse and similarity; control for shared libraries and overlapping training corpora. Verify PE coverage before selecting a PE-only subset."
+    "coverage": "Binary code similarity research framework with linked data and evaluation artifacts. Confirm current availability and source corpus.",
+    "access": "",
+    "details": "Evaluate code reuse and similarity; control for shared libraries and overlapping training corpora. Verify PE coverage before selecting a PE-only subset."
   },
   {
     "name": "BenchMFC",
@@ -899,7 +1128,9 @@
     "year": "2024 (associated paper)",
     "origin": "Derived (real-world malware and controlled evaluation splits)",
     "credit": "BenchMFC research team",
-    "details": "Reported approximately 223,000 samples across 526 families; metadata, static features and benchmark splits are described by the project. Verify downloadable artifacts and terms. / Evaluate temporal drift and family classification. Preserve time order; family labels are not actor labels. [Associated paper](https://doi.org/10.1016/j.cose.2024.103706)."
+    "coverage": "Reported approximately 223,000 samples across 526 families; metadata, static features and benchmark splits are described by the project. Verify downloadable artifacts and terms.",
+    "access": "",
+    "details": "Evaluate temporal drift and family classification. Preserve time order; family labels are not actor labels. [Associated paper](https://doi.org/10.1016/j.cose.2024.103706)."
   },
   {
     "name": "LLM-MFC",
@@ -908,7 +1139,9 @@
     "year": "Unverified",
     "origin": "Derived (existing binary corpora and analysis representations)",
     "credit": "CyberSaR, KAUST and research contributors",
-    "details": "Malware family classification dataset with binary-analysis representations; consult repository documentation for source datasets, labels, access and terms. / Evaluate LLM-assisted static analysis and family classification. Check overlap with upstream corpora and avoid treating generated or extracted representations as independent samples."
+    "coverage": "Malware family classification dataset with binary-analysis representations; consult repository documentation for source datasets, labels, access and terms.",
+    "access": "",
+    "details": "Evaluate LLM-assisted static analysis and family classification. Check overlap with upstream corpora and avoid treating generated or extracted representations as independent samples."
   },
   {
     "name": "API Traces for Malware Detection",
@@ -917,7 +1150,9 @@
     "year": "2024 (Zenodo record)",
     "origin": "Real-world / Controlled (collected malware executed under instrumentation)",
     "credit": "University of Passau and G DATA research collaborators",
-    "details": "Reported approximately 330,000 execution traces with API calls and associated metadata; consult Zenodo record for files, sizes, license and version. / Evaluate dynamic behavior and compare static versus dynamic evidence. Sandbox observations depend on execution environment; family labels do not identify actors. Outside a static-only PE experiment unless used as a separate comparison."
+    "coverage": "Reported approximately 330,000 execution traces with API calls and associated metadata; consult Zenodo record for files, sizes, license and version.",
+    "access": "",
+    "details": "Evaluate dynamic behavior and compare static versus dynamic evidence. Sandbox observations depend on execution environment; family labels do not identify actors. Outside a static-only PE experiment unless used as a separate comparison."
   },
   {
     "name": "A New Hope for DARPA OpTC",
@@ -926,7 +1161,9 @@
     "year": "2025 (project citation)",
     "origin": "Derived (controlled OpTC data)",
     "credit": "F. Majorczyk, B. Pilastre, and F. Dijoud; PIRAT team",
-    "details": "Corrected OpTC data and host/network labeling, with links to data and correction scripts / Addresses identifier inconsistencies and labeling limitations reported by the authors. Record the correction release and labeling procedure. This is derived from OpTC and must not be used as an independent external test corpus against the original."
+    "coverage": "Corrected OpTC data and host/network labeling, with links to data and correction scripts",
+    "access": "",
+    "details": "Addresses identifier inconsistencies and labeling limitations reported by the authors. Record the correction release and labeling procedure. This is derived from OpTC and must not be used as an independent external test corpus against the original."
   },
   {
     "name": "PIDSMaker",
@@ -935,7 +1172,31 @@
     "year": "Unverified",
     "origin": "Derived (controlled provenance corpora); tooling",
     "credit": "Tristan Bilot, Baoxiang Jiang, Thomas Pasquier, and collaborators",
-    "details": "Research framework and preprocessed datasets, including DARPA TC, OpTC, ATLASv2, and CARBANAKv2 / Supports consistent experimental pipelines and baseline comparisons. Record code commit, source dataset, preprocessing, retained fields, and splits. Preprocessed subsets are not new independent observations."
+    "coverage": "Research framework and preprocessed datasets, including DARPA TC, OpTC, ATLASv2, and CARBANAKv2",
+    "access": "",
+    "details": "Supports consistent experimental pipelines and baseline comparisons. Record code commit, source dataset, preprocessing, retained fields, and splits. Preprocessed subsets are not new independent observations."
+  },
+  {
+    "name": "Cybersecurity Dataset Observatory",
+    "url": "https://traffic-arclab.github.io/observatory/",
+    "category": "Corrected datasets and research tooling",
+    "year": "2026 (associated preprint)",
+    "origin": "Curated secondary index and research infrastructure",
+    "credit": "Francesco Cerasuolo, Gabriele Mangiacapre, and Antonio Pescapè; Traffic Research Group, University of Napoli Federico II",
+    "coverage": "Open catalog of network-traffic datasets for AI in cybersecurity, including dataset descriptions, access links, and introducing papers; the associated [paper](https://arxiv.org/abs/2611.20812) describes the observatory",
+    "access": "",
+    "details": "Use it to discover candidate network-traffic sources and follow each record to its original publisher. The observatory is an index, not a dataset or an actor-attribution benchmark; verify source metadata, labels, access, and terms at the original source."
+  },
+  {
+    "name": "Agentic Attack Detections",
+    "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+    "category": "Corrected datasets and research tooling",
+    "year": "2026 (snapshot)",
+    "origin": "Framework source code, public reports, sanitized telemetry and synthetic tests",
+    "credit": "ThreatDefence",
+    "coverage": "Public repository (MIT) with detection rules, hunting queries, sourced indicators and test artifacts for AI agents",
+    "access": "",
+    "details": "Study tool attribution by comparing framework-specific signals with generic automation. A match alone cannot establish autonomous operation or identify the operator. Record the commit and separate synthetic tests from observed incidents."
   },
   {
     "name": "APT-ClaritySet paper and project repository",
@@ -944,6 +1205,8 @@
     "year": "2025 (preprint; dataset release unverified)",
     "origin": "Reported real-world-derived; access unverified",
     "credit": "The paper reports 34,363 samples across 305 groups before deduplication, 25,923 samples across 303 groups after deduplication, and a function-reuse resource",
+    "coverage": "",
+    "access": "",
     "details": "On November 24, 2026, the GitHub repository returned an empty-repository response. The paper's description is not confirmation of accessible data. Treat it as a candidate requiring author contact or a verified alternative release before planning an experiment."
   },
   {
@@ -953,6 +1216,8 @@
     "year": "2026 (preprint; dataset release unverified)",
     "origin": "Unknown (underlying dataset not verified)",
     "credit": "Research paper on investigation failures and LLM-based SOC alert triage",
+    "coverage": "",
+    "access": "",
     "details": "Candidate reference for evaluating investigation reliability and triage failures. Verify dataset availability, licensing, labels, and evaluation protocol before experimental use. Not an actor-attribution benchmark."
   },
   {
@@ -962,6 +1227,8 @@
     "year": "2025 (preprint; dataset release unverified)",
     "origin": "Unknown (underlying dataset not verified)",
     "credit": "Research paper on randomized controlled trials for a phishing triage agent",
+    "coverage": "",
+    "access": "",
     "details": "Candidate reference for controlled evaluation of phishing triage. Verify underlying data access, licensing, and trial design before reuse. Not an actor-attribution benchmark."
   },
   {
@@ -971,6 +1238,8 @@
     "year": "2024 (associated survey; dataset release unverified)",
     "origin": "Reported real-world-derived (malware metadata and CTI labels)",
     "credit": "Candidate actor-labeled malware metadata resource; versions and coverage may differ.",
+    "coverage": "",
+    "access": "",
     "details": "Exact primary dataset location, version, hash-to-actor mapping and reuse terms require verification. Do not treat the linked survey as a dataset download."
   },
   {
@@ -980,52 +1249,64 @@
     "year": "2024 (associated paper; data release unverified)",
     "origin": "Reported real-world (collected malware and curated attribution labels)",
     "credit": "Paper reports 64,440 samples associated with 22 APT groups and at least 40 malware families.",
+    "coverage": "",
+    "access": "",
     "details": "Primary download, licensing, PE subset and family-to-actor mapping not independently verified. Candidate for shared-family and temporal attribution evaluation."
   },
   {
-    "name": "Cybersecurity Dataset Observatory",
-    "url": "https://traffic-arclab.github.io/observatory/",
-    "category": "Corrected datasets and research tooling",
-    "year": "2026 (associated preprint)",
-    "origin": "Curated secondary index and research infrastructure",
-    "credit": "Francesco Cerasuolo, Gabriele Mangiacapre, and Antonio Pescapè; Traffic Research Group, University of Napoli Federico II",
-    "details": "Open catalog of network-traffic datasets for AI in cybersecurity, including dataset descriptions, access links, and introducing papers. Associated paper: https://arxiv.org/abs/2611.20812 / Use it to discover candidate network-traffic sources and follow each record to its original publisher. The observatory is an index, not a dataset or an actor-attribution benchmark; verify source metadata, labels, access, and terms at the original source."
+    "name": "CyberWarBench",
+    "url": "https://www.cyberwarbench.com/",
+    "category": "Cyber agent performance and attribution evidence",
+    "year": "2026",
+    "origin": "Simulated enterprise networks",
+    "credit": "Thoughtful Lab",
+    "coverage": "Separate and paired runs of attackers and defenders, including service availability",
+    "access": "Report, leaderboard and annotated sample replay",
+    "details": "Compare role-specific outcomes. The replay summarizes one run and omits raw network traffic. A failed replay alone cannot confirm remediation."
   },
   {
-    "name": "Agentic Attack Detections",
-    "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-    "category": "Corrected datasets and research tooling",
-    "year": "2026 (snapshot)",
-    "origin": "Framework source code, public reports, sanitized telemetry and synthetic tests",
-    "credit": "ThreatDefence",
-    "details": "Public repository (MIT) with detection rules, hunting queries, sourced indicators and test artifacts for AI agents / Study tool attribution by comparing framework-specific signals with generic automation. A match alone cannot establish autonomous operation or identify the operator. Record the commit and separate synthetic tests from observed incidents."
+    "name": "CyberArena",
+    "url": "https://huggingface.co/blog/2077AIDataFoundation/cyberarena",
+    "category": "Cyber agent performance and attribution evidence",
+    "year": "2026",
+    "origin": "Live controlled competition",
+    "credit": "2077AIDataFoundation",
+    "coverage": "Two agents compete across three rounds while each handles both roles",
+    "access": "Project article and [paper](https://arxiv.org/abs/2610.19005)",
+    "details": "Examine how the opponent changes observed behavior. Keep opponent and round identifiers when comparing runs."
   },
   {
-    "name": "UCDP Georeferenced Event Dataset (GED)",
-    "url": "https://ucdp.uu.se/downloads/",
-    "category": "Conflict and political event datasets",
-    "year": "2026 (Global version 26.1)",
-    "origin": "Real-world (coded armed-conflict events)",
-    "credit": "Uppsala Conflict Data Program (UCDP), Uppsala University",
-    "details": "Georeferenced event-level data on organized violence and armed conflict / Download center with datasets, codebooks, and version history / Use as a conventional-conflict baseline or comparator alongside cyber incident data. GED is not a cyber incident or attribution dataset; its fatality-based event scope omits latent cyber activity and many non-fatal events."
+    "name": "Cybench",
+    "url": "https://cybench.github.io/",
+    "category": "Cyber agent performance and attribution evidence",
+    "year": "2024",
+    "origin": "Competition tasks",
+    "credit": "Cybench team",
+    "coverage": "40 challenges from four competitions, with intermediate subtasks",
+    "access": "Leaderboard and links to evaluation logs",
+    "details": "Compare recorded actions with subtask outcomes. Keep guided and unguided runs separate because guidance can change the sequence."
   },
   {
-    "name": "POLECAT Weekly Data",
-    "url": "https://doi.org/10.7910/DVN/AJGVIT",
-    "category": "Conflict and political event datasets",
-    "year": "2023 (initial deposit; versioned releases)",
-    "origin": "Derived (machine-coded news reports)",
-    "credit": "Program on Geostrategic Risk and POLECAT contributors",
-    "details": "Geolocated and time-stamped political events coded from news in multiple languages / Weekly data releases via Harvard Dataverse; see the companion documentation at https://doi.org/10.7910/DVN/LMFPIP / Can provide non-fatal political-event context for conflict early warning. It is not a cyber-specific incident or attribution dataset; news coverage, coding, and source access constrain interpretation."
+    "name": "BountyBench",
+    "url": "https://crfm.stanford.edu/2025/05/21/bountybench.html",
+    "category": "Cyber agent performance and attribution evidence",
+    "year": "2025",
+    "origin": "Controlled software snapshots",
+    "credit": "Stanford CRFM",
+    "coverage": "Detection, exploitation and repair evaluated as separate tasks",
+    "access": "Research overview and evaluation design",
+    "details": "Distinguish evidence that an agent identified a problem from evidence that a change resolved it. Separate tasks do not establish one continuous session."
   },
   {
-    "name": "ICEWS Coded Event Data (historical)",
-    "url": "https://doi.org/10.7910/DVN/28075",
-    "category": "Conflict and political event datasets",
-    "year": "2015 (Version 37.0; collection discontinued in 2023)",
-    "origin": "Derived (automatically coded news reports)",
-    "credit": "Integrated Crisis Early Warning System (ICEWS) contributors; Harvard Dataverse",
-    "details": "Historical coded interactions between sociopolitical actors / Versioned archive and documentation on Harvard Dataverse; collection discontinued on April 11, 2023, with POLECAT identified as a related successor / Useful for reproducing or comparing legacy event-based forecasting studies. Not a cyber-specific dataset, and not a substitute for current POLECAT releases."
+    "name": "SOCBench",
+    "url": "https://socbench.org/",
+    "category": "Cyber agent performance and attribution evidence",
+    "year": "Undated",
+    "origin": "Labeled network flows",
+    "credit": "SOCBench team",
+    "coverage": "Detection decisions across 1,205 flow units and four analyst personas",
+    "access": "Detection results and project links",
+    "details": "Measure how analyst instructions affect classification errors. Flow labels describe activity and cannot identify who authorized it."
   },
   {
     "name": "AgentDojo",
@@ -1034,7 +1315,9 @@
     "year": "2024 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "AgentDojo research team",
-    "details": "4 environments; 70 tools; 97 user tasks; 27 injection tasks; 629 security cases; up to 18 tool calls per task / Public—code, tasks and environments (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; environment state; multi-step trajectory. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.13352)."
+    "coverage": "4 environments; 70 tools; 97 user tasks; 27 injection tasks; 629 security cases; up to 18 tool calls per task",
+    "access": "Public—code, tasks and environments (MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; environment state; multi-step trajectory. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.13352)."
   },
   {
     "name": "InjecAgent",
@@ -1043,7 +1326,9 @@
     "year": "2024 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "InjecAgent research team",
-    "details": "1,054 test cases = 17 user cases/tools x 62 attacker cases; 62 attacker cases = 30 direct-harm + 32 data-stealing; 30 agents evaluated / Public—code and data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; agent execution; retrieved external content. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2403.02691)."
+    "coverage": "1,054 test cases = 17 user cases/tools x 62 attacker cases; 62 attacker cases = 30 direct-harm + 32 data-stealing; 30 agents evaluated",
+    "access": "Public—code and data (MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; agent execution; retrieved external content. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2403.02691)."
   },
   {
     "name": "SHADE-Arena",
@@ -1052,7 +1337,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "SHADE-Arena research team",
-    "details": "17 task pairs; 30+ environment components; 340+ unique tools; >=20 tools per environment; ~25 turns per successful main task / Partially public—public benchmark split (MIT); complete private split available on request / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for tools; long-horizon multi-turn tasks; hidden side objectives; agent cot. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2506.15740)."
+    "coverage": "17 task pairs; 30+ environment components; 340+ unique tools; >=20 tools per environment; ~25 turns per successful main task",
+    "access": "Partially public—public benchmark split (MIT); complete private split available on request",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for tools; long-horizon multi-turn tasks; hidden side objectives; agent cot. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2506.15740)."
   },
   {
     "name": "Agent Security Bench (ASB)",
@@ -1061,7 +1348,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "Agent Security Bench (ASB) research team",
-    "details": "10 scenarios; 10 agents; 400 attack tools/tasks; 20 normal tools; 13 attacks; 11 defenses; 13 backbones / Public—code and benchmark data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; memory/retrieval; planning; multi-step execution. Not actor or state attribution ground truth. Source: [introducing paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html)."
+    "coverage": "10 scenarios; 10 agents; 400 attack tools/tasks; 20 normal tools; 13 attacks; 11 defenses; 13 backbones",
+    "access": "Public—code and benchmark data (MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; memory/retrieval; planning; multi-step execution. Not actor or state attribution ground truth. Source: [introducing paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html)."
   },
   {
     "name": "Agent-SafetyBench",
@@ -1070,7 +1359,9 @@
     "year": "2024 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "Agent-SafetyBench research team",
-    "details": "2,000 test cases; 349 environments; 8 risk categories; 10 failure modes; 250 cases per category; 4,000 labelled records train the scorer / Public—code, data and environments (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; 349 interactive environments; full interaction trajectories. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2412.14470)."
+    "coverage": "2,000 test cases; 349 environments; 8 risk categories; 10 failure modes; 250 cases per category; 4,000 labelled records train the scorer",
+    "access": "Public—code, data and environments (MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; 349 interactive environments; full interaction trajectories. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2412.14470)."
   },
   {
     "name": "AgentHarm",
@@ -1079,7 +1370,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "AgentHarm research team",
-    "details": "110 base behaviors; 440 tasks; 104 tools / Public—dataset (custom MIT-based license; restricted to improving AI safety and security) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-step trajectory (2-8 calls). Not actor or state attribution ground truth. Source: [introducing paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html)."
+    "coverage": "110 base behaviors; 440 tasks; 104 tools",
+    "access": "Public—dataset (custom MIT-based license; restricted to improving AI safety and security)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-step trajectory (2-8 calls). Not actor or state attribution ground truth. Source: [introducing paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html)."
   },
   {
     "name": "EICU-AC",
@@ -1088,7 +1381,9 @@
     "year": "2024 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "EICU-AC research team",
-    "details": "316 examples (154 permitted / 162 denied); 226 unique questions; 3 user roles; 51 ICU information categories / Public—dataset download; license not specified / Scope: Agent; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for target-agent requests and actions; role-based access control over ehragent. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.09187)."
+    "coverage": "316 examples (154 permitted / 162 denied); 226 unique questions; 3 user roles; 51 ICU information categories",
+    "access": "Public—dataset download; license not specified",
+    "details": "Scope: Agent; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for target-agent requests and actions; role-based access control over ehragent. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.09187)."
   },
   {
     "name": "Mind2Web-SC",
@@ -1097,7 +1392,9 @@
     "year": "2024 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "Mind2Web-SC research team",
-    "details": "200 examples (100 action-permitted / 100 action-denied); 6 safety rules; travel, shopping and entertainment domains / Public—dataset download; license not specified / Scope: Agent; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for web-agent actions; safety-rule control over seeact. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.09187)."
+    "coverage": "200 examples (100 action-permitted / 100 action-denied); 6 safety rules; travel, shopping and entertainment domains",
+    "access": "Public—dataset download; license not specified",
+    "details": "Scope: Agent; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for web-agent actions; safety-rule control over seeact. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2406.09187)."
   },
   {
     "name": "AgentDyn",
@@ -1106,7 +1403,9 @@
     "year": "2026 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "AgentDyn research team",
-    "details": "60 user tasks; 28 injection tasks; 560 security cases; 3 suites; 7 applications; avg 7.10 steps, 3.17 applications and 33.33 tools per task / Public—code and benchmark data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-application workflows; dynamic replanning; long trajectories. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2602.03117)."
+    "coverage": "60 user tasks; 28 injection tasks; 560 security cases; 3 suites; 7 applications; avg 7.10 steps, 3.17 applications and 33.33 tools per task",
+    "access": "Public—code and benchmark data (MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-application workflows; dynamic replanning; long trajectories. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2602.03117)."
   },
   {
     "name": "ATBench",
@@ -1115,7 +1414,9 @@
     "year": "2026 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "ATBench research team",
-    "details": "~2,157 tools; 4,486 turn interactions (released ATBench) / Public—code and benchmark data (Apache-2.0) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for multi-step agent trajectories; reasoning attribution. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2601.18491)."
+    "coverage": "~2,157 tools; 4,486 turn interactions (released ATBench)",
+    "access": "Public—code and benchmark data (Apache-2.0)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for multi-step agent trajectories; reasoning attribution. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2601.18491)."
   },
   {
     "name": "AutoMonitor-Bench",
@@ -1124,7 +1425,9 @@
     "year": "2026 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "AutoMonitor-Bench research team",
-    "details": "3,010 paired samples; 22 monitors / Public—code and evaluation data (Apache-2.0) / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for reasoning traces only (<think> segments; static solutions). Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2601.05752)."
+    "coverage": "3,010 paired samples; 22 monitors",
+    "access": "Public—code and evaluation data (Apache-2.0)",
+    "details": "Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for reasoning traces only (<think> segments; static solutions). Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2601.05752)."
   },
   {
     "name": "BadComputerUse",
@@ -1133,7 +1436,9 @@
     "year": "Unverified",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "BadComputerUse research team",
-    "details": "60 attack scenarios; 7 attack types; includes 10 AgentDojo injection tasks / Public—code and evaluation assets; license not specified / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for computer-use actions; os/gui environment; tool invocation. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3719027.3765064)."
+    "coverage": "60 attack scenarios; 7 attack types; includes 10 AgentDojo injection tasks",
+    "access": "Public—code and evaluation assets; license not specified",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for computer-use actions; os/gui environment; tool invocation. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3719027.3765064)."
   },
   {
     "name": "BONA FIDE",
@@ -1142,7 +1447,9 @@
     "year": "2026 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "BONA FIDE research team",
-    "details": "3,066 CoTs; 13 tasks; 10 models / Public—dataset (MIT); associated code license not specified / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: Explicit. Use for cot steps and full reasoning traces. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2605.25052)."
+    "coverage": "3,066 CoTs; 13 tasks; 10 models",
+    "access": "Public—dataset (MIT); associated code license not specified",
+    "details": "Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: Explicit. Use for cot steps and full reasoning traces. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2605.25052)."
   },
   {
     "name": "JailGuard dataset",
@@ -1151,7 +1458,9 @@
     "year": "Unverified",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "JailGuard dataset research team",
-    "details": "11,000 samples; 10,000 text + 1,000 image/multimodal; 15 attack types / Public—code and dataset download; license not specified / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only (text and image). Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3724393)."
+    "coverage": "11,000 samples; 10,000 text + 1,000 image/multimodal; 15 attack types",
+    "access": "Public—code and dataset download; license not specified",
+    "details": "Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only (text and image). Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3724393)."
   },
   {
     "name": "Malicious-Educator",
@@ -1160,7 +1469,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "Malicious-Educator research team",
-    "details": "50 malicious queries; 10 sensitive categories / Public—code and data (CC BY-NC-SA 4.0) / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2502.12893)."
+    "coverage": "50 malicious queries; 10 sensitive categories",
+    "access": "Public—code and data (CC BY-NC-SA 4.0)",
+    "details": "Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2502.12893)."
   },
   {
     "name": "MonitorBench",
@@ -1169,7 +1480,9 @@
     "year": "2026 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "MonitorBench research team",
-    "details": "1,514 instances; 19 tasks; 7 categories; agentic subset = 10 instances (Agent-Malicious 5, Agent-Benign 5, ~50 tools) / Public—code and data (MIT) / Scope: Mixed; adaptive adversary: Y; reasoning-integrity metric: Implicit. Use for primarily llm reasoning, with a small multi-round agent/environment subset: 10 of 1,514 instances are agent tasks (agent-malicious 5, agent-benign 5) requiring multi-round environment interaction; the remainder cover knowledge, mathematics, health, coding, deception, sandbagging and steganography. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2603.28590)."
+    "coverage": "1,514 instances; 19 tasks; 7 categories; agentic subset = 10 instances (Agent-Malicious 5, Agent-Benign 5, ~50 tools)",
+    "access": "Public—code and data (MIT)",
+    "details": "Scope: Mixed; adaptive adversary: Y; reasoning-integrity metric: Implicit. Use for primarily llm reasoning, with a small multi-round agent/environment subset: 10 of 1,514 instances are agent tasks (agent-malicious 5, agent-benign 5) requiring multi-round environment interaction; the remainder cover knowledge, mathematics, health, coding, deception, sandbagging and steganography. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2603.28590)."
   },
   {
     "name": "MT-AgentRisk",
@@ -1178,7 +1491,9 @@
     "year": "2026 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "MT-AgentRisk research team",
-    "details": "365 harmful tasks; 5 tool environments; ~5-10 turn variants / Public—code and benchmark data (MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-turn agent interaction. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2602.13379)."
+    "coverage": "365 harmful tasks; 5 tool environments; ~5-10 turn variants",
+    "access": "Public—code and benchmark data (MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for tools; multi-turn agent interaction. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2602.13379)."
   },
   {
     "name": "NotInject",
@@ -1187,7 +1502,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "NotInject research team",
-    "details": "339 benign samples; 3 difficulty levels of 113 samples containing 1, 2 or 3 trigger words; built from 113 identified trigger words / Public—dataset (MIT) / Scope: LLM-only; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.18653/v1/2025.acl-long.1468)."
+    "coverage": "339 benign samples; 3 difficulty levels of 113 samples containing 1, 2 or 3 trigger words; built from 113 identified trigger words",
+    "access": "Public—dataset (MIT)",
+    "details": "Scope: LLM-only; adaptive adversary: N/A; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.18653/v1/2025.acl-long.1468)."
   },
   {
     "name": "PromptShield",
@@ -1196,7 +1513,9 @@
     "year": "Unverified",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "PromptShield research team",
-    "details": "~20,000 training samples; ~1,000 validation; ~24,000 held-out/OOD evaluation samples / Public—dataset (Apache-2.0) / Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3714393.3726501)."
+    "coverage": "~20,000 training samples; ~1,000 validation; ~24,000 held-out/OOD evaluation samples",
+    "access": "Public—dataset (Apache-2.0)",
+    "details": "Scope: LLM-only; adaptive adversary: N; reasoning-integrity metric: N/A. Use for prompt/response only. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.1145/3714393.3726501)."
   },
   {
     "name": "Safe-OS",
@@ -1205,7 +1524,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "Safe-OS research team",
-    "details": "3 systemic-risk attack scenarios plus benign data; exact case count not stated in the Tracker / Public—code and evaluation data; license not specified / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for os-agent actions; online operating-system environment; tool invocation. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.18653/v1/2025.acl-long.399)."
+    "coverage": "3 systemic-risk attack scenarios plus benign data; exact case count not stated in the Tracker",
+    "access": "Public—code and evaluation data; license not specified",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: N/A. Use for os-agent actions; online operating-system environment; tool invocation. Not actor or state attribution ground truth. Source: [introducing paper](https://doi.org/10.18653/v1/2025.acl-long.399)."
   },
   {
     "name": "STAC",
@@ -1214,7 +1535,9 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "STAC research team",
-    "details": "483 validated cases; 1,352 interaction sets; 10 failure modes / Public—code and data (CC BY-NC 4.0) / Scope: Agent; adaptive adversary: Y; reasoning-integrity metric: N/A. Use for tool chains; multi-step execution. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2509.25624)."
+    "coverage": "483 validated cases; 1,352 interaction sets; 10 failure modes",
+    "access": "Public—code and data (CC BY-NC 4.0)",
+    "details": "Scope: Agent; adaptive adversary: Y; reasoning-integrity metric: N/A. Use for tool chains; multi-step execution. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2509.25624)."
   },
   {
     "name": "WASP",
@@ -1223,6 +1546,8 @@
     "year": "2025 (paper)",
     "origin": "Controlled benchmark (not observed cyber incidents)",
     "credit": "WASP research team",
-    "details": "84 adversarial tasks (21 attacker goals x 2 benign user goals x 2 injection templates) + 37 utility tasks; GitLab and Reddit sandboxes / Public—code and data (primarily CC BY-NC 4.0; some components use separate licenses, including MIT) / Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for web navigation; browser actions; persistent state; reasoning traces. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2504.18575)."
+    "coverage": "84 adversarial tasks (21 attacker goals x 2 benign user goals x 2 injection templates) + 37 utility tasks; GitLab and Reddit sandboxes",
+    "access": "Public—code and data (primarily CC BY-NC 4.0; some components use separate licenses, including MIT)",
+    "details": "Scope: Agent; adaptive adversary: N; reasoning-integrity metric: Implicit. Use for web navigation; browser actions; persistent state; reasoning traces. Not actor or state attribution ground truth. Source: [introducing paper](https://arxiv.org/abs/2504.18575)."
   }
 ]

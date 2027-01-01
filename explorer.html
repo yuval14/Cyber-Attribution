@@ -80,8 +80,8 @@ function parse(md){
 function yearOf(r){return (r.year.match(/\b(?:19|20)\d{2}\b/)||[""])[0]}
 function addOption(select,value,label){const o=document.createElement("option");o.value=value;o.textContent=label||value;select.append(o)}
 function filterCounts(key,values){
- const remaining=all.filter(r=>(!$("q").value||JSON.stringify(r).toLowerCase().includes($("q").value.toLowerCase()))&&(!$("year").value||r.year.includes($("year").value))&&([...selectedCategories].length===0||key==="category"||selectedCategories.has(r.category))&&([...selectedOrigins].length===0||key==="origin"||[...selectedOrigins].some(x=>r.origin.toLowerCase().includes(x.toLowerCase()))));
- return Object.fromEntries(values.map(v=>[v,remaining.filter(r=>key==="category"?r.category===v:r.origin.toLowerCase().includes(v.toLowerCase())).length]))
+ const remaining=all.filter(r=>(!$("q").value.trim()||JSON.stringify(r).toLowerCase().includes($("q").value.trim().toLowerCase()))&&(!$("year").value||r.year.includes($("year").value))&&([...selectedCategories].length===0||key==="category"||selectedCategories.has(r.category))&&([...selectedOrigins].length===0||key==="origin"||[...selectedOrigins].some(x=>r.origin===x)));
+ return Object.fromEntries(values.map(v=>[v,remaining.filter(r=>key==="category"?r.category===v:r.origin===v).length]))
 }
 function makeChecks(containerId,values,selected,key){
  const root=$(containerId);root.replaceChildren();const counts=filterCounts(key,values);
@@ -95,7 +95,7 @@ function makeChecks(containerId,values,selected,key){
 }
 function render(){
  const q=$("q").value.trim().toLowerCase(),year=$("year").value;
- shown=all.filter(r=>(!q||JSON.stringify(r).toLowerCase().includes(q))&&(!year||r.year.includes(year))&&(!selectedCategories.size||selectedCategories.has(r.category))&&(!selectedOrigins.size||[...selectedOrigins].some(x=>r.origin.toLowerCase().includes(x.toLowerCase()))));
+ shown=all.filter(r=>(!q||JSON.stringify(r).toLowerCase().includes(q))&&(!year||r.year.includes(year))&&(!selectedCategories.size||selectedCategories.has(r.category))&&(!selectedOrigins.size||[...selectedOrigins].some(x=>r.origin===x)));
  const mode=$("sort").value;
  shown.sort((a,b)=>mode==="year"?Number(yearOf(b)||0)-Number(yearOf(a)||0):mode==="name"?a.name.localeCompare(b.name):a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
  $("matches").textContent=shown.length.toLocaleString();$("summary").innerHTML="<strong>"+shown.length.toLocaleString()+"</strong> resources found";
@@ -112,15 +112,15 @@ function render(){
   const origin=document.createElement("span");origin.className="pill origin";origin.textContent=r.origin;
   pills.append(year,origin);card.append(pills);
   if(r.credit){const publisher=document.createElement("p");publisher.className="publisher";publisher.textContent=r.credit;card.append(publisher)}
-  const summary=document.createElement("p");summary.textContent=[r.coverage,r.details].filter(Boolean).join(" ");card.append(summary);
+  const summary=document.createElement("p");appendInline(summary,[r.coverage,r.details].filter(Boolean).join(" "));card.append(summary);
   const bottom=document.createElement("div");bottom.className="card-bottom";
   const source=document.createElement("a");source.href=r.url;source.target="_blank";source.rel="noopener noreferrer";source.textContent="Open source ↗";
   const catalog=document.createElement("a");catalog.href="https://github.com/yuval14/Cyber-Attribution/blob/main/Research-Data/README.md";catalog.target="_blank";catalog.rel="noopener noreferrer";catalog.textContent="Catalog ↗";
-  const access=document.createElement("span");access.className="access";access.textContent=r.access?strip(r.access):"Source terms apply";
+  const access=document.createElement("span");access.className="access";appendInline(access,r.access||"Source terms apply");
   bottom.append(source,catalog,access);card.append(bottom);root.append(card)
  }
 }
-function strip(text){const tmp=document.createElement("div");tmp.innerHTML=text;return (tmp.textContent||tmp.innerText||"").replace(/\s+/g," ").trim()}
+function appendInline(root,text){let last=0;for(const m of String(text).matchAll(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g)){root.append(document.createTextNode(String(text).slice(last,m.index)));const a=document.createElement("a");a.href=m[2];a.textContent=m[1];a.target="_blank";a.rel="noopener noreferrer";root.append(a);last=m.index+m[0].length}root.append(document.createTextNode(String(text).slice(last)))}
 function renderChips(){
  const root=$("active-filters");root.replaceChildren();let active=[];
  selectedCategories.forEach(x=>active.push([x,selectedCategories]));selectedOrigins.forEach(x=>active.push([x,selectedOrigins]));
@@ -138,9 +138,9 @@ function refresh(){
 function clearFilters(){selectedCategories.clear();selectedOrigins.clear();$("q").value="";$("year").value="";$("sort").value="category";refresh()}
 function exportData(kind){
  const keys=["name","url","category","year","origin","credit","coverage","access","details"];
- const csv=v=>'"'+String(v??"").replace(/^[=+\-@\t\r]/,"'$&").replace(/"/g,'""')+'"';
+ const csv=v=>'"'+String(v??"").replace(/^[\s\uFEFF]*[=+\-@]|^[\t\r\n]/,"'$&").replace(/"/g,'""')+'"';
  const body=kind==="json"?JSON.stringify(shown,null,2):[keys.join(","),...shown.map(r=>keys.map(k=>csv(r[k])).join(","))].join("\r\n");
- const url=URL.createObjectURL(new Blob([body],{type:kind==="json"?"application/json":"text/csv;charset=utf-8"}));
+ const url=URL.createObjectURL(new Blob([kind==="csv"?"\uFEFF":"",body],{type:kind==="json"?"application/json":"text/csv;charset=utf-8"}));
  const a=document.createElement("a");a.href=url;a.download="cyber-attribution-catalog."+kind;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
 }
 async function init(){
@@ -150,7 +150,7 @@ async function init(){
   all=parse(await response.text());if(!all.length)throw Error("No catalog rows found");
   $("status").textContent="Showing the current catalog from the repository.";
  }catch(error){
-  try{const response=await fetch("Research-Data/catalog.json");if(!response.ok)throw Error("Snapshot unavailable");all=await response.json();$("status").textContent="Showing the bundled catalog snapshot."}
+  try{const response=await fetch("Research-Data/catalog.json");if(!response.ok)throw Error("Snapshot unavailable");all=await response.json();if(!Array.isArray(all)||!all.length)throw Error("Invalid snapshot");$("status").textContent="Showing the bundled catalog snapshot."}
   catch(fallback){$("status").textContent="Unable to load the catalog. Open the full catalog to browse current resources."; $("status").classList.add("error");$("summary").textContent="Catalog unavailable";render();return}
  }
  const categories=[...new Set(all.map(r=>r.category))].sort();
