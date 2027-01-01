@@ -102,7 +102,7 @@ The core principle is to separate evidence from assessment. Analysts should docu
 
 ![The Future of Cyber Attribution](Images/Future-of-Cyber-Attribution.png)
 
-![Cyber Attack Creativity Scoring Model](Cyber-Attack-Creativity/Criteria%20for%20Assessing%20the%20Creativity%20Level%20of%20Cyber%20Attacks%20v1.0.png)
+![Cyber Attack Creativity Scoring Model](Images/Criteria%20for%20Assessing%20the%20Creativity%20Level%20of%20Cyber%20Attacks%20v1.0.png)
 
 ## Main documents
 
