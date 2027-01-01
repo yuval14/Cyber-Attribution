@@ -222,6 +222,10 @@ For attribution warfare, counter-attribution and strategic influence, including 
 
 [Attribution Warfare, Counter-Attribution and Strategic Influence](Frameworks/Attribution-Warfare-and-Counter-Attribution.md)
 
+## 2026 research update
+
+- [Attribution methods and static PE evidence](Frameworks/2026-Attribution-Methods-and-Static-PE-Evidence.md) - six recent research and dataset references, with methodological boundaries for at-rest attribution.
+
 ## Analytical layers
 
 | Layer | Main question | Example output |

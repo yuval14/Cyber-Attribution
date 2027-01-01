@@ -237,6 +237,10 @@ The first six resources measure electromagnetic emissions or power consumption. 
 | [MIMII DUE](https://zenodo.org/records/4740355) | 2021 | Industrial machine recordings | Ryo Tanabe and colleagues | Machine sounds under varying operational and environmental conditions. | Zenodo, version 1.01. | Measure how changes in operating conditions affect false alarms. |
 | [MIMII DG](https://zenodo.org/records/6529888) | 2022 | Industrial machine recordings | Kota Dohi and colleagues | Normal and abnormal recordings of fans, gearboxes, bearings, slide rails and valves. | Zenodo, version 1.0. | Evaluate generalization to previously unseen acoustic conditions. |
 
+## Recent static PE and attribution research
+
+The [2026 attribution methods and static PE evidence update](../Frameworks/2026-Attribution-Methods-and-Static-PE-Evidence.md) includes PRISM and LCC-LLM dataset references, with scope, labeling and access caveats.
+
 ## Static malware research datasets
 
 | Source | Publication year | Data origin | Credit | Coverage and access | Research use and limitations |

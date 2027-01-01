@@ -53,6 +53,10 @@ The repository is a discovery map and an author-maintained research resource. Ci
 
 The supplementary review was conducted on 18 October 2026. It used repository files, publisher and conference records, official documentation, and selected accessible text. This is a targeted review, not a completed exhaustive PRISMA systematic review. No quantitative literature-flow counts are asserted. Full-method comparisons remain necessary before any priority claim.
 
+## Additional research references
+
+See [2026 attribution methods and static PE evidence](2026-Attribution-Methods-and-Static-PE-Evidence.md) for PRISM, LCC-LLM, uncertainty, temporal drift, Trident and controlled dataset generation.
+
 ## References
 
 Balassone, F., Mayoral-Vilches, V., Sanz-Gómez, M., Zabalegui-Landa, P., Rass, S., Quarta, D., Sanchez-Prieto, D., Oteiza-Álvarez, M., Graziano, A., Kim, L. M., & Choi, M. (2026). *Synthetic APTs: The collapse of TTP-based attribution* [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2606.07158
